@@ -1,5 +1,5 @@
 {
- "version": "b23e12050a",
+ "version": "01e9a8f671",
  "asOf": "2026-11-29",
  "files": {
   "proRankings.js": {
@@ -7,12 +7,12 @@
    "bytes": 290007
   },
   "onTourWeek.js": {
-   "hash": "e172a518ac",
-   "bytes": 417673
+   "hash": "5bf815b2fb",
+   "bytes": 419913
   },
   "upcoming.js": {
-   "hash": "582c06786a",
-   "bytes": 34013
+   "hash": "9af2fa5da2",
+   "bytes": 32202
   },
   "itaNational.js": {
    "hash": "1bc7286579",
@@ -31,20 +31,20 @@
    "bytes": 76398
   },
   "upcomingDuals.js": {
-   "hash": "7551e16779",
-   "bytes": 198625
+   "hash": "b9a0cd1cdd",
+   "bytes": 198632
   },
   "collegeTournaments.js": {
    "hash": "190f5955da",
    "bytes": 597
   },
   "drawFixtures.js": {
-   "hash": "19b8d687a3",
-   "bytes": 9772
+   "hash": "34feeae601",
+   "bytes": 10098
   },
   "proDraws.js": {
-   "hash": "5658fd47f9",
-   "bytes": 330081
+   "hash": "d48bc4417e",
+   "bytes": 342739
   },
   "doublesRecords.js": {
    "hash": "905b691d32",
@@ -63,8 +63,8 @@
    "bytes": 385712
   },
   "recentProEvents.js": {
-   "hash": "ece9462075",
-   "bytes": 37152
+   "hash": "47e30a93cb",
+   "bytes": 38561
   }
  }
 }

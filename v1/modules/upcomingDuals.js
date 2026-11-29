@@ -7071,8 +7071,8 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
    "side": 1
   },
   "t2": {
-   "teamId": null,
-   "name": "Cornell College",
+   "teamId": "corn-w",
+   "name": "Cornell University",
    "side": 2
   }
  },

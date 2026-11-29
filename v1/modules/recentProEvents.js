@@ -267,6 +267,28 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
    "reachedTone": "green"
   }
  ],
+ "clem-m-p5": [
+  {
+   "key": "900013315",
+   "name": "Hersonissos 5 Challenger",
+   "date": "2026-11-29",
+   "surface": "Hard",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "at-12183234",
+     "date": "2026-11-29",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Alex Jones",
+     "score": "6-3 6-2"
+    }
+   ],
+   "reached": "Q1",
+   "reachedTone": "neutral"
+  }
+ ],
  "fla-m-p3": [
   {
    "key": "900013476",
@@ -644,6 +666,28 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
     }
    ],
    "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "ncst-m-fp370": [
+  {
+   "key": "900014905",
+   "name": "Trnava Challenger",
+   "date": "2026-11-29",
+   "surface": null,
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "at-12183310",
+     "date": "2026-11-29",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "T. Krajcovic",
+     "score": "6-0 6-1"
+    }
+   ],
+   "reached": "Q1",
    "reachedTone": "neutral"
   }
  ],
@@ -1451,10 +1495,19 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "won": true,
      "opponent": "Kimmer Coppejans",
      "score": "5-7 7-6(3) 2-0 ret."
+    },
+    {
+     "id": "at-12183228",
+     "date": "2026-11-29",
+     "roundId": 12,
+     "round": "Final",
+     "won": false,
+     "opponent": "Giorgio Tabacco",
+     "score": "7-5 6-3"
     }
    ],
-   "reached": "SF",
-   "reachedTone": "green"
+   "reached": "Final",
+   "reachedTone": "amber"
   },
   {
    "key": "900007123",
@@ -1908,6 +1961,28 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
     }
    ],
    "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "wake-m-p8": [
+  {
+   "key": "900013480",
+   "name": "Soma Bay Challenger",
+   "date": "2026-11-29",
+   "surface": "Hard",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "at-12183262",
+     "date": "2026-11-29",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "B. Kirilov",
+     "score": "6-2 6-1"
+    }
+   ],
+   "reached": "Q1",
    "reachedTone": "neutral"
   }
  ]

@@ -5,6 +5,188 @@
 // on the ITF/Challenger/WTA-ATP circuit right now, ranked or not.
 export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWeek ?? [
  {
+  "playerId": "fla-m-p4",
+  "name": "Adhithya Ganesan",
+  "teamId": "fla-m",
+  "teamName": "Florida",
+  "gender": "men",
+  "event": "Bogota 4 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "Andres Urrea",
+  "result": "2-6 7-6(3) 6-3",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "lsu-m-p8",
+  "name": "Alessio Vasquez",
+  "teamId": "lsu-m",
+  "teamName": "LSU",
+  "gender": "men",
+  "event": "Temuco Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "Tomas Martinez",
+  "result": "6-4 6-3",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "fla-m-h1",
+  "name": "Axel Nefve",
+  "teamId": "fla-m",
+  "teamName": "Florida",
+  "gender": "men",
+  "event": "Temuco Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "Jayson Blando",
+  "result": "7-5 6-0",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "msst-m-h4",
+  "name": "Carles Hernandez",
+  "teamId": "msst-m",
+  "teamName": "Mississippi State",
+  "gender": "men",
+  "event": "M15 Madrid 2",
+  "round": "Final",
+  "won": true,
+  "opponent": "Sergi Perez Contri",
+  "result": "6-4 7-6(5)",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "mem-m-h2",
+  "name": "Conor Gannon",
+  "teamId": "mem-m",
+  "teamName": "Memphis",
+  "gender": "men",
+  "event": "M15 Heraklion 12",
+  "round": "Final",
+  "won": false,
+  "opponent": "Pierluigi Basile",
+  "result": "6-2 3-6 6-1",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "tenn-w-h3",
+  "name": "Esther Adeshina",
+  "teamId": "tenn-w",
+  "teamName": "Tennessee",
+  "gender": "women",
+  "event": "W15 Lousada",
+  "round": "Final",
+  "won": false,
+  "opponent": "Elza Tomase",
+  "result": "6-3 2-0 ret.",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "tex-m-n1",
+  "name": "Gabriel Debru",
+  "teamId": "tex-m",
+  "teamName": "Texas",
+  "gender": "men",
+  "event": "Monastir 2 Challenger",
+  "round": "Final",
+  "won": false,
+  "opponent": "Giorgio Tabacco",
+  "result": "7-5 6-3",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "usd-m-h3",
+  "name": "Iiro Vasa",
+  "teamId": "usd-m",
+  "teamName": "San Diego",
+  "gender": "men",
+  "event": "Soma Bay Challenger",
+  "round": "Q1",
+  "won": false,
+  "opponent": "Anton Chekhov",
+  "result": "4-6 6-4 7-6(1)",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "ore-m-h2",
+  "name": "Joshua Charlton",
+  "teamId": "ore-m",
+  "teamName": "Oregon",
+  "gender": "men",
+  "event": "Chisinau 2 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "A. Gorban",
+  "result": "6-4 6-0",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "wake-m-p8",
+  "name": "Kacper Szymkowiak",
+  "teamId": "wake-m",
+  "teamName": "Wake Forest",
+  "gender": "men",
+  "event": "Soma Bay Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "B. Kirilov",
+  "result": "6-2 6-1",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "ou-m-p6",
+  "name": "Luka Talan Lopatic",
+  "teamId": "ou-m",
+  "teamName": "Oklahoma",
+  "gender": "men",
+  "event": "Chisinau 2 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "S Mert Ozdemir",
+  "result": "6-1 6-4",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "ncst-m-fp370",
+  "name": "Martin Borisiouk",
+  "teamId": "ncst-m",
+  "teamName": "NC State",
+  "gender": "men",
+  "event": "Trnava Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "T. Krajcovic",
+  "result": "6-0 6-1",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "msst-m-p4",
+  "name": "Petar Jovanovic",
+  "teamId": "msst-m",
+  "teamName": "Mississippi State",
+  "gender": "men",
+  "event": "Chisinau 2 Challenger",
+  "round": "Q1",
+  "won": false,
+  "opponent": "Joshua Sheehy",
+  "result": "6-3 6-2",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "uga-m-h5",
+  "name": "Philip Henning",
+  "teamId": "uga-m",
+  "teamName": "Georgia",
+  "gender": "men",
+  "event": "Hersonissos 4 Challenger",
+  "round": "Final",
+  "won": false,
+  "opponent": "Oleksandr Ovcharenko",
+  "result": "5-7 6-3 6-4",
+  "date": "2026-11-29"
+ },
+ {
   "playerId": "ncst-w-h11",
   "name": "Priska Nugroho",
   "teamId": "ncst-w",
@@ -18,17 +200,56 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-11-29"
  },
  {
-  "playerId": "mem-m-h2",
-  "name": "Conor Gannon",
-  "teamId": "mem-m",
-  "teamName": "Memphis",
+  "playerId": "bay-m-h4",
+  "name": "Tadeas Paroulek",
+  "teamId": "bay-m",
+  "teamName": "Baylor",
   "gender": "men",
-  "event": "M15 Heraklion 12",
-  "round": "1/2",
+  "event": "M25 Hradec Kralove",
+  "round": "Final",
   "won": true,
-  "opponent": "Liam Delicata",
-  "result": "6-3 6-3",
-  "date": "2026-11-28"
+  "opponent": "Daniel Siniakov",
+  "result": "7-6(2) 5-7 6-4",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "tex-m-h11",
+  "name": "Timo Legout",
+  "teamId": "tex-m",
+  "teamName": "Texas",
+  "gender": "men",
+  "event": "San Salvador Challenger",
+  "round": "Final",
+  "won": false,
+  "opponent": "Luis Carlos Alvarez Valdes",
+  "result": "7-6(5) 5-7 6-3",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "clem-m-p5",
+  "name": "Viktor Markov",
+  "teamId": "clem-m",
+  "teamName": "Clemson",
+  "gender": "men",
+  "event": "Hersonissos 5 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "Alex Jones",
+  "result": "6-3 6-2",
+  "date": "2026-11-29"
+ },
+ {
+  "playerId": "unc-m-h2",
+  "name": "Vladislav Melnic",
+  "teamId": "unc-m",
+  "teamName": "North Carolina",
+  "gender": "men",
+  "event": "Chisinau 2 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "Denis Klok",
+  "result": "6-4 6-2",
+  "date": "2026-11-29"
  },
  {
   "playerId": "tenn-w-h7",
@@ -41,19 +262,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": true,
   "opponent": "Ida Wobker",
   "result": "7-6(5) 6-4",
-  "date": "2026-11-28"
- },
- {
-  "playerId": "tenn-w-h3",
-  "name": "Esther Adeshina",
-  "teamId": "tenn-w",
-  "teamName": "Tennessee",
-  "gender": "women",
-  "event": "W15 Lousada",
-  "round": "1/2",
-  "won": true,
-  "opponent": "M. Makarova",
-  "result": "6-3 6-1",
   "date": "2026-11-28"
  },
  {
@@ -93,19 +301,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "J. Dipakbhai Kanabar",
   "result": "6-1 6-0",
-  "date": "2026-11-28"
- },
- {
-  "playerId": "tex-m-n1",
-  "name": "Gabriel Debru",
-  "teamId": "tex-m",
-  "teamName": "Texas",
-  "gender": "men",
-  "event": "Monastir 2 Challenger",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Kimmer Coppejans",
-  "result": "5-7 7-6(3) 2-0 ret.",
   "date": "2026-11-28"
  },
  {
@@ -161,19 +356,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-11-28"
  },
  {
-  "playerId": "uga-m-h5",
-  "name": "Philip Henning",
-  "teamId": "uga-m",
-  "teamName": "Georgia",
-  "gender": "men",
-  "event": "Hersonissos 4 Challenger",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Gilles Arnaud Bailly",
-  "result": "6-3 6-4",
-  "date": "2026-11-28"
- },
- {
   "playerId": "port-m-h5",
   "name": "Sema Pankin",
   "teamId": "port-m",
@@ -184,32 +366,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Giorgio Tabacco",
   "result": "6-3 6-3",
-  "date": "2026-11-28"
- },
- {
-  "playerId": "bay-m-h4",
-  "name": "Tadeas Paroulek",
-  "teamId": "bay-m",
-  "teamName": "Baylor",
-  "gender": "men",
-  "event": "M25 Hradec Kralove",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Karl Friberg",
-  "result": "3-6 6-3 7-5",
-  "date": "2026-11-28"
- },
- {
-  "playerId": "tex-m-h11",
-  "name": "Timo Legout",
-  "teamId": "tex-m",
-  "teamName": "Texas",
-  "gender": "men",
-  "event": "San Salvador Challenger",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Luis Augusto Miguel",
-  "result": "7-6(4) 4-1 ret.",
   "date": "2026-11-28"
  },
  {
@@ -262,19 +418,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Dane Sweeny",
   "result": "6-4 4-6 6-3",
-  "date": "2026-11-27"
- },
- {
-  "playerId": "msst-m-h4",
-  "name": "Carles Hernandez",
-  "teamId": "msst-m",
-  "teamName": "Mississippi State",
-  "gender": "men",
-  "event": "M15 Madrid 2",
-  "round": "1/4",
-  "won": true,
-  "opponent": "Diogo Morais",
-  "result": "6-2 6-3",
   "date": "2026-11-27"
  },
  {
@@ -405,19 +548,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Lavinia Luciano",
   "result": "6-2 5-7 6-4",
-  "date": "2026-11-26"
- },
- {
-  "playerId": "fla-m-h1",
-  "name": "Axel Nefve",
-  "teamId": "fla-m",
-  "teamName": "Florida",
-  "gender": "men",
-  "event": "San Salvador Challenger",
-  "round": "Second",
-  "won": true,
-  "opponent": "Benjamin Willwerth",
-  "result": "6-4 7-5",
   "date": "2026-11-26"
  },
  {
@@ -1084,19 +1214,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-11-23"
  },
  {
-  "playerId": "fla-m-p4",
-  "name": "Adhithya Ganesan",
-  "teamId": "fla-m",
-  "teamName": "Florida",
-  "gender": "men",
-  "event": "Yokohama Challenger",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Yusuke Takahashi",
-  "result": "6-3 6-2",
-  "date": "2026-11-22"
- },
- {
   "playerId": "usf-m-p3",
   "name": "Agustin Cuellar",
   "teamId": "usf-m",
@@ -1172,19 +1289,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Dylan Dietrich",
   "result": "6-1 6-2",
-  "date": "2026-11-22"
- },
- {
-  "playerId": "ou-m-p6",
-  "name": "Luka Talan Lopatic",
-  "teamId": "ou-m",
-  "teamName": "Oklahoma",
-  "gender": "men",
-  "event": "Ankara Challenger",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Anton Chekhov",
-  "result": "6-1 6-4",
   "date": "2026-11-22"
  },
  {
@@ -3258,11 +3362,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Baylor",
   "gender": "men",
   "event": "M25 Hradec Kralove",
-  "round": "1/2",
+  "round": "Final",
   "won": true,
-  "opponent": "Karl Friberg",
-  "result": "3-6 6-3 7-5",
-  "date": "2026-11-28"
+  "opponent": "Daniel Siniakov",
+  "result": "7-6(2) 5-7 6-4",
+  "date": "2026-11-29"
  },
  "bay-m-h5": {
   "playerId": "bay-m-h5",
@@ -3933,12 +4037,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "clem-m",
   "teamName": "Clemson",
   "gender": "men",
-  "event": "M15 Trois-Rivieres",
-  "round": "Second",
-  "won": false,
-  "opponent": "Daniel De Jonge",
-  "result": "7-6 3-6 6-2",
-  "date": "2026-11-05"
+  "event": "Hersonissos 5 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "Alex Jones",
+  "result": "6-3 6-2",
+  "date": "2026-11-29"
  },
  "clem-m-p6": {
   "playerId": "clem-m-p6",
@@ -5324,12 +5428,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "fla-m",
   "teamName": "Florida",
   "gender": "men",
-  "event": "San Salvador Challenger",
-  "round": "Second",
+  "event": "Temuco Challenger",
+  "round": "Q1",
   "won": true,
-  "opponent": "Benjamin Willwerth",
-  "result": "6-4 7-5",
-  "date": "2026-11-26"
+  "opponent": "Jayson Blando",
+  "result": "7-5 6-0",
+  "date": "2026-11-29"
  },
  "fla-m-h11": {
   "playerId": "fla-m-h11",
@@ -5480,12 +5584,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "fla-m",
   "teamName": "Florida",
   "gender": "men",
-  "event": "Yokohama Challenger",
+  "event": "Bogota 4 Challenger",
   "round": "Q1",
-  "won": false,
-  "opponent": "Yusuke Takahashi",
-  "result": "6-3 6-2",
-  "date": "2026-11-22"
+  "won": true,
+  "opponent": "Andres Urrea",
+  "result": "2-6 7-6(3) 6-3",
+  "date": "2026-11-29"
  },
  "fla-m-p5": {
   "playerId": "fla-m-p5",
@@ -7417,12 +7521,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "lsu-m",
   "teamName": "LSU",
   "gender": "men",
-  "event": "M15 Bol",
+  "event": "Temuco Challenger",
   "round": "Q1",
-  "won": false,
-  "opponent": "Drazen Petrovic",
-  "result": "6-1 1-6 11-9",
-  "date": "2026-10-18"
+  "won": true,
+  "opponent": "Tomas Martinez",
+  "result": "6-4 6-3",
+  "date": "2026-11-29"
  },
  "lsu-p1": {
   "playerId": "lsu-p1",
@@ -7600,11 +7704,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Memphis",
   "gender": "men",
   "event": "M15 Heraklion 12",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Liam Delicata",
-  "result": "6-3 6-3",
-  "date": "2026-11-28"
+  "round": "Final",
+  "won": false,
+  "opponent": "Pierluigi Basile",
+  "result": "6-2 3-6 6-1",
+  "date": "2026-11-29"
  },
  "mem-m-h5": {
   "playerId": "mem-m-h5",
@@ -8445,11 +8549,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Mississippi State",
   "gender": "men",
   "event": "M15 Madrid 2",
-  "round": "1/4",
+  "round": "Final",
   "won": true,
-  "opponent": "Diogo Morais",
-  "result": "6-2 6-3",
-  "date": "2026-11-27"
+  "opponent": "Sergi Perez Contri",
+  "result": "6-4 7-6(5)",
+  "date": "2026-11-29"
  },
  "msst-m-h5": {
   "playerId": "msst-m-h5",
@@ -8535,12 +8639,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "msst-m",
   "teamName": "Mississippi State",
   "gender": "men",
-  "event": "M25 Skopje",
-  "round": "1/4",
+  "event": "Chisinau 2 Challenger",
+  "round": "Q1",
   "won": false,
-  "opponent": "Vladyslav Orlov",
-  "result": "6-0 6-2",
-  "date": "2026-07-03"
+  "opponent": "Joshua Sheehy",
+  "result": "6-3 6-2",
+  "date": "2026-11-29"
  },
  "msst-m-p6": {
   "playerId": "msst-m-p6",
@@ -8977,12 +9081,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "ncst-m",
   "teamName": "NC State",
   "gender": "men",
-  "event": "Ningboo Challenger",
+  "event": "Trnava Challenger",
   "round": "Q1",
-  "won": false,
-  "opponent": "Yaroslav Demin",
-  "result": "7-6(6) 6-3",
-  "date": "2026-10-26"
+  "won": true,
+  "opponent": "T. Krajcovic",
+  "result": "6-0 6-1",
+  "date": "2026-11-29"
  },
  "ncst-m-h1": {
   "playerId": "ncst-m-h1",
@@ -9965,12 +10069,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "ore-m",
   "teamName": "Oregon",
   "gender": "men",
-  "event": "Drummondville Challenger",
-  "round": "First",
-  "won": false,
-  "opponent": "James Kent Trotter",
-  "result": "3-6 6-4 6-3",
-  "date": "2026-11-18"
+  "event": "Chisinau 2 Challenger",
+  "round": "Q1",
+  "won": true,
+  "opponent": "A. Gorban",
+  "result": "6-4 6-0",
+  "date": "2026-11-29"
  },
  "ore-m-h3": {
   "playerId": "ore-m-h3",
@@ -10563,12 +10667,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "ou-m",
   "teamName": "Oklahoma",
   "gender": "men",
-  "event": "Ankara Challenger",
+  "event": "Chisinau 2 Challenger",
   "round": "Q1",
-  "won": false,
-  "opponent": "Anton Chekhov",
+  "won": true,
+  "opponent": "S Mert Ozdemir",
   "result": "6-1 6-4",
-  "date": "2026-11-22"
+  "date": "2026-11-29"
  },
  "ou-p1": {
   "playerId": "ou-p1",
@@ -13775,11 +13879,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Tennessee",
   "gender": "women",
   "event": "W15 Lousada",
-  "round": "1/2",
-  "won": true,
-  "opponent": "M. Makarova",
-  "result": "6-3 6-1",
-  "date": "2026-11-28"
+  "round": "Final",
+  "won": false,
+  "opponent": "Elza Tomase",
+  "result": "6-3 2-0 ret.",
+  "date": "2026-11-29"
  },
  "tenn-w-h4": {
   "playerId": "tenn-w-h4",
@@ -13892,11 +13996,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Texas",
   "gender": "men",
   "event": "San Salvador Challenger",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Luis Augusto Miguel",
-  "result": "7-6(4) 4-1 ret.",
-  "date": "2026-11-28"
+  "round": "Final",
+  "won": false,
+  "opponent": "Luis Carlos Alvarez Valdes",
+  "result": "7-6(5) 5-7 6-3",
+  "date": "2026-11-29"
  },
  "tex-m-h2": {
   "playerId": "tex-m-h2",
@@ -13970,11 +14074,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Texas",
   "gender": "men",
   "event": "Monastir 2 Challenger",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Kimmer Coppejans",
-  "result": "5-7 7-6(3) 2-0 ret.",
-  "date": "2026-11-28"
+  "round": "Final",
+  "won": false,
+  "opponent": "Giorgio Tabacco",
+  "result": "7-5 6-3",
+  "date": "2026-11-29"
  },
  "tex-m-n2": {
   "playerId": "tex-m-n2",
@@ -15608,11 +15712,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Georgia",
   "gender": "men",
   "event": "Hersonissos 4 Challenger",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Gilles Arnaud Bailly",
-  "result": "6-3 6-4",
-  "date": "2026-11-28"
+  "round": "Final",
+  "won": false,
+  "opponent": "Oleksandr Ovcharenko",
+  "result": "5-7 6-3 6-4",
+  "date": "2026-11-29"
  },
  "uga-m-h9": {
   "playerId": "uga-m-h9",
@@ -16244,12 +16348,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "unc-m",
   "teamName": "North Carolina",
   "gender": "men",
-  "event": "Drummondville Challenger",
+  "event": "Chisinau 2 Challenger",
   "round": "Q1",
   "won": true,
-  "opponent": "Matt Kuhar",
-  "result": "7-5 6-3",
-  "date": "2026-11-15"
+  "opponent": "Denis Klok",
+  "result": "6-4 6-2",
+  "date": "2026-11-29"
  },
  "unc-m-h4": {
   "playerId": "unc-m-h4",
@@ -16816,12 +16920,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "usd-m",
   "teamName": "San Diego",
   "gender": "men",
-  "event": "Helsinki Challenger",
+  "event": "Soma Bay Challenger",
   "round": "Q1",
   "won": false,
-  "opponent": "Luka Mikrut",
-  "result": "6-2 6-2",
-  "date": "2026-11-15"
+  "opponent": "Anton Chekhov",
+  "result": "4-6 6-4 7-6(1)",
+  "date": "2026-11-29"
  },
  "usd-m-h7": {
   "playerId": "usd-m-h7",
@@ -18246,12 +18350,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "wake-m",
   "teamName": "Wake Forest",
   "gender": "men",
-  "event": "M15 Pembroke 2",
-  "round": "1/2",
+  "event": "Soma Bay Challenger",
+  "round": "Q1",
   "won": true,
-  "opponent": "Keshav Chopra",
-  "result": "7-5 6-3",
-  "date": "2026-11-07"
+  "opponent": "B. Kirilov",
+  "result": "6-2 6-1",
+  "date": "2026-11-29"
  },
  "wake-w-n1": {
   "playerId": "wake-w-n1",
