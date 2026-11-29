@@ -4,114 +4,6 @@
 // time, null when unannounced). Consumers go through upcomingFeed.js.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "ou-m-p1",
-  "name": "Luis Alvarez",
-  "teamId": "ou-m",
-  "gender": "men",
-  "opponent": "Lucas Andrade da Silva",
-  "opponentKey": 57484,
-  "opponentPid": "sc-m-p1",
-  "opponentCountry": "Brazil",
-  "event": "San Salvador Challenger",
-  "eventRaw": "San Salvador (El Salvador) - Qualification",
-  "level": null,
-  "tour": "atp",
-  "qualifying": true,
-  "round": "SF",
-  "date": "2026-11-28",
-  "at": "2026-11-28T20:10:00Z",
-  "status": "live",
-  "score": {
-   "sets": [
-    [
-     "5",
-     "5"
-    ]
-   ],
-   "game": "0 - 0"
-  },
-  "matchKey": 12183170,
-  "tournamentKey": 14884,
-  "day": "today"
- },
- {
-  "playerId": "sc-m-p1",
-  "name": "Lucas Andrade da Silva",
-  "teamId": "sc-m",
-  "gender": "men",
-  "opponent": "Luis Alvarez",
-  "opponentKey": 10514,
-  "opponentPid": "ou-m-p1",
-  "opponentCountry": "Mexico",
-  "event": "San Salvador Challenger",
-  "eventRaw": "San Salvador (El Salvador) - Qualification",
-  "level": null,
-  "tour": "atp",
-  "qualifying": true,
-  "round": "SF",
-  "date": "2026-11-28",
-  "at": "2026-11-28T20:10:00Z",
-  "status": "live",
-  "score": {
-   "sets": [
-    [
-     "5",
-     "5"
-    ]
-   ],
-   "game": "0 - 0"
-  },
-  "matchKey": 12183170,
-  "tournamentKey": 14884,
-  "day": "today"
- },
- {
-  "playerId": "tex-m-h11",
-  "name": "Timo Legout",
-  "teamId": "tex-m",
-  "gender": "men",
-  "opponent": "Luis Augusto Miguel",
-  "opponentKey": 67442,
-  "opponentPid": null,
-  "opponentCountry": "Brazil",
-  "event": "San Salvador Challenger",
-  "eventRaw": "San Salvador (El Salvador) - Qualification",
-  "level": null,
-  "tour": "atp",
-  "qualifying": true,
-  "round": "SF",
-  "date": "2026-11-28",
-  "at": "2026-11-28T22:10:00Z",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": 12183177,
-  "tournamentKey": 14884,
-  "day": "today"
- },
- {
-  "playerId": "ncst-w-h11",
-  "name": "Priska Nugroho",
-  "teamId": "ncst-w",
-  "gender": "women",
-  "opponent": "Jensi Dipakbhai Kanabar",
-  "opponentKey": 94532,
-  "opponentPid": null,
-  "opponentCountry": "India",
-  "event": "W15 Kolkata",
-  "eventRaw": "W15 Kolkata (India)",
-  "level": "W15",
-  "tour": "wta",
-  "qualifying": false,
-  "round": "F",
-  "date": "2026-11-29",
-  "at": "2026-11-29T04:00:00Z",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": 12183185,
-  "tournamentKey": 14886,
-  "day": "tomorrow"
- },
- {
   "playerId": "mem-m-h2",
   "name": "Conor Gannon",
   "teamId": "mem-m",
@@ -128,11 +20,23 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "round": "F",
   "date": "2026-11-29",
   "at": "2026-11-29T07:30:00Z",
-  "status": "scheduled",
-  "score": null,
+  "status": "live",
+  "score": {
+   "sets": [
+    [
+     "6",
+     "2"
+    ],
+    [
+     "0",
+     "3"
+    ]
+   ],
+   "game": "0 - 0"
+  },
   "matchKey": 12183192,
   "tournamentKey": 7127,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "uga-m-h5",
@@ -150,12 +54,20 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "qualifying": false,
   "round": "F",
   "date": "2026-11-29",
-  "at": "2026-11-29T08:00:00Z",
-  "status": "scheduled",
-  "score": null,
+  "at": "2026-11-29T08:05:00Z",
+  "status": "live",
+  "score": {
+   "sets": [
+    [
+     "4",
+     "3"
+    ]
+   ],
+   "game": "15 - 30"
+  },
   "matchKey": 12183191,
   "tournamentKey": 12900,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "clem-m-p5",
@@ -173,12 +85,20 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "qualifying": true,
   "round": "SF",
   "date": "2026-11-29",
-  "at": "2026-11-29T08:00:00Z",
-  "status": "scheduled",
-  "score": null,
+  "at": "2026-11-29T08:05:00Z",
+  "status": "live",
+  "score": {
+   "sets": [
+    [
+     "3",
+     "5"
+    ]
+   ],
+   "game": "15 - 30"
+  },
   "matchKey": 12183234,
   "tournamentKey": 13315,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ore-m-h2",
@@ -189,19 +109,27 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 4503,
   "opponentPid": null,
   "opponentCountry": "Moldova",
-  "event": "Chisinau 2 - Qualification, Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova) - Qualification, Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": true,
-  "round": null,
+  "round": "SF",
   "date": "2026-11-29",
-  "at": "2026-11-29T08:30:00Z",
-  "status": "scheduled",
-  "score": null,
+  "at": "2026-11-29T08:35:00Z",
+  "status": "live",
+  "score": {
+   "sets": [
+    [
+     "0",
+     "0"
+    ]
+   ],
+   "game": "40 - 15"
+  },
   "matchKey": 12183293,
-  "tournamentKey": 0,
-  "day": "tomorrow"
+  "tournamentKey": 14904,
+  "day": "today"
  },
  {
   "playerId": "tex-m-n1",
@@ -224,7 +152,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183228,
   "tournamentKey": 14882,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "unc-m-h2",
@@ -235,19 +163,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 2101,
   "opponentPid": null,
   "opponentCountry": "World",
-  "event": "Chisinau 2 - Qualification, Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova) - Qualification, Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": true,
-  "round": null,
+  "round": "SF",
   "date": "2026-11-29",
   "at": "2026-11-29T10:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183297,
-  "tournamentKey": 0,
-  "day": "tomorrow"
+  "tournamentKey": 14904,
+  "day": "today"
  },
  {
   "playerId": "tenn-w-h3",
@@ -263,14 +191,14 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "level": "W15",
   "tour": "wta",
   "qualifying": false,
-  "round": null,
+  "round": "F",
   "date": "2026-11-29",
   "at": "2026-11-29T10:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183321,
   "tournamentKey": 3776,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "tenn-w-h7",
@@ -286,14 +214,14 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "level": "W15",
   "tour": "wta",
   "qualifying": false,
-  "round": null,
+  "round": "F",
   "date": "2026-11-29",
   "at": "2026-11-29T10:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183321,
   "tournamentKey": 3776,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "bay-m-h4",
@@ -316,7 +244,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183229,
   "tournamentKey": 13532,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "msst-m-h4",
@@ -332,14 +260,14 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "level": "M15",
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "F",
   "date": "2026-11-29",
   "at": "2026-11-29T11:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183319,
   "tournamentKey": 8328,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "wake-m-p8",
@@ -362,7 +290,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183262,
   "tournamentKey": 13480,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "usd-m-h3",
@@ -385,7 +313,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183263,
   "tournamentKey": 13480,
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ncst-m-fp370",
@@ -396,19 +324,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 112730,
   "opponentPid": null,
   "opponentCountry": null,
-  "event": "Trnava - Qualification, Hard Challenger",
-  "eventRaw": " Trnava (Slovakia) - Qualification, Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": true,
-  "round": null,
+  "round": "SF",
   "date": "2026-11-29",
   "at": "2026-11-29T12:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183310,
-  "tournamentKey": 0,
-  "day": "tomorrow"
+  "tournamentKey": 14905,
+  "day": "today"
  },
  {
   "playerId": "ou-m-p6",
@@ -419,19 +347,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 13025,
   "opponentPid": null,
   "opponentCountry": "Turkey",
-  "event": "Chisinau 2 - Qualification, Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova) - Qualification, Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": true,
-  "round": null,
+  "round": "SF",
   "date": "2026-11-29",
   "at": "2026-11-29T13:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183303,
-  "tournamentKey": 0,
-  "day": "tomorrow"
+  "tournamentKey": 14904,
+  "day": "today"
  },
  {
   "playerId": "msst-m-p4",
@@ -442,19 +370,134 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 1254,
   "opponentPid": null,
   "opponentCountry": "USA",
-  "event": "Chisinau 2 - Qualification, Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova) - Qualification, Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": true,
-  "round": null,
+  "round": "SF",
   "date": "2026-11-29",
   "at": "2026-11-29T13:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183304,
-  "tournamentKey": 0,
-  "day": "tomorrow"
+  "tournamentKey": 14904,
+  "day": "today"
+ },
+ {
+  "playerId": "lsu-m-p8",
+  "name": "Alessio Vasquez",
+  "teamId": "lsu-m",
+  "gender": "men",
+  "opponent": "Tomas Martinez",
+  "opponentKey": 58881,
+  "opponentPid": null,
+  "opponentCountry": "Argentina",
+  "event": "Temuco Challenger",
+  "eventRaw": "Temuco",
+  "level": null,
+  "tour": "atp",
+  "qualifying": true,
+  "round": "SF",
+  "date": "2026-11-29",
+  "at": "2026-11-29T16:30:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183368,
+  "tournamentKey": 8312,
+  "day": "today"
+ },
+ {
+  "playerId": "fla-m-p4",
+  "name": "Adhithya Ganesan",
+  "teamId": "fla-m",
+  "gender": "men",
+  "opponent": "Andres Urrea",
+  "opponentKey": 13928,
+  "opponentPid": null,
+  "opponentCountry": "Colombia",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": true,
+  "round": "SF",
+  "date": "2026-11-29",
+  "at": "2026-11-29T16:30:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183389,
+  "tournamentKey": 13512,
+  "day": "today"
+ },
+ {
+  "playerId": "fla-m-h1",
+  "name": "Axel Nefve",
+  "teamId": "fla-m",
+  "gender": "men",
+  "opponent": "Jayson Blando",
+  "opponentKey": 108046,
+  "opponentPid": null,
+  "opponentCountry": "USA",
+  "event": "Temuco Challenger",
+  "eventRaw": "Temuco",
+  "level": null,
+  "tour": "atp",
+  "qualifying": true,
+  "round": "SF",
+  "date": "2026-11-29",
+  "at": "2026-11-29T18:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183371,
+  "tournamentKey": 8312,
+  "day": "today"
+ },
+ {
+  "playerId": "tex-m-h11",
+  "name": "Timo Legout",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Luis Alvarez",
+  "opponentKey": 10514,
+  "opponentPid": "ou-m-p1",
+  "opponentCountry": "Mexico",
+  "event": "San Salvador Challenger",
+  "eventRaw": "San Salvador (El Salvador) - Qualification",
+  "level": null,
+  "tour": "atp",
+  "qualifying": true,
+  "round": "F",
+  "date": "2026-11-29",
+  "at": "2026-11-29T18:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183395,
+  "tournamentKey": 14884,
+  "day": "today"
+ },
+ {
+  "playerId": "ou-m-p1",
+  "name": "Luis Alvarez",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Timo Legout",
+  "opponentKey": 916,
+  "opponentPid": "tex-m-h11",
+  "opponentCountry": "France",
+  "event": "San Salvador Challenger",
+  "eventRaw": "San Salvador (El Salvador) - Qualification",
+  "level": null,
+  "tour": "atp",
+  "qualifying": true,
+  "round": "F",
+  "date": "2026-11-29",
+  "at": "2026-11-29T18:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183395,
+  "tournamentKey": 14884,
+  "day": "today"
  },
  {
   "playerId": "wake-m-h17",
@@ -477,7 +520,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183244,
   "tournamentKey": 13315,
-  "day": null
+  "day": "tomorrow"
  },
  {
   "playerId": "corn-m-h6",
@@ -500,7 +543,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183245,
   "tournamentKey": 13315,
-  "day": null
+  "day": "tomorrow"
  },
  {
   "playerId": "wake-m-p5",
@@ -523,7 +566,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": 12183250,
   "tournamentKey": 13315,
-  "day": null
+  "day": "tomorrow"
  },
  {
   "playerId": "pepp-m-h1",
@@ -534,19 +577,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 14641,
   "opponentPid": null,
   "opponentCountry": "Netherlands",
-  "event": "Chisinau 2 , Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova), Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T08:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183327,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14904,
+  "day": "tomorrow"
  },
  {
   "playerId": "mich-m-h4",
@@ -557,19 +600,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 100794,
   "opponentPid": null,
   "opponentCountry": "Uzbekistan",
-  "event": "Chisinau 2 , Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova), Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T08:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183328,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14904,
+  "day": "tomorrow"
  },
  {
   "playerId": "tex-m-p9",
@@ -580,19 +623,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 569,
   "opponentPid": null,
   "opponentCountry": "Kazakhstan",
-  "event": "Chisinau 2 , Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova), Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T08:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183330,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14904,
+  "day": "tomorrow"
  },
  {
   "playerId": "ala-m-h4",
@@ -603,19 +646,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 1202,
   "opponentPid": null,
   "opponentCountry": "Georgia",
-  "event": "Chisinau 2 , Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova), Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T08:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183331,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14904,
+  "day": "tomorrow"
  },
  {
   "playerId": "tenn-m-h7",
@@ -626,19 +669,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 8733,
   "opponentPid": null,
   "opponentCountry": "North Macedonia",
-  "event": "Chisinau 2 , Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova), Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T08:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183332,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14904,
+  "day": "tomorrow"
  },
  {
   "playerId": "msst-m-p8",
@@ -649,19 +692,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 1303,
   "opponentPid": null,
   "opponentCountry": "Georgia",
-  "event": "Chisinau 2 , Hard Challenger",
-  "eventRaw": " Chisinau 2 (Moldova), Hard (Indoor)",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T08:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183333,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14904,
+  "day": "tomorrow"
  },
  {
   "playerId": "ncst-m-h3",
@@ -672,19 +715,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 2241,
   "opponentPid": null,
   "opponentCountry": "Czech Republic",
-  "event": "Trnava , Hard Challenger",
-  "eventRaw": " Trnava (Slovakia), Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183336,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14905,
+  "day": "tomorrow"
  },
  {
   "playerId": "tcu-m-p3",
@@ -695,19 +738,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 1056,
   "opponentPid": null,
   "opponentCountry": "USA",
-  "event": "Trnava , Hard Challenger",
-  "eventRaw": " Trnava (Slovakia), Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183337,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14905,
+  "day": "tomorrow"
  },
  {
   "playerId": "ill-m-h3",
@@ -718,19 +761,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 899,
   "opponentPid": null,
   "opponentCountry": "Czech Republic",
-  "event": "Trnava , Hard Challenger",
-  "eventRaw": " Trnava (Slovakia), Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183338,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14905,
+  "day": "tomorrow"
  },
  {
   "playerId": "ill-m-fp217",
@@ -741,19 +784,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 1206,
   "opponentPid": null,
   "opponentCountry": "France",
-  "event": "Trnava , Hard Challenger",
-  "eventRaw": " Trnava (Slovakia), Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183339,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14905,
+  "day": "tomorrow"
  },
  {
   "playerId": "tcu-m-h5",
@@ -764,19 +807,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 3710,
   "opponentPid": "osu-m-h4",
   "opponentCountry": "USA",
-  "event": "Trnava , Hard Challenger",
-  "eventRaw": " Trnava (Slovakia), Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183340,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14905,
+  "day": "tomorrow"
  },
  {
   "playerId": "osu-m-h4",
@@ -787,19 +830,19 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponentKey": 37938,
   "opponentPid": "tcu-m-h5",
   "opponentCountry": "United Kingdom",
-  "event": "Trnava , Hard Challenger",
-  "eventRaw": " Trnava (Slovakia), Hard (Indoor)",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
   "level": null,
   "tour": "atp",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183340,
-  "tournamentKey": 0,
-  "day": null
+  "tournamentKey": 14905,
+  "day": "tomorrow"
  },
  {
   "playerId": "miss-p7",
@@ -815,14 +858,14 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "level": null,
   "tour": "wta",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183350,
   "tournamentKey": 5089,
-  "day": null
+  "day": "tomorrow"
  },
  {
   "playerId": "ku-w-h3",
@@ -838,20 +881,706 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "level": null,
   "tour": "wta",
   "qualifying": false,
-  "round": null,
+  "round": "R32",
   "date": "2026-11-30",
   "at": "2026-11-30T09:00:00Z",
   "status": "scheduled",
   "score": null,
   "matchKey": 12183357,
   "tournamentKey": 5089,
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "bay-m-h11",
+  "name": "Matias Soto",
+  "teamId": "bay-m",
+  "gender": "men",
+  "opponent": "Preston Brown",
+  "opponentKey": 1232,
+  "opponentPid": null,
+  "opponentCountry": "USA",
+  "event": "Temuco Challenger",
+  "eventRaw": "Temuco",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R32",
+  "date": "2026-11-30",
+  "at": "2026-11-30T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183377,
+  "tournamentKey": 8312,
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "uk-m-h14",
+  "name": "Alafia Ayeni",
+  "teamId": "uk-m",
+  "gender": "men",
+  "opponent": "Paulo Andre Saraiva Dos Santos",
+  "opponentKey": 10508,
+  "opponentPid": null,
+  "opponentCountry": "Brazil",
+  "event": "Temuco Challenger",
+  "eventRaw": "Temuco",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R32",
+  "date": "2026-11-30",
+  "at": "2026-11-30T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183383,
+  "tournamentKey": 8312,
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "sc-m-p1",
+  "name": "Lucas Andrade da Silva",
+  "teamId": "sc-m",
+  "gender": "men",
+  "opponent": "Johan Rodriguez",
+  "opponentKey": 9221,
+  "opponentPid": "ou-m-p5",
+  "opponentCountry": "Colombia",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R32",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183397,
+  "tournamentKey": 13512,
+  "day": null
+ },
+ {
+  "playerId": "ou-m-p5",
+  "name": "Johan Rodriguez",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Lucas Andrade da Silva",
+  "opponentKey": 57484,
+  "opponentPid": "sc-m-p1",
+  "opponentCountry": "Brazil",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R32",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183397,
+  "tournamentKey": 13512,
+  "day": null
+ },
+ {
+  "playerId": "tenn-m-h10",
+  "name": "Blaise Bicknell",
+  "teamId": "tenn-m",
+  "gender": "men",
+  "opponent": "Samuel Heredia",
+  "opponentKey": 66890,
+  "opponentPid": null,
+  "opponentCountry": "Colombia",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R32",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183398,
+  "tournamentKey": 13512,
   "day": null
  }
 ];
 
-export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
+export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [
+ {
+  "playerIds": [
+   "sc-w-h2"
+  ],
+  "names": [
+   "Ayana Akli"
+  ],
+  "teamIds": [
+   "sc-w"
+  ],
+  "gender": "women",
+  "partner": "Abigail Rencheli",
+  "opponents": "Nuria Brancaccio / Ipek Oz",
+  "event": "Buenos Aires Challenger",
+  "eventRaw": "Buenos Aires",
+  "level": null,
+  "tour": "wta",
+  "qualifying": false,
+  "round": "F",
+  "date": "2026-11-29",
+  "at": "2026-11-29T14:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183362,
+  "tournamentKey": 4872,
+  "day": "today"
+ },
+ {
+  "playerIds": [
+   "tex-m-p9"
+  ],
+  "names": [
+   "Kalin Ivanovski"
+  ],
+  "teamIds": [
+   "tex-m"
+  ],
+  "gender": "men",
+  "partner": "Denis Klok",
+  "opponents": "Jose Bianchi Juan / Joshua Sheehy",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183197,
+  "tournamentKey": 14902,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "unc-m-h2"
+  ],
+  "names": [
+   "Vladislav Melnic"
+  ],
+  "teamIds": [
+   "unc-m"
+  ],
+  "gender": "men",
+  "partner": "Nikita Belozertsev",
+  "opponents": "Filip Planinsek / Oleg Prihodko",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183198,
+  "tournamentKey": 14902,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "ala-m-h4"
+  ],
+  "names": [
+   "Filip Planinsek"
+  ],
+  "teamIds": [
+   "ala-m"
+  ],
+  "gender": "men",
+  "partner": "Oleg Prihodko",
+  "opponents": "Nikita Belozertsev / Vladislav Melnic",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183198,
+  "tournamentKey": 14902,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "pepp-m-h1"
+  ],
+  "names": [
+   "Daniel De Jonge"
+  ],
+  "teamIds": [
+   "pepp-m"
+  ],
+  "gender": "men",
+  "partner": "J. Opitz",
+  "opponents": "J. MacKinlay / O. Okonkwo",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183199,
+  "tournamentKey": 14902,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "ore-m-h2"
+  ],
+  "names": [
+   "Joshua Charlton"
+  ],
+  "teamIds": [
+   "ore-m"
+  ],
+  "gender": "men",
+  "partner": "Ben Jones",
+  "opponents": "Radu Albot / Denis Yevseyev",
+  "event": "Chisinau 2 Challenger",
+  "eventRaw": "Chisinau 2 (Moldova)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183203,
+  "tournamentKey": 14902,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "clem-m-p5"
+  ],
+  "names": [
+   "Viktor Markov"
+  ],
+  "teamIds": [
+   "clem-m"
+  ],
+  "gender": "men",
+  "partner": "A. Vasilev",
+  "opponents": "Nicola Ion / Ioannis Kountourakis",
+  "event": "Hersonissos 4 Challenger",
+  "eventRaw": "Hersonissos 5",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183210,
+  "tournamentKey": 13316,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "wake-m-p8"
+  ],
+  "names": [
+   "Kacper Szymkowiak"
+  ],
+  "teamIds": [
+   "wake-m"
+  ],
+  "gender": "men",
+  "partner": "M. Cerny",
+  "opponents": "Anthony Genov / G. Lazarov",
+  "event": "Soma Bay Challenger",
+  "eventRaw": "Soma Bay",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183214,
+  "tournamentKey": 13481,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "usd-m-h3"
+  ],
+  "names": [
+   "Iiro Vasa"
+  ],
+  "teamIds": [
+   "usd-m"
+  ],
+  "gender": "men",
+  "partner": "Christopher Papa",
+  "opponents": "Francesco Filippo Garbero / M. Sciahbasi",
+  "event": "Soma Bay Challenger",
+  "eventRaw": "Soma Bay",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183218,
+  "tournamentKey": 13481,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "usc-m-h3"
+  ],
+  "names": [
+   "Peter Makk"
+  ],
+  "teamIds": [
+   "usc-m"
+  ],
+  "gender": "men",
+  "partner": "Wojciech Marek",
+  "opponents": "Egor Agafonov / Maxim Zhukov",
+  "event": "Soma Bay Challenger",
+  "eventRaw": "Soma Bay",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T08:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183219,
+  "tournamentKey": 13481,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "osu-m-h4"
+  ],
+  "names": [
+   "Cannon Kingsley"
+  ],
+  "teamIds": [
+   "osu-m"
+  ],
+  "gender": "men",
+  "partner": "David Martinez Luis",
+  "opponents": "Bily / T. Krajcovic",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T09:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183221,
+  "tournamentKey": 14903,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "ill-m-h3",
+   "ill-m-fp217"
+  ],
+  "names": [
+   "Hunter Heck",
+   "Kenta Miyoshi"
+  ],
+  "teamIds": [
+   "ill-m",
+   "ill-m"
+  ],
+  "gender": "men",
+  "partner": null,
+  "opponents": "Dominik Recek / Daniel Siniakov",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T09:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183222,
+  "tournamentKey": 14903,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "ncst-m-fp370"
+  ],
+  "names": [
+   "Martin Borisiouk"
+  ],
+  "teamIds": [
+   "ncst-m"
+  ],
+  "gender": "men",
+  "partner": "G. Young",
+  "opponents": "A. Braynin / Stepan Pecak",
+  "event": "Trnava Challenger",
+  "eventRaw": "Trnava (Slovakia)",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T09:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183227,
+  "tournamentKey": 14903,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "uk-m-h14"
+  ],
+  "names": [
+   "Alafia Ayeni"
+  ],
+  "teamIds": [
+   "uk-m"
+  ],
+  "gender": "men",
+  "partner": "Thomas John Fancutt",
+  "opponents": "R. Dickerson / Paulo Andre Saraiva Dos Santos",
+  "event": "Temuco Challenger",
+  "eventRaw": "Temuco",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T13:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183288,
+  "tournamentKey": 8324,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "bay-m-h11"
+  ],
+  "names": [
+   "Matias Soto"
+  ],
+  "teamIds": [
+   "bay-m"
+  ],
+  "gender": "men",
+  "partner": "Milledge Cossu",
+  "opponents": "Wilson Leite / Couto Loureiro Joao Victor",
+  "event": "Temuco Challenger",
+  "eventRaw": "Temuco",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T13:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183289,
+  "tournamentKey": 8324,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "sc-m-p1"
+  ],
+  "names": [
+   "Lucas Andrade da Silva"
+  ],
+  "teamIds": [
+   "sc-m"
+  ],
+  "gender": "men",
+  "partner": "Mateus Alves",
+  "opponents": "Cristian Rodriguez / Johan Rodriguez",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183276,
+  "tournamentKey": 13511,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "ou-m-p5"
+  ],
+  "names": [
+   "Johan Rodriguez"
+  ],
+  "teamIds": [
+   "ou-m"
+  ],
+  "gender": "men",
+  "partner": "Cristian Rodriguez",
+  "opponents": "Mateus Alves / Lucas Andrade da Silva",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183276,
+  "tournamentKey": 13511,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "ou-m-n4"
+  ],
+  "names": [
+   "Luciano Emanuel Ambrogi"
+  ],
+  "teamIds": [
+   "ou-m"
+  ],
+  "gender": "men",
+  "partner": "Tomas Farjat",
+  "opponents": "B. Oliveira / Natan Rodrigues",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183277,
+  "tournamentKey": 13511,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "lou-m-h7"
+  ],
+  "names": [
+   "Natan Rodrigues"
+  ],
+  "teamIds": [
+   "lou-m"
+  ],
+  "gender": "men",
+  "partner": "B. Oliveira",
+  "opponents": "Luciano Emanuel Ambrogi / Tomas Farjat",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183277,
+  "tournamentKey": 13511,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "tenn-m-h10"
+  ],
+  "names": [
+   "Blaise Bicknell"
+  ],
+  "teamIds": [
+   "tenn-m"
+  ],
+  "gender": "men",
+  "partner": "Jesse Flores",
+  "opponents": "Matteo Covato / Gray Voelzke",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183278,
+  "tournamentKey": 13511,
+  "day": null
+ },
+ {
+  "playerIds": [
+   "fla-m-p1"
+  ],
+  "names": [
+   "Lorenzo Claverie"
+  ],
+  "teamIds": [
+   "fla-m"
+  ],
+  "gender": "men",
+  "partner": "Benjamin Perez",
+  "opponents": "Juan Sebastian Osorio / S. Serrano",
+  "event": "Bogota 4 Challenger",
+  "eventRaw": "Bogota 4",
+  "level": null,
+  "tour": "atp",
+  "qualifying": false,
+  "round": "R16",
+  "date": "2026-12-01",
+  "at": "2026-12-01T15:00:00Z",
+  "status": "scheduled",
+  "score": null,
+  "matchKey": 12183281,
+  "tournamentKey": 13511,
+  "day": null
+ }
+];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-11-28","2026-11-29","2026-11-30"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-11-29","2026-11-30","2026-12-01"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
