@@ -1,6 +1,6 @@
 {
- "version": "01e9a8f671",
- "asOf": "2026-11-29",
+ "version": "5e0e2a2509",
+ "asOf": "2026-11-30",
  "files": {
   "proRankings.js": {
    "hash": "3028505271",
@@ -51,7 +51,7 @@
    "bytes": 118401
   },
   "itaTournaments.js": {
-   "hash": "5013be4676",
+   "hash": "e178f68165",
    "bytes": 4022687
   },
   "rankHistory.js": {
