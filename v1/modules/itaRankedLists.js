@@ -5,924 +5,924 @@
 export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.itaRankedLists ?? {
  "singles": {
   "women": {
-   "listId": "2026-27_d1_women_singles_p2_v1",
-   "listDate": "2026-08-25",
+   "listId": "2026-27_d1_women_singles_p4_v1",
+   "listDate": "2026-11-24",
    "rows": [
     {
      "rank": 1,
-     "name": "Lucciana Perez",
-     "school": "Texas A&M University",
-     "teamId": "tamu-w",
-     "pid": "tamu-p5"
-    },
-    {
-     "rank": 2,
-     "name": "Carmen Andreea Herea",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pid": "tex-p5"
-    },
-    {
-     "rank": 3,
      "name": "Luciana Perry",
      "school": "Ohio State",
      "teamId": "osu-w",
      "pid": "osu-w-p9"
     },
     {
-     "rank": 4,
-     "name": "Teah Chavez",
-     "school": "Ohio State",
-     "teamId": "osu-w",
-     "pid": "osu-w-p3"
-    },
-    {
-     "rank": 5,
-     "name": "Aysegul Mert",
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pid": "uga-p7"
-    },
-    {
-     "rank": 6,
-     "name": "Piper Charney",
-     "school": "University of Michigan",
-     "teamId": "mich-w",
-     "pid": "mich-w-p3"
-    },
-    {
-     "rank": 7,
-     "name": "Irina Balus",
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pid": "duke-w-p2"
-    },
-    {
-     "rank": 8,
-     "name": "Cadence Brace",
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pid": "lsu-p8"
-    },
-    {
-     "rank": 9,
-     "name": "Evialina Laskevich",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-p4"
-    },
-    {
-     "rank": 10,
-     "name": "Mia Slama",
-     "school": "NC State",
-     "teamId": "ncst-w",
-     "pid": "ncst-w-p7"
-    },
-    {
-     "rank": 11,
-     "name": "Jana Hossam Salah",
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pid": "fla-w-n1"
-    },
-    {
-     "rank": 12,
-     "name": "Amelie Van Impe",
-     "school": "SMU",
-     "teamId": "smu-w",
-     "pid": "smu-w-p9"
-    },
-    {
-     "rank": 13,
-     "name": "Mayu Crossley",
-     "school": "UCLA",
-     "teamId": "ucla-w",
-     "pid": "ucla-w-p7"
-    },
-    {
-     "rank": 14,
-     "name": "Valeria Ray",
-     "school": "Vanderbilt",
-     "teamId": "van-w",
-     "pid": "van-p5"
-    },
-    {
-     "rank": 15,
-     "name": "Emilija Tverijonaite",
-     "school": "Arizona State",
-     "teamId": "asu-w",
-     "pid": "asu-w-p4"
-    },
-    {
-     "rank": 16,
-     "name": "Anastasiia Grechkina",
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pid": "pepp-w-p2"
-    },
-    {
-     "rank": 17,
-     "name": "Valery Gynina",
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pid": "fla-p3"
-    },
-    {
-     "rank": 18,
-     "name": "Valerie Glozman",
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pid": "stan-w-p1"
-    },
-    {
-     "rank": 19,
-     "name": "Monika Ekstrand",
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pid": "stan-w-p4"
-    },
-    {
-     "rank": 20,
-     "name": "Ziva Falkner",
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pid": "pepp-w-p1"
-    },
-    {
-     "rank": 21,
-     "name": "Tatum Evans",
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-w",
-     "pid": "unc-w-p3"
-    },
-    {
-     "rank": 22,
-     "name": "Edda Mamedova",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-p5"
-    },
-    {
-     "rank": 23,
-     "name": "Kaitlyn Carnicella",
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-w",
-     "pid": "sc-p4"
-    },
-    {
-     "rank": 24,
-     "name": "Helena Buchwald",
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-w",
-     "pid": "sc-p3"
-    },
-    {
-     "rank": 25,
-     "name": "Sonja Zhiyenbayeva",
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pid": "pepp-w-p7"
-    },
-    {
-     "rank": 26,
-     "name": "Rose Marie Nijkamp",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pid": "tex-w-n1"
-    },
-    {
-     "rank": 27,
-     "name": "Deniz Dilek",
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pid": "uga-p2"
-    },
-    {
-     "rank": 28,
-     "name": "Johanne Svendsen",
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-w",
-     "pid": "cal-w-p8"
-    },
-    {
-     "rank": 29,
-     "name": "Alyssa Ahn",
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pid": "stan-w-p3"
-    },
-    {
-     "rank": 30,
-     "name": "Gabia Paskauskas",
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pid": "fla-p7"
-    },
-    {
-     "rank": 31,
-     "name": "Aspen Schuman",
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pid": "duke-w-p6"
-    },
-    {
-     "rank": 32,
-     "name": "Vivian Yang",
-     "school": "University of Virginia",
-     "teamId": "uva-w",
-     "pid": "uva-w-p8"
-    },
-    {
-     "rank": 33,
-     "name": "Lavinia Tanasie",
-     "school": "NC State",
-     "teamId": "ncst-w",
-     "pid": "ncst-w-p9"
-    },
-    {
-     "rank": 34,
-     "name": "Ashton Bowers",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p2"
-    },
-    {
-     "rank": 35,
-     "name": "Eszter Meri",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pid": "tex-p9"
-    },
-    {
-     "rank": 36,
-     "name": "Ekaterina Ivanova",
-     "school": "University Of Wisconsin, Madison",
-     "teamId": "wisc-w",
-     "pid": "wisc-w-p3"
-    },
-    {
-     "rank": 37,
-     "name": "Sophia Cisse-Ignatiev",
-     "school": "Ohio State",
-     "teamId": "osu-w",
-     "pid": "osu-w-p4"
-    },
-    {
-     "rank": 38,
-     "name": "Anastasiia Gureva",
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pid": "uga-p5"
-    },
-    {
-     "rank": 39,
-     "name": "Nao Nishino",
-     "school": "Ohio State",
-     "teamId": "osu-w",
-     "pid": "osu-w-p6"
-    },
-    {
-     "rank": 40,
-     "name": "Rinon Okuwaki",
-     "school": "University Of Tennessee, Knoxville",
-     "teamId": "tenn-w",
-     "pid": "tenn-w-n3"
-    },
-    {
-     "rank": 41,
-     "name": "Ella McDonald",
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pid": "lsu-p1"
-    },
-    {
-     "rank": 42,
-     "name": "Kyoka Kubo",
-     "school": "University of Kansas",
-     "teamId": "ku-w",
-     "pid": "ku-w-p6"
-    },
-    {
-     "rank": 43,
-     "name": "Sophie Llewellyn",
-     "school": "SMU",
-     "teamId": "smu-w",
-     "pid": "smu-w-p5"
-    },
-    {
-     "rank": 44,
-     "name": "Mia Mack",
-     "school": "University Of Iowa",
-     "teamId": "iowa-w",
-     "pid": "iowa-w-p3"
-    },
-    {
-     "rank": 45,
-     "name": "Ava Esposito",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p4"
-    },
-    {
-     "rank": 46,
-     "name": "Bianca Molnar",
-     "school": "University of Notre Dame",
-     "teamId": "nd-w",
-     "pid": "nd-w-p10"
-    },
-    {
-     "rank": 47,
-     "name": "Raquel Caballero Chica",
-     "school": "TCU",
-     "teamId": "tcu-w",
-     "pid": "tcu-w-p1"
-    },
-    {
-     "rank": 48,
+     "rank": 2,
      "name": "Katie Rolls",
      "school": "University of Virginia",
      "teamId": "uva-w",
      "pid": "uva-w-p7"
     },
     {
-     "rank": 49,
-     "name": "Kristina Paskauskas",
-     "school": "Texas A&M University",
-     "teamId": "tamu-w",
-     "pid": "tamu-w-n1"
+     "rank": 3,
+     "name": "Nao Nishino",
+     "school": "Ohio State",
+     "teamId": "osu-w",
+     "pid": "osu-w-p6"
     },
     {
-     "rank": 50,
-     "name": "Reese Miller",
-     "school": "University of Michigan",
-     "teamId": "mich-w",
-     "pid": "mich-w-p7"
-    },
-    {
-     "rank": 51,
-     "name": "Mao Mushika",
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-w",
-     "pid": "cal-w-p6"
-    },
-    {
-     "rank": 52,
-     "name": "Gian Octa",
-     "school": "Boston College",
-     "teamId": "bc-w",
-     "pid": "bc-w-p6"
-    },
-    {
-     "rank": 53,
-     "name": "Zuzanna Kubacha",
-     "school": "Baylor University",
-     "teamId": "bay-w",
-     "pid": "bay-w-p4"
-    },
-    {
-     "rank": 54,
-     "name": "Emma Dong",
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pid": "uga-p3"
-    },
-    {
-     "rank": 55,
-     "name": "Stephanie Yakoff",
-     "school": "Harvard",
-     "teamId": "harv-w",
-     "pid": "harv-w-p11"
-    },
-    {
-     "rank": 56,
-     "name": "Julia Zhu",
-     "school": "University of Kentucky",
-     "teamId": "uk-w",
-     "pid": "uk-p10"
-    },
-    {
-     "rank": 57,
-     "name": "Margot Phanthala",
-     "school": "Columbia",
-     "teamId": "colum-w",
-     "pid": "colum-w-n2"
-    },
-    {
-     "rank": 58,
-     "name": "Liv Hovde",
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pid": "duke-w-p3"
-    },
-    {
-     "rank": 59,
-     "name": "Eugenia Zozaya Menendez",
-     "school": "University of Virginia",
-     "teamId": "uva-w",
-     "pid": "uva-w-p9"
-    },
-    {
-     "rank": 60,
-     "name": "Lexington Reed",
-     "school": "Texas A&M University",
-     "teamId": "tamu-w",
-     "pid": "tamu-p8"
-    },
-    {
-     "rank": 61,
-     "name": "Grace Levelston",
-     "school": "Southern California",
-     "teamId": null,
-     "pid": null
-    },
-    {
-     "rank": 62,
-     "name": "Eva Shaw",
-     "school": "Florida State",
-     "teamId": "fsu-w",
-     "pid": "fsu-w-p9"
-    },
-    {
-     "rank": 63,
-     "name": "Addison Lanton",
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pid": "lsu-p4"
-    },
-    {
-     "rank": 64,
-     "name": "Emily Sartz -Lunde",
-     "school": "University of Michigan",
-     "teamId": "mich-w",
-     "pid": "mich-w-fp400"
-    },
-    {
-     "rank": 65,
-     "name": "Emma Kamper",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p6"
-    },
-    {
-     "rank": 66,
-     "name": "Maria de la Paz Alberto",
-     "school": "Iowa State",
-     "teamId": "isu-w",
-     "pid": "isu-w-fp358"
-    },
-    {
-     "rank": 67,
-     "name": "Isabelle Lacy",
-     "school": "University of Virginia",
-     "teamId": "uva-w",
-     "pid": "uva-w-p4"
-    },
-    {
-     "rank": 68,
-     "name": "Lucie Pawlak",
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pid": "fla-p8"
-    },
-    {
-     "rank": 69,
-     "name": "Kira Matushkina",
-     "school": "TCU",
-     "teamId": "tcu-w",
-     "pid": "tcu-w-p6"
-    },
-    {
-     "rank": 70,
-     "name": "Chantal Sauvant",
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pid": "pepp-w-p6"
-    },
-    {
-     "rank": 71,
-     "name": "Oliwia Orlinska",
-     "school": "University of Maryland, College Park",
-     "teamId": "umd-w",
-     "pid": "umd-w-p9"
-    },
-    {
-     "rank": 72,
-     "name": "Olivia Lincer",
-     "school": "Texas A&M University",
-     "teamId": "tamu-w",
-     "pid": "tamu-w-n2"
-    },
-    {
-     "rank": 73,
-     "name": "Alice Ferlito",
-     "school": "Princeton",
-     "teamId": "prin-w",
-     "pid": "prin-w-p4"
-    },
-    {
-     "rank": 74,
-     "name": "Hannah Read",
-     "school": "University of San Diego",
-     "teamId": "usd-w",
-     "pid": "usd-w-p7"
-    },
-    {
-     "rank": 75,
-     "name": "Elizabeth Ionescu",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pid": "tex-p6"
-    },
-    {
-     "rank": 76,
-     "name": "Olivia Benton",
-     "school": "Boston College",
-     "teamId": "bc-w",
-     "pid": "bc-w-p2"
-    },
-    {
-     "rank": 77,
-     "name": "Jantje Tilbuerger",
-     "school": "University Of Central Florida",
-     "teamId": "ucf-w",
-     "pid": "ucf-w-p9"
-    },
-    {
-     "rank": 78,
-     "name": "Merna Refaat",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p10"
-    },
-    {
-     "rank": 79,
-     "name": "Nina Vargova",
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pid": "duke-w-n1"
-    },
-    {
-     "rank": 80,
-     "name": "Linea Bajraliu",
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pid": "uga-w-n3"
-    },
-    {
-     "rank": 81,
-     "name": "Mimi Xu",
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pid": "duke-w-n2"
-    },
-    {
-     "rank": 82,
-     "name": "Brooke Black",
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pid": "fla-p1"
-    },
-    {
-     "rank": 83,
-     "name": "Duru Soke",
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pid": "pepp-w-p5"
-    },
-    {
-     "rank": 84,
-     "name": "Reina Goto",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-w-n3"
-    },
-    {
-     "rank": 85,
-     "name": "Alexis Nguyen",
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-w",
-     "pid": "unc-w-n1"
-    },
-    {
-     "rank": 86,
-     "name": "Carolina Kuhl",
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pid": "lsu-p5"
-    },
-    {
-     "rank": 87,
-     "name": "Alexis Blokhina",
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pid": "stan-w-p7"
-    },
-    {
-     "rank": 88,
-     "name": "Lucia Peyre",
-     "school": "Oklahoma State University",
-     "teamId": "okst-w",
-     "pid": "okst-w-p6"
-    },
-    {
-     "rank": 89,
-     "name": "Krisha Mahendran",
-     "school": "Southern California",
-     "teamId": null,
-     "pid": null
-    },
-    {
-     "rank": 90,
-     "name": "Aishi Das",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p3"
-    },
-    {
-     "rank": 91,
-     "name": "Chloe Noel",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-p7"
-    },
-    {
-     "rank": 92,
-     "name": "Yara Bartashevich",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p1"
-    },
-    {
-     "rank": 93,
-     "name": "Divna Ratkovic",
-     "school": "Rice",
-     "teamId": "rice-w",
-     "pid": "rice-w-p8"
-    },
-    {
-     "rank": 94,
-     "name": "Joanna Kennedy",
-     "school": "Florida State",
-     "teamId": "fsu-w",
-     "pid": "fsu-w-p6"
-    },
-    {
-     "rank": 95,
-     "name": "Nicole Khirin",
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-w",
-     "pid": "unc-w-n3"
-    },
-    {
-     "rank": 96,
-     "name": "Emma Ghirardato",
-     "school": "University of Maryland, College Park",
-     "teamId": "umd-w",
-     "pid": "umd-w-p5"
-    },
-    {
-     "rank": 97,
-     "name": "Maya Iyengar",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-w-n1"
-    },
-    {
-     "rank": 98,
-     "name": "Allegra Korpanec Davies",
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pid": "fla-w-n2"
-    },
-    {
-     "rank": 99,
-     "name": "Valerie Shue",
-     "school": "Texas Tech",
-     "teamId": "ttu-w",
-     "pid": "ttu-w-p7"
-    },
-    {
-     "rank": 100,
-     "name": "Melisa Ercan",
-     "school": "Tulsa",
-     "teamId": "tulsa-w",
-     "pid": "tulsa-w-n5"
-    },
-    {
-     "rank": 101,
-     "name": "Aya El Aouni",
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pid": "lsu-w-n2"
-    },
-    {
-     "rank": 102,
-     "name": "Kate Fakih",
-     "school": "UCLA",
-     "teamId": "ucla-w",
-     "pid": "ucla-w-p9"
-    },
-    {
-     "rank": 103,
-     "name": "Alian Zack",
-     "school": "Baylor University",
-     "teamId": "bay-w",
-     "pid": "bay-w-p8"
-    },
-    {
-     "rank": 104,
-     "name": "Christasha McNeil",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pid": "tex-p8"
-    },
-    {
-     "rank": 105,
-     "name": "Ekaterina Maklakova",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-w-n2"
-    },
-    {
-     "rank": 106,
-     "name": "Artemis Aslanisvili",
-     "school": "Vanderbilt",
-     "teamId": "van-w",
-     "pid": "van-w-n1"
-    },
-    {
-     "rank": 107,
-     "name": "Leonie Moeller",
-     "school": "Memphis",
-     "teamId": "mem-w",
-     "pid": "mem-w-p5"
-    },
-    {
-     "rank": 108,
-     "name": "Zoie Epps",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-w-n1"
-    },
-    {
-     "rank": 109,
-     "name": "Salakthip Ounmang",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-p8"
-    },
-    {
-     "rank": 110,
-     "name": "Peyton Capuano",
-     "school": "Dartmouth College",
-     "teamId": "dart-w",
-     "pid": "dart-w-p1"
-    },
-    {
-     "rank": 111,
-     "name": "Arianna Zucchini",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pid": "tex-w-n2"
-    },
-    {
-     "rank": 112,
-     "name": "Shannon Lam",
-     "school": "University of Virginia",
-     "teamId": "uva-w",
-     "pid": "uva-w-p5"
-    },
-    {
-     "rank": 113,
+     "rank": 4,
      "name": "Ranah Akua Stoiber",
      "school": "University Of Georgia",
      "teamId": "uga-w",
      "pid": "uga-w-n5"
     },
     {
-     "rank": 114,
-     "name": "Gloriana Nahum",
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pid": "ou-p6"
+     "rank": 5,
+     "name": "Emma Dong",
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pid": "uga-p3"
     },
     {
-     "rank": 115,
-     "name": "Audrey Spencer",
+     "rank": 6,
+     "name": "Tatum Evans",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-p3"
+    },
+    {
+     "rank": 7,
+     "name": "Rose Marie Nijkamp",
+     "school": "University of Texas at Austin",
+     "teamId": "tex-w",
+     "pid": "tex-w-n1"
+    },
+    {
+     "rank": 8,
+     "name": "Mia Slama",
+     "school": "NC State",
+     "teamId": "ncst-w",
+     "pid": "ncst-w-p7"
+    },
+    {
+     "rank": 9,
+     "name": "Mimi Xu",
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pid": "duke-w-n2"
+    },
+    {
+     "rank": 10,
+     "name": "Aspen Schuman",
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pid": "duke-w-p6"
+    },
+    {
+     "rank": 11,
+     "name": "Amelie Van Impe",
+     "school": "SMU",
+     "teamId": "smu-w",
+     "pid": "smu-w-p9"
+    },
+    {
+     "rank": 12,
+     "name": "Sophia Cisse-Ignatiev",
      "school": "Ohio State",
      "teamId": "osu-w",
-     "pid": "osu-w-p10"
+     "pid": "osu-w-p4"
     },
     {
-     "rank": 116,
-     "name": "Olivia Traynor",
-     "school": "University of Michigan",
-     "teamId": "mich-w",
-     "pid": "mich-w-n2"
+     "rank": 13,
+     "name": "Patricija Paukstyte",
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pid": "uga-p9"
     },
     {
-     "rank": 117,
-     "name": "Xin Tong Wang",
-     "school": "Wichita State",
-     "teamId": "wich-w",
-     "pid": "wich-w-p8"
+     "rank": 14,
+     "name": "Salakthip Ounmuang",
+     "school": "University of Oklahoma",
+     "teamId": "ou-w",
+     "pid": "ou-p8"
     },
     {
-     "rank": 118,
-     "name": "Vilma Krebs Hyllested",
-     "school": "University of San Diego",
-     "teamId": "usd-w",
-     "pid": "usd-w-p3"
+     "rank": 15,
+     "name": "Bella Payne",
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pid": "uga-w-n1"
     },
     {
-     "rank": 119,
-     "name": "Tianmei Wang",
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pid": "stan-w-p6"
+     "rank": 16,
+     "name": "Alexis Nguyen",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-n1"
     },
     {
-     "rank": 120,
-     "name": "Daniela Piani",
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-w",
-     "pid": "sc-p9"
+     "rank": 17,
+     "name": "Sara Akid",
+     "school": "University Of Utah",
+     "teamId": "utah-w",
+     "pid": "utah-w-p2"
     },
     {
-     "rank": 121,
-     "name": "Sankavi Gownder",
-     "school": "Wake Forest",
-     "teamId": "wake-w",
-     "pid": "wake-w-p4"
+     "rank": 18,
+     "name": "Lavinia Tanasie",
+     "school": "NC State",
+     "teamId": "ncst-w",
+     "pid": "ncst-w-p9"
     },
     {
-     "rank": 122,
-     "name": "Ruby Cooling",
+     "rank": 19,
+     "name": "Kristina Paskauskas",
      "school": "Texas A&M University",
      "teamId": "tamu-w",
-     "pid": "tamu-w-n3"
+     "pid": "tamu-w-n1"
     },
     {
-     "rank": 123,
-     "name": "Katerina Shabashkevich",
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pid": "stan-w-p9"
+     "rank": 20,
+     "name": "Kaitlyn Carnicella",
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-w",
+     "pid": "sc-p4"
     },
     {
-     "rank": 124,
+     "rank": 21,
+     "name": "Linea Bajraliu",
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pid": "uga-w-n3"
+    },
+    {
+     "rank": 22,
+     "name": "Irina Balus",
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pid": "duke-w-p2"
+    },
+    {
+     "rank": 23,
+     "name": "Shannon Lam",
+     "school": "University of Virginia",
+     "teamId": "uva-w",
+     "pid": "uva-w-p5"
+    },
+    {
+     "rank": 24,
+     "name": "Maddy Zampardo",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-p11"
+    },
+    {
+     "rank": 25,
+     "name": "Stephanie Yakoff",
+     "school": "Harvard",
+     "teamId": "harv-w",
+     "pid": "harv-w-p11"
+    },
+    {
+     "rank": 26,
+     "name": "Ekaterina Ivanova",
+     "school": "University Of Wisconsin, Madison",
+     "teamId": "wisc-w",
+     "pid": "wisc-w-p3"
+    },
+    {
+     "rank": 27,
+     "name": "Addison Lanton",
+     "school": "Louisiana State University",
+     "teamId": "lsu-w",
+     "pid": "lsu-p4"
+    },
+    {
+     "rank": 28,
+     "name": "Raquel Gonzalez",
+     "school": "Miami (Florida)",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 29,
+     "name": "Ashton Bowers",
+     "school": "Auburn",
+     "teamId": "aub-w",
+     "pid": "aub-p2"
+    },
+    {
+     "rank": 30,
+     "name": "Ahmani Guichard",
+     "school": "UCLA",
+     "teamId": "ucla-w",
+     "pid": "ucla-w-p5"
+    },
+    {
+     "rank": 31,
      "name": "Veronika Kliuch",
      "school": "Oklahoma State University",
      "teamId": "okst-w",
      "pid": "okst-w-p4"
     },
     {
+     "rank": 32,
+     "name": "Malwina Rowinska",
+     "school": "Florida Atlantic",
+     "teamId": "fau-w",
+     "pid": "fau-w-p6"
+    },
+    {
+     "rank": 33,
+     "name": "Seri Nayuki",
+     "school": "Georgia Tech",
+     "teamId": "gt-w",
+     "pid": "gt-w-fp207"
+    },
+    {
+     "rank": 34,
+     "name": "Jana Hossam Salah",
+     "school": "University Of Florida",
+     "teamId": "fla-w",
+     "pid": "fla-w-n1"
+    },
+    {
+     "rank": 35,
+     "name": "Eugenia Zozaya Menendez",
+     "school": "University of Virginia",
+     "teamId": "uva-w",
+     "pid": "uva-w-p9"
+    },
+    {
+     "rank": 36,
+     "name": "Jana Stojanova",
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-w",
+     "pid": "sc-p10"
+    },
+    {
+     "rank": 37,
+     "name": "Martyna Ostrzygalo",
+     "school": "University Of Arizona",
+     "teamId": "ariz-w",
+     "pid": "ariz-w-p6"
+    },
+    {
+     "rank": 38,
+     "name": "Laura Brunkel",
+     "school": "University of Oklahoma",
+     "teamId": "ou-w",
+     "pid": "ou-p1"
+    },
+    {
+     "rank": 39,
+     "name": "Kyoka Kubo",
+     "school": "University of Kansas",
+     "teamId": "ku-w",
+     "pid": "ku-w-p6"
+    },
+    {
+     "rank": 40,
+     "name": "Gianna Oboniye",
+     "school": "Mississippi State",
+     "teamId": "msst-w",
+     "pid": "msst-p5"
+    },
+    {
+     "rank": 41,
+     "name": "Jantje Tilbuerger",
+     "school": "University Of Central Florida",
+     "teamId": "ucf-w",
+     "pid": "ucf-w-p9"
+    },
+    {
+     "rank": 42,
+     "name": "Deniz Dilek",
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pid": "uga-p2"
+    },
+    {
+     "rank": 43,
+     "name": "Joanna Kennedy",
+     "school": "Florida State",
+     "teamId": "fsu-w",
+     "pid": "fsu-w-p6"
+    },
+    {
+     "rank": 44,
+     "name": "Divna Ratkovic",
+     "school": "Rice",
+     "teamId": "rice-w",
+     "pid": "rice-w-p8"
+    },
+    {
+     "rank": 45,
+     "name": "Esha Velaga",
+     "school": "University of Pennsylvania",
+     "teamId": "penn-w",
+     "pid": "penn-w-p10"
+    },
+    {
+     "rank": 46,
+     "name": "Anastasiia Grechkina",
+     "school": "Pepperdine",
+     "teamId": "pepp-w",
+     "pid": "pepp-w-p2"
+    },
+    {
+     "rank": 47,
+     "name": "Reese Miller",
+     "school": "University of Michigan",
+     "teamId": "mich-w",
+     "pid": "mich-w-p7"
+    },
+    {
+     "rank": 48,
+     "name": "Anna Perelman",
+     "school": "Miami (Florida)",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 49,
+     "name": "Lucie Urbanova",
+     "school": "University Of Wisconsin, Madison",
+     "teamId": "wisc-w",
+     "pid": "wisc-w-p8"
+    },
+    {
+     "rank": 50,
+     "name": "Zuzanna Kubacha",
+     "school": "Baylor University",
+     "teamId": "bay-w",
+     "pid": "bay-w-p4"
+    },
+    {
+     "rank": 51,
+     "name": "Brooke Black",
+     "school": "University Of Florida",
+     "teamId": "fla-w",
+     "pid": "fla-p1"
+    },
+    {
+     "rank": 52,
+     "name": "Aysegul Mert",
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pid": "uga-p7"
+    },
+    {
+     "rank": 53,
+     "name": "Eleana Yu",
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pid": "duke-w-p7"
+    },
+    {
+     "rank": 54,
+     "name": "Marta Mariia Makarova",
+     "school": "University Of Central Florida",
+     "teamId": "ucf-w",
+     "pid": "ucf-w-p5"
+    },
+    {
+     "rank": 55,
+     "name": "Nicole Khirin",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-n3"
+    },
+    {
+     "rank": 56,
+     "name": "Lillie Murphy",
+     "school": "Furman",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 57,
+     "name": "Francie Pate",
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-w",
+     "pid": "sc-w-n1"
+    },
+    {
+     "rank": 58,
+     "name": "Theadora Rabman",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-p9"
+    },
+    {
+     "rank": 59,
+     "name": "Jennifer Jackson",
+     "school": "Texas Tech",
+     "teamId": "ttu-w",
+     "pid": "ttu-w-n2"
+    },
+    {
+     "rank": 60,
+     "name": "Alyssa Novoa",
+     "school": "Tulsa",
+     "teamId": "tulsa-w",
+     "pid": "tulsa-w-n2"
+    },
+    {
+     "rank": 61,
+     "name": "Anastasiia Sorska",
+     "school": "University of Maryland, College Park",
+     "teamId": "umd-w",
+     "pid": null
+    },
+    {
+     "rank": 62,
+     "name": "Marianne Angel",
+     "school": "UC Santa Barbara",
+     "teamId": "ucsb-w",
+     "pid": "ucsb-w-n1"
+    },
+    {
+     "rank": 63,
+     "name": "Hiilani Williams",
+     "school": "Indiana University",
+     "teamId": "ind-w",
+     "pid": "ind-w-p10"
+    },
+    {
+     "rank": 64,
+     "name": "Vivian Yang",
+     "school": "University of Virginia",
+     "teamId": "uva-w",
+     "pid": "uva-w-p8"
+    },
+    {
+     "rank": 65,
+     "name": "Andrea Nova",
+     "school": "Ole Miss",
+     "teamId": "miss-w",
+     "pid": "miss-p6"
+    },
+    {
+     "rank": 66,
+     "name": "Emilija Tverijonaite",
+     "school": "Arizona State",
+     "teamId": "asu-w",
+     "pid": "asu-w-p4"
+    },
+    {
+     "rank": 67,
+     "name": "Piper Charney",
+     "school": "University of Michigan",
+     "teamId": "mich-w",
+     "pid": "mich-w-p3"
+    },
+    {
+     "rank": 67,
+     "name": "Jasmine Conway",
+     "school": "NC State",
+     "teamId": "ncst-w",
+     "pid": "ncst-w-p3"
+    },
+    {
+     "rank": 69,
+     "name": "Mao Mushika",
+     "school": "University Of California, Berkeley",
+     "teamId": "cal-w",
+     "pid": "cal-w-p6"
+    },
+    {
+     "rank": 70,
+     "name": "Catherine Rennard",
+     "school": "Wake Forest",
+     "teamId": "wake-w",
+     "pid": "wake-w-n2"
+    },
+    {
+     "rank": 71,
+     "name": "MaryBoyce Deatherage",
+     "school": "Florida State",
+     "teamId": "fsu-w",
+     "pid": null
+    },
+    {
+     "rank": 72,
+     "name": "Mara Gae",
+     "school": "University of Virginia",
+     "teamId": "uva-w",
+     "pid": "uva-w-p1"
+    },
+    {
+     "rank": 73,
+     "name": "Olivia Traynor",
+     "school": "University of Michigan",
+     "teamId": "mich-w",
+     "pid": "mich-w-n2"
+    },
+    {
+     "rank": 74,
+     "name": "Leena Friedman",
+     "school": "Yale",
+     "teamId": "yale-w",
+     "pid": "yale-w-p3"
+    },
+    {
+     "rank": 75,
+     "name": "Margot Phanthala",
+     "school": "Columbia",
+     "teamId": "colum-w",
+     "pid": "colum-w-n2"
+    },
+    {
+     "rank": 76,
+     "name": "Sarah Hartel",
+     "school": "Buffalo",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 77,
+     "name": "Anna Frey",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-p4"
+    },
+    {
+     "rank": 78,
+     "name": "Anna Bennett",
+     "school": "Ohio State",
+     "teamId": "osu-w",
+     "pid": "osu-w-p1"
+    },
+    {
+     "rank": 79,
+     "name": "Sydney Jara",
+     "school": "Texas A&M University",
+     "teamId": "tamu-w",
+     "pid": "tamu-w-n5"
+    },
+    {
+     "rank": 80,
+     "name": "Ciara Moore",
+     "school": "University Of Arizona",
+     "teamId": "ariz-w",
+     "pid": "ariz-w-p4"
+    },
+    {
+     "rank": 81,
+     "name": "Jelena Vico",
+     "school": "FIU",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 82,
+     "name": "Paulina Montiel",
+     "school": "South Florida",
+     "teamId": "usf-w",
+     "pid": "usf-w-n2"
+    },
+    {
+     "rank": 83,
+     "name": "Alice Battesti",
+     "school": "Ole Miss",
+     "teamId": "miss-w",
+     "pid": "miss-p1"
+    },
+    {
+     "rank": 84,
+     "name": "Anastasia Sysoeva",
+     "school": "University of Notre Dame",
+     "teamId": "nd-w",
+     "pid": "nd-w-p1"
+    },
+    {
+     "rank": 85,
+     "name": "Sara Svetac",
+     "school": "Arizona State",
+     "teamId": "asu-w",
+     "pid": "asu-w-p3"
+    },
+    {
+     "rank": 86,
+     "name": "Shavit Kimchi",
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pid": "duke-w-p4"
+    },
+    {
+     "rank": 87,
+     "name": "Pearlie Zhang",
+     "school": "Princeton",
+     "teamId": "prin-w",
+     "pid": "prin-w-p10"
+    },
+    {
+     "rank": 88,
+     "name": "Victoria Osuigwe",
+     "school": "NC State",
+     "teamId": "ncst-w",
+     "pid": "ncst-w-p6"
+    },
+    {
+     "rank": 89,
+     "name": "Lexington Reed",
+     "school": "Texas A&M University",
+     "teamId": "tamu-w",
+     "pid": "tamu-p8"
+    },
+    {
+     "rank": 90,
+     "name": "Amina Salibayeva",
+     "school": "University Of Alabama",
+     "teamId": "ala-w",
+     "pid": "ala-p7"
+    },
+    {
+     "rank": 91,
+     "name": "Ulyana Romanova",
+     "school": "Old Dominion",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 92,
+     "name": "Taylor Goetz",
+     "school": "Georgia Tech",
+     "teamId": "gt-w",
+     "pid": "gt-w-n2"
+    },
+    {
+     "rank": 93,
+     "name": "Claire Hill",
+     "school": "Wake Forest",
+     "teamId": "wake-w",
+     "pid": "wake-w-n1"
+    },
+    {
+     "rank": 94,
+     "name": "Arina Malygina",
+     "school": "Oklahoma State University",
+     "teamId": "okst-w",
+     "pid": "okst-w-p5"
+    },
+    {
+     "rank": 95,
+     "name": "Daniela Borruel",
+     "school": "Southern California",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 96,
+     "name": "Terezia Mlkva",
+     "school": "Utah State",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 97,
+     "name": "Lily Taylor",
+     "school": "Arizona State",
+     "teamId": "asu-w",
+     "pid": "asu-w-p2"
+    },
+    {
+     "rank": 98,
+     "name": "Polina Sleptsova",
+     "school": "Texas Tech",
+     "teamId": "ttu-w",
+     "pid": "ttu-w-p8"
+    },
+    {
+     "rank": 99,
+     "name": "Raquel Caballero Chica",
+     "school": "TCU",
+     "teamId": "tcu-w",
+     "pid": "tcu-w-p1"
+    },
+    {
+     "rank": 100,
+     "name": "Tegan Bush",
+     "school": "Louisiana State University",
+     "teamId": "lsu-w",
+     "pid": "lsu-w-n4"
+    },
+    {
+     "rank": 101,
+     "name": "June Bjork",
+     "school": "Florida Gulf Coast",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 102,
+     "name": "Donna Le Roux",
+     "school": "University of Kentucky",
+     "teamId": "uk-w",
+     "pid": "uk-p5"
+    },
+    {
+     "rank": 103,
+     "name": "Candela Yecora",
+     "school": "Clemson",
+     "teamId": "clem-w",
+     "pid": "clem-w-p5"
+    },
+    {
+     "rank": 104,
+     "name": "Amelie Smejkalova",
+     "school": "NC State",
+     "teamId": "ncst-w",
+     "pid": "ncst-w-p8"
+    },
+    {
+     "rank": 105,
+     "name": "Avery Nguyen",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pid": "unc-w-n2"
+    },
+    {
+     "rank": 106,
+     "name": "Nora Svensson",
+     "school": "Florida Gulf Coast",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 107,
+     "name": "Jacklynka Scholten",
+     "school": "Toledo",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 108,
+     "name": "Maria Glowacka",
+     "school": "Buffalo",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 109,
+     "name": "Sasha Sakura Stula",
+     "school": "DePaul",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 110,
+     "name": "June Vigneron",
+     "school": "Toledo",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 110,
+     "name": "Annika Munson",
+     "school": "Toledo",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 110,
+     "name": "Stacey Samonte",
+     "school": "Army West Point",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 110,
+     "name": "Martina Alcaino Vergara",
+     "school": "Lamar University",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 110,
+     "name": "Sofiya Zemtsova",
+     "school": "Southeast Missouri State",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 115,
+     "name": "Sofia Fernandez Figueras",
+     "school": "FIU",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 116,
+     "name": "Chloe Noel",
+     "school": "University of Oklahoma",
+     "teamId": "ou-w",
+     "pid": "ou-p7"
+    },
+    {
+     "rank": 117,
+     "name": "Emily Deming",
+     "school": "University of San Diego",
+     "teamId": "usd-w",
+     "pid": "usd-w-n1"
+    },
+    {
+     "rank": 118,
+     "name": "Gabriella Goyins",
+     "school": "North Florida",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 119,
+     "name": "Sage Bergeson",
+     "school": "Brigham Young",
+     "teamId": "byu-w",
+     "pid": "byu-w-p1"
+    },
+    {
+     "rank": 120,
+     "name": "Alexia Jacobs",
+     "school": "University of Washington",
+     "teamId": "wash-w",
+     "pid": "wash-w-p1"
+    },
+    {
+     "rank": 121,
+     "name": "Caroline Beard",
+     "school": "UC Santa Barbara",
+     "teamId": "ucsb-w",
+     "pid": "ucsb-w-p2"
+    },
+    {
+     "rank": 122,
+     "name": "Valeria Ray",
+     "school": "Vanderbilt",
+     "teamId": "van-w",
+     "pid": "van-p5"
+    },
+    {
+     "rank": 123,
+     "name": "Valentina Vallova",
+     "school": "University of Wisconsin-Milwaukee",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 124,
+     "name": "Erica Jessel",
+     "school": "Northwestern",
+     "teamId": "nw-w",
+     "pid": "nw-w-p3"
+    },
+    {
      "rank": 125,
-     "name": "Isabella Kruger",
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pid": "aub-p7"
+     "name": "Josephine Kunz",
+     "school": "Rice",
+     "teamId": "rice-w",
+     "pid": "rice-w-p4"
     }
    ]
   },
   "men": {
-   "listId": "2026-27_d1_men_singles_p2_v2",
-   "listDate": "2026-08-25",
+   "listId": "2026-27_d1_men_singles_p4_v1",
+   "listDate": "2026-11-24",
    "rows": [
     {
      "rank": 1,
-     "name": "Dylan Dietrich",
-     "school": "University of Virginia",
-     "teamId": "uva-m",
-     "pid": "uva-m-p2"
+     "name": "Roger Pascual Ferra",
+     "school": "TCU",
+     "teamId": "tcu-m",
+     "pid": "tcu-m-fp30"
     },
     {
      "rank": 2,
-     "name": "Paul Inchauspe",
-     "school": "Princeton",
-     "teamId": "prin-m",
-     "pid": "prin-m-p3"
+     "name": "Luca Pow",
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pid": "wake-m-p4"
     },
     {
      "rank": 3,
-     "name": "Duncan Chan",
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pid": "tcu-m-p3"
+     "name": "Connor Henry Van Schalkwyk",
+     "school": "Baylor University",
+     "teamId": "bay-m",
+     "pid": "bay-m-fp67"
     },
     {
      "rank": 4,
-     "name": "Max Dahlin",
-     "school": "University of Michigan",
-     "teamId": "mich-m",
-     "pid": "mich-m-p6"
+     "name": "Dominick Mosejczuk",
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pid": "wake-m-p3"
     },
     {
      "rank": 5,
-     "name": "Devin Badenhorst",
-     "school": "Baylor University",
-     "teamId": "bay-m",
-     "pid": "bay-m-p1"
+     "name": "Nicolas Arseneault",
+     "school": "University of Kentucky",
+     "teamId": "uk-m",
+     "pid": "uk-m-p2"
     },
     {
      "rank": 6,
@@ -933,873 +933,860 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
     },
     {
      "rank": 7,
-     "name": "Aidan Kim",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p5"
-    },
-    {
-     "rank": 8,
      "name": "Theo Papamalamis",
      "school": "Texas A&M University",
      "teamId": "tamu-m",
      "pid": "tamu-m-p4"
     },
     {
-     "rank": 9,
-     "name": "Gabriel Debru",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pid": "tex-m-n1"
-    },
-    {
-     "rank": 10,
-     "name": "Matthew Forbes",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p3"
-    },
-    {
-     "rank": 11,
-     "name": "Jakub Vrba",
-     "school": "University Of Arkansas, Fayetteville",
-     "teamId": "ark-m",
-     "pid": "ark-m-p6"
-    },
-    {
-     "rank": 12,
-     "name": "Preston Stearns",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p11"
-    },
-    {
-     "rank": 13,
-     "name": "Mees Rottgering",
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pid": "wake-m-p5"
-    },
-    {
-     "rank": 14,
-     "name": "Eli Stephenson",
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pid": "uk-m-p7"
-    },
-    {
-     "rank": 15,
-     "name": "Amirkhamza Nasridinov",
-     "school": "Texas A&M University",
-     "teamId": "tamu-m",
-     "pid": "tamu-m-n6"
-    },
-    {
-     "rank": 16,
-     "name": "Rodrigo Fernandes",
-     "school": "Cornell",
-     "teamId": "corn-m",
-     "pid": "corn-m-p3"
-    },
-    {
-     "rank": 17,
-     "name": "Erik Arutiunian",
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pid": "lsu-m-p2"
-    },
-    {
-     "rank": 18,
-     "name": "Olaf Pieczkowski",
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pid": "lsu-m-p1"
-    },
-    {
-     "rank": 19,
-     "name": "Luca Pow",
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pid": "wake-m-p4"
-    },
-    {
-     "rank": 20,
-     "name": "Sebastian Eriksson",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pid": "tex-m-p6"
-    },
-    {
-     "rank": 21,
+     "rank": 8,
      "name": "Cooper Woestendick",
      "school": "TCU",
      "teamId": "tcu-m",
      "pid": "tcu-m-p9"
     },
     {
-     "rank": 22,
-     "name": "Emon van Loben Sels",
-     "school": "UCLA",
-     "teamId": "ucla-m",
-     "pid": "ucla-m-p8"
-    },
-    {
-     "rank": 23,
-     "name": "Alexander Razeghi",
-     "school": "Stanford",
-     "teamId": "stan-m",
-     "pid": "stan-m-fp53"
-    },
-    {
-     "rank": 24,
-     "name": "Viktor Markov",
-     "school": "Clemson",
-     "teamId": "clem-m",
-     "pid": "clem-m-p5"
-    },
-    {
-     "rank": 25,
-     "name": "Rohan Murali",
-     "school": "Harvard",
-     "teamId": "harv-m",
-     "pid": "harv-m-p9"
-    },
-    {
-     "rank": 26,
-     "name": "Romain Gales",
-     "school": "Clemson",
-     "teamId": "clem-m",
-     "pid": "clem-m-p4"
-    },
-    {
-     "rank": 27,
-     "name": "Alex Okonkwo",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p8"
-    },
-    {
-     "rank": 28,
-     "name": "Connor Henry Van Schalkwyk",
-     "school": "Baylor University",
-     "teamId": "bay-m",
-     "pid": "bay-m-fp67"
-    },
-    {
-     "rank": 29,
-     "name": "Spencer Johnson",
-     "school": "UCLA",
-     "teamId": "ucla-m",
-     "pid": "ucla-m-p10"
-    },
-    {
-     "rank": 30,
-     "name": "Nicolas Arseneault",
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pid": "uk-m-p2"
-    },
-    {
-     "rank": 31,
-     "name": "Cooper Williams",
-     "school": "Duke",
-     "teamId": "duke-m",
-     "pid": "duke-m-p8"
-    },
-    {
-     "rank": 32,
-     "name": "Andres Santamarta Roig",
-     "school": "University of Virginia",
-     "teamId": "uva-m",
-     "pid": "uva-m-p9"
-    },
-    {
-     "rank": 33,
-     "name": "Jangjun Kim",
-     "school": "University of Virginia",
-     "teamId": "uva-m",
-     "pid": "uva-m-p5"
-    },
-    {
-     "rank": 34,
-     "name": "Paul Barbier Gazeu",
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-m",
-     "pid": "sc-m-p3"
-    },
-    {
-     "rank": 35,
-     "name": "Petro Kuzmenok",
-     "school": "Rice",
-     "teamId": "rice-m",
-     "pid": "rice-m-p4"
-    },
-    {
-     "rank": 36,
-     "name": "Oscar Lacides",
-     "school": "University Of Tennessee, Knoxville",
-     "teamId": "tenn-m",
-     "pid": "tenn-m-n6"
-    },
-    {
-     "rank": 37,
-     "name": "Sasha Rozin",
-     "school": "University Of Arizona",
-     "teamId": "ariz-m",
-     "pid": "ariz-m-fp225"
-    },
-    {
-     "rank": 38,
-     "name": "Fryderyk Lechno Wasiutynski",
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-m",
-     "pid": "cal-m-fp2"
-    },
-    {
-     "rank": 39,
-     "name": "Henry Jefferson",
-     "school": "University Of Florida",
-     "teamId": "fla-m",
-     "pid": "fla-m-p5"
-    },
-    {
-     "rank": 40,
-     "name": "Nathan Trouve",
-     "school": "Southern California",
-     "teamId": null,
-     "pid": null
-    },
-    {
-     "rank": 41,
-     "name": "Sean Daryabeigi",
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-m",
-     "pid": "sc-m-p4"
-    },
-    {
-     "rank": 42,
-     "name": "Orel Kimhi",
-     "school": "University Of Tennessee, Knoxville",
-     "teamId": "tenn-m",
-     "pid": "tenn-m-n5"
-    },
-    {
-     "rank": 43,
-     "name": "Oliver Ojakaar",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pid": "tex-m-p11"
-    },
-    {
-     "rank": 44,
-     "name": "Nathan Blokhin",
-     "school": "Harvard",
-     "teamId": "harv-m",
-     "pid": "harv-m-p1"
-    },
-    {
-     "rank": 45,
-     "name": "Filip Gustafsson",
-     "school": "University Of Arizona",
-     "teamId": "ariz-m",
-     "pid": "ariz-m-fp228"
-    },
-    {
-     "rank": 46,
-     "name": "Bor Artnak",
-     "school": "Texas A&M University",
-     "teamId": "tamu-m",
-     "pid": "tamu-m-n4"
-    },
-    {
-     "rank": 47,
-     "name": "Maxwell Exsted",
-     "school": "Southern California",
-     "teamId": null,
-     "pid": null
-    },
-    {
-     "rank": 48,
-     "name": "Pablo Martinez Gomez",
-     "school": "Vanderbilt",
-     "teamId": "van-m",
-     "pid": "van-m-p5"
-    },
-    {
-     "rank": 49,
-     "name": "Rudy Quan",
-     "school": "UCLA",
-     "teamId": "ucla-m",
-     "pid": "ucla-m-p4"
-    },
-    {
-     "rank": 50,
-     "name": "Matic Kriznik",
-     "school": "University Of Alabama",
-     "teamId": "ala-m",
-     "pid": "ala-m-p6"
-    },
-    {
-     "rank": 51,
-     "name": "Nikita Filin",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p2"
-    },
-    {
-     "rank": 52,
-     "name": "Niccolo Baroni",
-     "school": "Ole Miss",
-     "teamId": "miss-m",
-     "pid": "miss-m-n1"
-    },
-    {
-     "rank": 53,
-     "name": "Jack Loutit",
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pid": "uk-m-p5"
-    },
-    {
-     "rank": 54,
-     "name": "Vit Kalina",
-     "school": "University Of Alabama",
-     "teamId": "ala-m",
-     "pid": "ala-m-p5"
-    },
-    {
-     "rank": 55,
-     "name": "Sam Landau",
-     "school": "Indiana University",
-     "teamId": "ind-m",
-     "pid": "ind-m-p6"
-    },
-    {
-     "rank": 56,
-     "name": "Hudson Rivera",
-     "school": "Stanford",
-     "teamId": "stan-m",
-     "pid": "stan-m-p3"
-    },
-    {
-     "rank": 57,
-     "name": "Alexander Frusina",
-     "school": "Texas A&M University",
-     "teamId": "tamu-m",
-     "pid": "tamu-m-n7"
-    },
-    {
-     "rank": 58,
-     "name": "Bryce Nakashima",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p7"
-    },
-    {
-     "rank": 59,
-     "name": "Timofey Stepanov",
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-m",
-     "pid": "cal-m-p11"
-    },
-    {
-     "rank": 60,
-     "name": "Manvydas Balciunas",
-     "school": "University of San Diego",
-     "teamId": "usd-m",
-     "pid": "usd-m-p1"
-    },
-    {
-     "rank": 61,
-     "name": "Bryan Hernandez Cortes",
-     "school": "Mississippi State",
-     "teamId": "msst-m",
-     "pid": "msst-m-p3"
-    },
-    {
-     "rank": 62,
-     "name": "Johan Alexander Rodriguez Rodriguez",
-     "school": "University of Oklahoma",
-     "teamId": "ou-m",
-     "pid": "ou-m-p5"
-    },
-    {
-     "rank": 63,
-     "name": "Nour Fathalla",
-     "school": "Purdue",
-     "teamId": "pur-m",
-     "pid": "pur-m-p6"
-    },
-    {
-     "rank": 64,
-     "name": "Andrej Loncarevic",
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pid": "lsu-m-p7"
-    },
-    {
-     "rank": 65,
-     "name": "Hoyoung Roh",
-     "school": "Vanderbilt",
-     "teamId": "van-m",
-     "pid": "van-m-p8"
-    },
-    {
-     "rank": 66,
-     "name": "Jules Leroux",
-     "school": "NC State",
-     "teamId": "ncst-m",
-     "pid": "ncst-m-p3"
-    },
-    {
-     "rank": 67,
-     "name": "Zoran Ludoski",
-     "school": "University Of Arizona",
-     "teamId": "ariz-m",
-     "pid": "ariz-m-fp224"
-    },
-    {
-     "rank": 68,
-     "name": "Andrii Zimnokh",
-     "school": "University Of Alabama",
-     "teamId": "ala-m",
-     "pid": "ala-m-p10"
-    },
-    {
-     "rank": 69,
-     "name": "Lasse Poertner",
-     "school": "Pepperdine",
-     "teamId": "pepp-m",
-     "pid": "pepp-m-p4"
-    },
-    {
-     "rank": 70,
-     "name": "Abel Forger",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pid": "tex-m-p7"
-    },
-    {
-     "rank": 71,
-     "name": "Aryan Shah",
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pid": "wake-m-p6"
-    },
-    {
-     "rank": 72,
-     "name": "Aleksa Pisaric",
-     "school": "Pepperdine",
-     "teamId": "pepp-m",
-     "pid": "pepp-m-p3"
-    },
-    {
-     "rank": 73,
-     "name": "Joaquin Guilleme",
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pid": "wake-m-p1"
-    },
-    {
-     "rank": 74,
-     "name": "Zaid Mashni",
-     "school": "University of Pennsylvania",
-     "teamId": "penn-m",
-     "pid": "penn-m-n2"
-    },
-    {
-     "rank": 75,
-     "name": "Azariah Rusher",
-     "school": "Florida State",
-     "teamId": "fsu-m",
-     "pid": "fsu-m-p6"
-    },
-    {
-     "rank": 76,
-     "name": "Peter Benjamin Privara",
-     "school": "Harvard",
-     "teamId": "harv-m",
-     "pid": "harv-m-fp291"
-    },
-    {
-     "rank": 77,
-     "name": "William Manning",
-     "school": "NC State",
-     "teamId": "ncst-m",
-     "pid": "ncst-m-p4"
-    },
-    {
-     "rank": 78,
+     "rank": 9,
      "name": "Luca Preda",
      "school": "University of Virginia",
      "teamId": "uva-m",
      "pid": "uva-m-p6"
     },
     {
-     "rank": 79,
-     "name": "Edward Winter",
-     "school": "Pepperdine",
-     "teamId": "pepp-m",
-     "pid": "pepp-m-p6"
+     "rank": 10,
+     "name": "Landon Ardila",
+     "school": "Princeton",
+     "teamId": "prin-m",
+     "pid": "prin-m-p1"
     },
     {
-     "rank": 80,
-     "name": "Roger Pascual Ferra",
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pid": "tcu-m-fp30"
-    },
-    {
-     "rank": 81,
-     "name": "Luciano Emanuel Ambrogi",
-     "school": "University of Oklahoma",
-     "teamId": "ou-m",
-     "pid": "ou-m-n4"
-    },
-    {
-     "rank": 82,
-     "name": "Daniil Ostapenkov",
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pid": "lsu-m-n1"
-    },
-    {
-     "rank": 83,
-     "name": "Jamie Mackenzie",
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pid": "tcu-m-p5"
-    },
-    {
-     "rank": 84,
-     "name": "Oliver Bonding",
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pid": "tcu-m-p1"
-    },
-    {
-     "rank": 85,
-     "name": "Toby Kodat",
-     "school": "NC State",
-     "teamId": "ncst-m",
-     "pid": "ncst-m-n1"
-    },
-    {
-     "rank": 86,
-     "name": "Kyle Kang",
-     "school": "Stanford",
-     "teamId": "stan-m",
-     "pid": "stan-m-p2"
-    },
-    {
-     "rank": 87,
-     "name": "Bruno Kuzuhara",
-     "school": "Clemson",
-     "teamId": "clem-m",
-     "pid": "clem-m-p9"
-    },
-    {
-     "rank": 88,
-     "name": "Tomasz Berkieta",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pid": "tex-m-n2"
-    },
-    {
-     "rank": 89,
+     "rank": 11,
      "name": "Noa Vukadin",
      "school": "Clemson",
      "teamId": "clem-m",
      "pid": "clem-m-p7"
     },
     {
-     "rank": 90,
-     "name": "Yannick Theodor Alexandrescou",
-     "school": "Duke",
-     "teamId": "duke-m",
-     "pid": "duke-m-p1"
+     "rank": 12,
+     "name": "Aidan Kim",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p5"
     },
     {
-     "rank": 91,
-     "name": "Igor Kudriashov",
-     "school": "Ole Miss",
-     "teamId": "miss-m",
-     "pid": "miss-m-n3"
+     "rank": 13,
+     "name": "Paul Barbier Gazeu",
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-m",
+     "pid": "sc-m-p3"
     },
     {
-     "rank": 92,
-     "name": "Simeon Stankovic",
-     "school": "Princeton",
-     "teamId": "prin-m",
-     "pid": "prin-m-n2"
+     "rank": 14,
+     "name": "Aryan Shah",
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pid": "wake-m-p6"
     },
     {
-     "rank": 93,
-     "name": "Albert Pedrico Kravtsov",
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pid": "tcu-m-fp28"
+     "rank": 15,
+     "name": "Sasha Rozin",
+     "school": "University Of Arizona",
+     "teamId": "ariz-m",
+     "pid": "ariz-m-fp225"
     },
     {
-     "rank": 94,
+     "rank": 16,
+     "name": "Amirkhamza Nasridinov",
+     "school": "Texas A&M University",
+     "teamId": "tamu-m",
+     "pid": "tamu-m-n6"
+    },
+    {
+     "rank": 17,
+     "name": "Toby Kodat",
+     "school": "NC State",
+     "teamId": "ncst-m",
+     "pid": "ncst-m-n1"
+    },
+    {
+     "rank": 18,
      "name": "Erik Schiessl",
      "school": "Baylor University",
      "teamId": "bay-m",
      "pid": "bay-m-p9"
     },
     {
-     "rank": 95,
-     "name": "Raphael Vaksmann",
-     "school": "Mississippi State",
-     "teamId": "msst-m",
-     "pid": "msst-m-p9"
-    },
-    {
-     "rank": 96,
-     "name": "Denis Petak",
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pid": "osu-m-p10"
-    },
-    {
-     "rank": 97,
-     "name": "Lucas Marionneau",
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pid": "tex-m-p10"
-    },
-    {
-     "rank": 98,
-     "name": "Vincent Marysko",
-     "school": "University of San Diego",
-     "teamId": "usd-m",
-     "pid": "usd-m-p5"
-    },
-    {
-     "rank": 99,
-     "name": "Michael Bassem Sobhy",
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pid": "lsu-m-n2"
-    },
-    {
-     "rank": 100,
-     "name": "Cezar Gabriel Papoe",
-     "school": "Cornell",
-     "teamId": "corn-m",
-     "pid": "corn-m-n2"
-    },
-    {
-     "rank": 101,
-     "name": "Julian Alonso",
-     "school": "University Of Georgia",
-     "teamId": "uga-m",
-     "pid": "uga-m-n1"
-    },
-    {
-     "rank": 102,
-     "name": "Enzo Kohlmann",
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pid": "lsu-m-p4"
-    },
-    {
-     "rank": 103,
-     "name": "Clement Lemire",
-     "school": "University Of Central Florida",
-     "teamId": "ucf-m",
-     "pid": "ucf-m-p5"
-    },
-    {
-     "rank": 104,
-     "name": "Dominick Mosejczuk",
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pid": "wake-m-p3"
-    },
-    {
-     "rank": 105,
+     "rank": 19,
      "name": "Charlie Robertson",
      "school": "University of South Carolina, Columbia",
      "teamId": "sc-m",
      "pid": "sc-m-n1"
     },
     {
-     "rank": 106,
-     "name": "Andrin Casanova",
+     "rank": 20,
+     "name": "Tomasz Berkieta",
+     "school": "University of Texas at Austin",
+     "teamId": "tex-m",
+     "pid": "tex-m-n2"
+    },
+    {
+     "rank": 21,
+     "name": "Maxwell Exsted",
      "school": "Southern California",
      "teamId": null,
      "pid": null
     },
     {
-     "rank": 107,
-     "name": "Gustavo Ribeiro de Almeida",
+     "rank": 22,
+     "name": "Rudy Quan",
+     "school": "UCLA",
+     "teamId": "ucla-m",
+     "pid": "ucla-m-p4"
+    },
+    {
+     "rank": 23,
+     "name": "Sam Landau",
+     "school": "Indiana University",
+     "teamId": "ind-m",
+     "pid": "ind-m-p6"
+    },
+    {
+     "rank": 24,
+     "name": "Aleksa Pisaric",
      "school": "Pepperdine",
      "teamId": "pepp-m",
-     "pid": "pepp-m-p5"
+     "pid": "pepp-m-p3"
     },
     {
-     "rank": 108,
-     "name": "Nicolas Oliveira",
-     "school": "University Of Central Florida",
-     "teamId": "ucf-m",
-     "pid": "ucf-m-p7"
+     "rank": 25,
+     "name": "David Fix",
+     "school": "Pepperdine",
+     "teamId": "pepp-m",
+     "pid": "pepp-m-p1"
     },
     {
-     "rank": 109,
-     "name": "Ilyas Fahim",
-     "school": "Virginia Tech",
-     "teamId": "vt-m",
-     "pid": "vt-m-p1"
+     "rank": 26,
+     "name": "Rodrigo Fernandes",
+     "school": "Cornell",
+     "teamId": "corn-m",
+     "pid": "corn-m-p3"
     },
     {
-     "rank": 110,
-     "name": "Mikael Arseneault",
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pid": "uk-m-p1"
+     "rank": 27,
+     "name": "Andrew Delgado",
+     "school": "University Of Georgia",
+     "teamId": "uga-m",
+     "pid": "uga-m-n2"
     },
     {
-     "rank": 111,
-     "name": "Maximus Dussault",
+     "rank": 28,
+     "name": "Nikita Filin",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p2"
+    },
+    {
+     "rank": 29,
+     "name": "Ofek Shimanov",
+     "school": "Arizona State",
+     "teamId": "asu-m",
+     "pid": "asu-m-p2"
+    },
+    {
+     "rank": 30,
+     "name": "Jangjun Kim",
+     "school": "University of Virginia",
+     "teamId": "uva-m",
+     "pid": "uva-m-p5"
+    },
+    {
+     "rank": 31,
+     "name": "Albert Pedrico Kravtsov",
      "school": "TCU",
      "teamId": "tcu-m",
-     "pid": "tcu-m-p4"
+     "pid": "tcu-m-fp28"
     },
     {
-     "rank": 112,
-     "name": "Kacper Szymkowiak",
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pid": "wake-m-p8"
+     "rank": 32,
+     "name": "Lorenzo Balducci",
+     "school": "Purdue",
+     "teamId": "pur-m",
+     "pid": "pur-m-n2"
     },
     {
-     "rank": 113,
-     "name": "Duje Markovina",
-     "school": "Auburn",
-     "teamId": "aub-m",
-     "pid": "aub-m-n3"
+     "rank": 33,
+     "name": "Yannick Theodor Alexandrescou",
+     "school": "Duke",
+     "teamId": "duke-m",
+     "pid": "duke-m-p1"
     },
     {
-     "rank": 114,
-     "name": "Jeremy Jin",
-     "school": "University Of Florida",
-     "teamId": "fla-m",
-     "pid": "fla-m-p6"
+     "rank": 34,
+     "name": "Lasse Poertner",
+     "school": "Pepperdine",
+     "teamId": "pepp-m",
+     "pid": "pepp-m-p4"
     },
     {
-     "rank": 115,
-     "name": "Daniel Uta",
-     "school": "University of Oklahoma",
-     "teamId": "ou-m",
-     "pid": "ou-m-n3"
+     "rank": 35,
+     "name": "Bryan Hernandez Cortes",
+     "school": "Mississippi State",
+     "teamId": "msst-m",
+     "pid": "msst-m-p3"
     },
     {
-     "rank": 116,
-     "name": "Johan Oscar Lien",
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pid": "uk-m-n4"
+     "rank": 36,
+     "name": "Kyle McNally",
+     "school": "Dayton",
+     "teamId": null,
+     "pid": null
     },
     {
-     "rank": 117,
-     "name": "Matisse Farzam",
+     "rank": 37,
+     "name": "Nathan Trouve",
+     "school": "Southern California",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 38,
+     "name": "Niccolo Baroni",
+     "school": "Ole Miss",
+     "teamId": "miss-m",
+     "pid": "miss-m-n1"
+    },
+    {
+     "rank": 39,
+     "name": "Justin Chung",
+     "school": "University of Pennsylvania",
+     "teamId": "penn-m",
+     "pid": "penn-m-p6"
+    },
+    {
+     "rank": 40,
+     "name": "Charlie Swaine",
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-m",
+     "pid": "sc-m-p8"
+    },
+    {
+     "rank": 41,
+     "name": "Abel Forger",
+     "school": "University of Texas at Austin",
+     "teamId": "tex-m",
+     "pid": "tex-m-p7"
+    },
+    {
+     "rank": 42,
+     "name": "Adrien Berrut",
+     "school": "University of San Diego",
+     "teamId": "usd-m",
+     "pid": "usd-m-p3"
+    },
+    {
+     "rank": 43,
+     "name": "Ilia Snitari",
+     "school": "Texas A&M University",
+     "teamId": "tamu-m",
+     "pid": "tamu-m-n5"
+    },
+    {
+     "rank": 44,
+     "name": "Alex Okonkwo",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p8"
+    },
+    {
+     "rank": 45,
+     "name": "Sean Daryabeigi",
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-m",
+     "pid": "sc-m-p4"
+    },
+    {
+     "rank": 46,
+     "name": "Shaurya Bharadwaj",
+     "school": "University of Pennsylvania",
+     "teamId": "penn-m",
+     "pid": "penn-m-p3"
+    },
+    {
+     "rank": 47,
+     "name": "Jakub Vrba",
+     "school": "University Of Arkansas, Fayetteville",
+     "teamId": "ark-m",
+     "pid": "ark-m-p6"
+    },
+    {
+     "rank": 48,
+     "name": "Viktor Markov",
      "school": "Clemson",
      "teamId": "clem-m",
-     "pid": "clem-m-p3"
+     "pid": "clem-m-p5"
     },
     {
-     "rank": 118,
-     "name": "Alaa Trifi",
-     "school": "University Of Florida",
-     "teamId": "fla-m",
-     "pid": "fla-m-n1"
+     "rank": 49,
+     "name": "Bruno Kuzuhara",
+     "school": "Clemson",
+     "teamId": "clem-m",
+     "pid": "clem-m-p9"
     },
     {
-     "rank": 119,
-     "name": "Jonas Kucera",
-     "school": "University of Notre Dame",
-     "teamId": "nd-m",
-     "pid": "nd-m-p1"
+     "rank": 50,
+     "name": "Nour Fathalla",
+     "school": "Purdue",
+     "teamId": "pur-m",
+     "pid": "pur-m-p6"
     },
     {
-     "rank": 120,
-     "name": "Bernardo Munk Mesa",
+     "rank": 51,
+     "name": "Maxime Dubouch",
+     "school": "University Of Georgia",
+     "teamId": "uga-m",
+     "pid": "uga-m-n3"
+    },
+    {
+     "rank": 52,
+     "name": "Sebastian Sec",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-m",
+     "pid": "unc-m-n1"
+    },
+    {
+     "rank": 53,
+     "name": "Paris Pouatcha",
      "school": "University Of California, Berkeley",
      "teamId": "cal-m",
-     "pid": "cal-m-p9"
+     "pid": "cal-m-p10"
     },
     {
-     "rank": 121,
+     "rank": 54,
+     "name": "Niksa Arsic",
+     "school": "Texas Tech",
+     "teamId": "ttu-m",
+     "pid": "ttu-m-p1"
+    },
+    {
+     "rank": 55,
      "name": "Asahi Harazaki",
      "school": "University of Oklahoma",
      "teamId": "ou-m",
      "pid": "ou-m-p2"
     },
     {
-     "rank": 122,
-     "name": "Georgi Georgiev",
-     "school": "SMU",
-     "teamId": "smu-m",
-     "pid": "smu-m-p6"
+     "rank": 56,
+     "name": "Oscar Martinez",
+     "school": "East Tennessee State",
+     "teamId": null,
+     "pid": null
     },
     {
-     "rank": 123,
-     "name": "Niels Ratiu",
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-m",
-     "pid": "unc-m-p7"
+     "rank": 57,
+     "name": "Mitchell Lee",
+     "school": "Harvard",
+     "teamId": "harv-m",
+     "pid": "harv-m-p7"
     },
     {
-     "rank": 124,
+     "rank": 58,
+     "name": "Xavier Calvelo",
+     "school": "Utah State",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 59,
      "name": "Victor Lilov",
      "school": "Ohio State",
      "teamId": "osu-m",
      "pid": "osu-m-p6"
     },
     {
+     "rank": 60,
+     "name": "Timofey Stepanov",
+     "school": "University Of California, Berkeley",
+     "teamId": "cal-m",
+     "pid": "cal-m-p11"
+    },
+    {
+     "rank": 61,
+     "name": "Bill Chan",
+     "school": "Harvard",
+     "teamId": "harv-m",
+     "pid": "harv-m-n2"
+    },
+    {
+     "rank": 62,
+     "name": "Felipe Pagnacco",
+     "school": "Texas Tech",
+     "teamId": "ttu-m",
+     "pid": "ttu-m-p6"
+    },
+    {
+     "rank": 63,
+     "name": "Lenn Luemkemann",
+     "school": "University Of California, Berkeley",
+     "teamId": "cal-m",
+     "pid": "cal-m-p7"
+    },
+    {
+     "rank": 64,
+     "name": "Carson Lee",
+     "school": "UC Santa Barbara",
+     "teamId": "ucsb-m",
+     "pid": "ucsb-m-p11"
+    },
+    {
+     "rank": 65,
+     "name": "Matthew Forbes",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p3"
+    },
+    {
+     "rank": 66,
+     "name": "Cornelius Alexander Shalmi",
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pid": "wake-m-fp50"
+    },
+    {
+     "rank": 67,
+     "name": "Alberto Altur",
+     "school": "North Alabama",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 68,
+     "name": "Hank Trondson",
+     "school": "Oklahoma State University",
+     "teamId": "okst-m",
+     "pid": "okst-m-p9"
+    },
+    {
+     "rank": 69,
+     "name": "Manvydas Balciunas",
+     "school": "University of San Diego",
+     "teamId": "usd-m",
+     "pid": "usd-m-p1"
+    },
+    {
+     "rank": 70,
+     "name": "Aditya Govila",
+     "school": "Columbia",
+     "teamId": "colum-m",
+     "pid": "colum-m-p4"
+    },
+    {
+     "rank": 71,
+     "name": "Luciano Emanuel Ambrogi",
+     "school": "University of Oklahoma",
+     "teamId": "ou-m",
+     "pid": "ou-m-n4"
+    },
+    {
+     "rank": 72,
+     "name": "Rethin Pranav Senthil Kumar",
+     "school": "Cornell",
+     "teamId": "corn-m",
+     "pid": "corn-m-p7"
+    },
+    {
+     "rank": 73,
+     "name": "Henrik Bladelius",
+     "school": "Clemson",
+     "teamId": "clem-m",
+     "pid": "clem-m-p1"
+    },
+    {
+     "rank": 74,
+     "name": "Patrik Munkhammar",
+     "school": "Auburn",
+     "teamId": "aub-m",
+     "pid": "aub-m-n4"
+    },
+    {
+     "rank": 75,
+     "name": "Eli Stephenson",
+     "school": "University of Kentucky",
+     "teamId": "uk-m",
+     "pid": "uk-m-p7"
+    },
+    {
+     "rank": 76,
+     "name": "Andy Nguyen",
+     "school": "UCLA",
+     "teamId": "ucla-m",
+     "pid": "ucla-m-p3"
+    },
+    {
+     "rank": 77,
+     "name": "Zachary Viiala",
+     "school": "University of Illinois at Urbana-Champaign",
+     "teamId": "ill-m",
+     "pid": "ill-m-fp219"
+    },
+    {
+     "rank": 78,
+     "name": "Hudson Rivera",
+     "school": "Stanford",
+     "teamId": "stan-m",
+     "pid": "stan-m-p3"
+    },
+    {
+     "rank": 79,
+     "name": "Eric Verdes",
+     "school": "Cornell",
+     "teamId": "corn-m",
+     "pid": "corn-m-p8"
+    },
+    {
+     "rank": 80,
+     "name": "Ian Mayew",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-m",
+     "pid": "unc-m-p3"
+    },
+    {
+     "rank": 81,
+     "name": "Noah Johnston",
+     "school": "University Of Georgia",
+     "teamId": "uga-m",
+     "pid": "uga-m-p6"
+    },
+    {
+     "rank": 82,
+     "name": "Nikita Volonski",
+     "school": "Tulsa",
+     "teamId": "tulsa-m",
+     "pid": "tulsa-m-p9"
+    },
+    {
+     "rank": 83,
+     "name": "Connor Church",
+     "school": "Southern California",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 84,
+     "name": "Jeremy Zhang",
+     "school": "University of Illinois at Urbana-Champaign",
+     "teamId": "ill-m",
+     "pid": "ill-m-p8"
+    },
+    {
+     "rank": 85,
+     "name": "Matisse Farzam",
+     "school": "Clemson",
+     "teamId": "clem-m",
+     "pid": "clem-m-p3"
+    },
+    {
+     "rank": 86,
+     "name": "Moritz Kudernatsch",
+     "school": "Ole Miss",
+     "teamId": "miss-m",
+     "pid": "miss-m-n2"
+    },
+    {
+     "rank": 87,
+     "name": "Manel Lazaro Juncadella",
+     "school": "Auburn",
+     "teamId": "aub-m",
+     "pid": "aub-m-p7"
+    },
+    {
+     "rank": 88,
+     "name": "Chris Xu",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-m",
+     "pid": "unc-m-p10"
+    },
+    {
+     "rank": 89,
+     "name": "Niels Villard",
+     "school": "Arizona State",
+     "teamId": "asu-m",
+     "pid": "asu-m-p3"
+    },
+    {
+     "rank": 90,
+     "name": "Preston Stearns",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p11"
+    },
+    {
+     "rank": 91,
+     "name": "Henry Jefferson",
+     "school": "University Of Florida",
+     "teamId": "fla-m",
+     "pid": "fla-m-p5"
+    },
+    {
+     "rank": 92,
+     "name": "Filip Soderqvist",
+     "school": "Boise State",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 93,
+     "name": "Denis Petak",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p10"
+    },
+    {
+     "rank": 94,
+     "name": "Greyson Casey",
+     "school": "Northwestern",
+     "teamId": "nw-m",
+     "pid": "nw-m-p1"
+    },
+    {
+     "rank": 95,
+     "name": "Andrew Ena",
+     "school": "Columbia",
+     "teamId": "colum-m",
+     "pid": "colum-m-p3"
+    },
+    {
+     "rank": 96,
+     "name": "Donghyun Hwang",
+     "school": "Vanderbilt",
+     "teamId": "van-m",
+     "pid": null
+    },
+    {
+     "rank": 97,
+     "name": "Mariano Dedura-Palomero",
+     "school": "University of Texas at Austin",
+     "teamId": "tex-m",
+     "pid": "tex-m-p5"
+    },
+    {
+     "rank": 98,
+     "name": "Glib Sekachov",
+     "school": "University Of Arizona",
+     "teamId": "ariz-m",
+     "pid": "ariz-m-fp222"
+    },
+    {
+     "rank": 99,
+     "name": "Cesar Cruz",
+     "school": "Loyola Marymount University",
+     "teamId": "lmu-m",
+     "pid": "lmu-m-p2"
+    },
+    {
+     "rank": 100,
+     "name": "Julian Alonso",
+     "school": "University Of Georgia",
+     "teamId": "uga-m",
+     "pid": "uga-m-n1"
+    },
+    {
+     "rank": 101,
+     "name": "Mitchell Sheldon",
+     "school": "Michigan State",
+     "teamId": "msu-m",
+     "pid": "msu-m-p3"
+    },
+    {
+     "rank": 102,
+     "name": "Johan Alexander Rodriguez Rodriguez",
+     "school": "University of Oklahoma",
+     "teamId": "ou-m",
+     "pid": "ou-m-p5"
+    },
+    {
+     "rank": 103,
+     "name": "Jelani Sarr",
+     "school": "Arizona State",
+     "teamId": "asu-m",
+     "pid": "asu-m-p4"
+    },
+    {
+     "rank": 104,
+     "name": "Andrea Meduri",
+     "school": "University Of California, Berkeley",
+     "teamId": "cal-m",
+     "pid": "cal-m-p8"
+    },
+    {
+     "rank": 105,
+     "name": "Marko Maksimovic",
+     "school": "UNLV",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 106,
+     "name": "Oliver Ojakaar",
+     "school": "University of Texas at Austin",
+     "teamId": "tex-m",
+     "pid": "tex-m-p11"
+    },
+    {
+     "rank": 107,
+     "name": "Soham Purohit",
+     "school": "University of Washington",
+     "teamId": "wash-m",
+     "pid": "wash-m-p6"
+    },
+    {
+     "rank": 108,
+     "name": "Tristan Berard",
+     "school": "University Of Arizona",
+     "teamId": "ariz-m",
+     "pid": "ariz-m-n1"
+    },
+    {
+     "rank": 109,
+     "name": "Louis Bowden",
+     "school": "Baylor University",
+     "teamId": "bay-m",
+     "pid": "bay-m-p3"
+    },
+    {
+     "rank": 110,
+     "name": "Tito Chavez",
+     "school": "University of Oklahoma",
+     "teamId": "ou-m",
+     "pid": "ou-m-n2"
+    },
+    {
+     "rank": 111,
+     "name": "Kale Mize",
+     "school": "New Mexico State",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 112,
+     "name": "Vincent Marysko",
+     "school": "University of San Diego",
+     "teamId": "usd-m",
+     "pid": "usd-m-p5"
+    },
+    {
+     "rank": 113,
+     "name": "Brandon Carpico",
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pid": "osu-m-p1"
+    },
+    {
+     "rank": 114,
+     "name": "Rohan Murali",
+     "school": "Harvard",
+     "teamId": "harv-m",
+     "pid": "harv-m-p9"
+    },
+    {
+     "rank": 115,
+     "name": "Gus Grumet",
+     "school": "Stanford",
+     "teamId": "stan-m",
+     "pid": "stan-m-p10"
+    },
+    {
+     "rank": 116,
+     "name": "Nikola Djosic",
+     "school": "Arizona State",
+     "teamId": "asu-m",
+     "pid": "asu-m-p10"
+    },
+    {
+     "rank": 117,
+     "name": "Adavait Mantri",
+     "school": "FDU",
+     "teamId": null,
+     "pid": null
+    },
+    {
+     "rank": 117,
+     "name": "Georgi Georgiev",
+     "school": "SMU",
+     "teamId": "smu-m",
+     "pid": "smu-m-p6"
+    },
+    {
+     "rank": 119,
+     "name": "Ronit Karki",
+     "school": "Stanford",
+     "teamId": "stan-m",
+     "pid": "stan-m-p9"
+    },
+    {
+     "rank": 120,
+     "name": "Lukas Maskow",
+     "school": "Santa Clara",
+     "teamId": "scu-m",
+     "pid": "scu-m-p7"
+    },
+    {
+     "rank": 121,
+     "name": "Cassius Chinlund",
+     "school": "UCLA",
+     "teamId": "ucla-m",
+     "pid": "ucla-m-p1"
+    },
+    {
+     "rank": 122,
+     "name": "Soeren Grandke",
+     "school": "University Of Hawaii",
+     "teamId": "haw-m",
+     "pid": "haw-m-n2"
+    },
+    {
+     "rank": 123,
+     "name": "Ferran Redza",
+     "school": "Santa Clara",
+     "teamId": "scu-m",
+     "pid": "scu-m-p8"
+    },
+    {
+     "rank": 124,
+     "name": "Emanuel Ivanisevic",
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pid": "wake-m-p2"
+    },
+    {
      "rank": 125,
-     "name": "Wissam Abderrahman",
-     "school": "University Of Central Florida",
-     "teamId": "ucf-m",
-     "pid": "ucf-m-p1"
+     "name": "Damir Zhalgasbay",
+     "school": "Columbia",
+     "teamId": "colum-m",
+     "pid": "colum-m-n4"
     }
    ]
   }
  },
  "doubles": {
   "men": {
-   "listId": "2026-27_d1_men_doubles_p1_v3",
-   "listDate": "2026-08-25",
+   "listId": "2026-27_d1_men_doubles_p3_v1",
+   "listDate": "2026-11-24",
    "rows": [
     {
      "rank": 1,
      "names": [
-      "Michael Bassem Sobhy",
-      "Daniil Ostapenkov"
+      "Albert Pedrico Kravtsov",
+      "Cooper Woestendick"
      ],
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
+     "school": "TCU",
+     "teamId": "tcu-m",
      "pids": [
-      "lsu-m-n2",
-      "lsu-m-n1"
+      "tcu-m-fp28",
+      "tcu-m-p9"
      ]
     },
     {
      "rank": 2,
-     "names": [
-      "Luciano Emanuel Ambrogi",
-      "Johan Alexander Rodriguez Rodriguez"
-     ],
-     "school": "University of Oklahoma",
-     "teamId": "ou-m",
-     "pids": [
-      "ou-m-n4",
-      "ou-m-p5"
-     ]
-    },
-    {
-     "rank": 3,
      "names": [
       "Nikita Filin",
       "Brandon Carpico"
@@ -1812,111 +1799,7 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 4,
-     "names": [
-      "Mees Rottgering",
-      "Kacper Szymkowiak"
-     ],
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pids": [
-      "wake-m-p5",
-      "wake-m-p8"
-     ]
-    },
-    {
-     "rank": 5,
-     "names": [
-      "Oliver Ojakaar",
-      "Tomasz Berkieta"
-     ],
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pids": [
-      "tex-m-p11",
-      "tex-m-n2"
-     ]
-    },
-    {
-     "rank": 6,
-     "names": [
-      "Cooper Woestendick",
-      "Albert Pedrico Kravtsov"
-     ],
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pids": [
-      "tcu-m-p9",
-      "tcu-m-fp28"
-     ]
-    },
-    {
-     "rank": 7,
-     "names": [
-      "Romain Gales",
-      "Bruno Kuzuhara"
-     ],
-     "school": "Clemson",
-     "teamId": "clem-m",
-     "pids": [
-      "clem-m-p4",
-      "clem-m-p9"
-     ]
-    },
-    {
-     "rank": 8,
-     "names": [
-      "Luca Pow",
-      "Aryan Shah"
-     ],
-     "school": "Wake Forest",
-     "teamId": "wake-m",
-     "pids": [
-      "wake-m-p4",
-      "wake-m-p6"
-     ]
-    },
-    {
-     "rank": 9,
-     "names": [
-      "Mikael Arseneault",
-      "Nicolas Arseneault"
-     ],
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pids": [
-      "uk-m-p1",
-      "uk-m-p2"
-     ]
-    },
-    {
-     "rank": 10,
-     "names": [
-      "Alexander Razeghi",
-      "Nathan Barki"
-     ],
-     "school": "Stanford",
-     "teamId": "stan-m",
-     "pids": [
-      "stan-m-fp53",
-      "stan-m-p5"
-     ]
-    },
-    {
-     "rank": 11,
-     "names": [
-      "Lucas Marionneau",
-      "Gabriel Debru"
-     ],
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pids": [
-      "tex-m-p10",
-      "tex-m-n1"
-     ]
-    },
-    {
-     "rank": 12,
+     "rank": 3,
      "names": [
       "Paul Barbier Gazeu",
       "Charlie Robertson"
@@ -1929,33 +1812,7 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 13,
-     "names": [
-      "Spencer Johnson",
-      "Emon van Loben Sels"
-     ],
-     "school": "UCLA",
-     "teamId": "ucla-m",
-     "pids": [
-      "ucla-m-p10",
-      "ucla-m-p8"
-     ]
-    },
-    {
-     "rank": 14,
-     "names": [
-      "Connor Henry Van Schalkwyk",
-      "Erik Schiessl"
-     ],
-     "school": "Baylor University",
-     "teamId": "bay-m",
-     "pids": [
-      "bay-m-fp67",
-      "bay-m-p9"
-     ]
-    },
-    {
-     "rank": 15,
+     "rank": 4,
      "names": [
       "Aidan Kim",
       "Bryce Nakashima"
@@ -1968,891 +1825,33 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 16,
+     "rank": 5,
      "names": [
-      "Oscar Lacides",
-      "Orel Kimhi"
+      "Andrew Ena",
+      "Damir Zhalgasbay"
      ],
-     "school": "University Of Tennessee, Knoxville",
-     "teamId": "tenn-m",
+     "school": "Columbia",
+     "teamId": "colum-m",
      "pids": [
-      "tenn-m-n6",
-      "tenn-m-n5"
+      "colum-m-p3",
+      "colum-m-n4"
      ]
     },
     {
-     "rank": 17,
+     "rank": 6,
      "names": [
-      "Jack Loutit",
-      "Eli Stephenson"
-     ],
-     "school": "University of Kentucky",
-     "teamId": "uk-m",
-     "pids": [
-      "uk-m-p5",
-      "uk-m-p7"
-     ]
-    },
-    {
-     "rank": 18,
-     "names": [
-      "Toby Kodat",
-      "Charlie Camus"
-     ],
-     "school": "NC State",
-     "teamId": "ncst-m",
-     "pids": [
-      "ncst-m-n1",
-      "ncst-m-p2"
-     ]
-    },
-    {
-     "rank": 19,
-     "names": [
-      "Aleksa Pisaric",
-      "Lasse Poertner"
-     ],
-     "school": "Pepperdine",
-     "teamId": "pepp-m",
-     "pids": [
-      "pepp-m-p3",
-      "pepp-m-p4"
-     ]
-    },
-    {
-     "rank": 20,
-     "names": [
-      "Abel Forger",
-      "Mariano Dedura-Palomero"
-     ],
-     "school": "University of Texas at Austin",
-     "teamId": "tex-m",
-     "pids": [
-      "tex-m-p7",
-      "tex-m-p5"
-     ]
-    },
-    {
-     "rank": 21,
-     "names": [
-      "Nicholas Godsick",
-      "Hudson Rivera"
-     ],
-     "school": "Stanford",
-     "teamId": "stan-m",
-     "pids": [
-      "stan-m-fp423",
-      "stan-m-p3"
-     ]
-    },
-    {
-     "rank": 22,
-     "names": [
-      "Moritz Kudernatsch",
-      "Pietro Pampanin"
-     ],
-     "school": "Ole Miss",
-     "teamId": "miss-m",
-     "pids": [
-      "miss-m-n2",
-      "miss-m-p7"
-     ]
-    },
-    {
-     "rank": 23,
-     "names": [
-      "Photos Photiades",
-      "Gustavo Ribeiro de Almeida"
-     ],
-     "school": "Pepperdine",
-     "teamId": "pepp-m",
-     "pids": [
-      "pepp-m-p2",
-      "pepp-m-p5"
-     ]
-    },
-    {
-     "rank": 24,
-     "names": [
-      "Andrew Delgado",
-      "Noah Johnston"
-     ],
-     "school": "University Of Georgia",
-     "teamId": "uga-m",
-     "pids": [
-      "uga-m-n2",
-      "uga-m-p6"
-     ]
-    },
-    {
-     "rank": 25,
-     "names": [
-      "Erik Arutiunian",
-      "Andrej Loncarevic"
-     ],
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pids": [
-      "lsu-m-p2",
-      "lsu-m-p7"
-     ]
-    },
-    {
-     "rank": 26,
-     "names": [
-      "Edward Winter",
-      "David Fix"
-     ],
-     "school": "Pepperdine",
-     "teamId": "pepp-m",
-     "pids": [
-      "pepp-m-p6",
-      "pepp-m-p1"
-     ]
-    },
-    {
-     "rank": 27,
-     "names": [
-      "William Manning",
-      "Jules Leroux"
-     ],
-     "school": "NC State",
-     "teamId": "ncst-m",
-     "pids": [
-      "ncst-m-p4",
-      "ncst-m-p3"
-     ]
-    },
-    {
-     "rank": 28,
-     "names": [
-      "Adrien Berrut",
-      "Lambert Ruland"
-     ],
-     "school": "University of San Diego",
-     "teamId": "usd-m",
-     "pids": [
-      "usd-m-p3",
-      "usd-m-p7"
-     ]
-    },
-    {
-     "rank": 29,
-     "names": [
-      "Andres Santamarta Roig",
-      "Jangjun Kim"
-     ],
-     "school": "University of Virginia",
-     "teamId": "uva-m",
-     "pids": [
-      "uva-m-p9",
-      "uva-m-p5"
-     ]
-    },
-    {
-     "rank": 30,
-     "names": [
-      "Pablo Martinez Gomez",
-      "Hoyoung Roh"
-     ],
-     "school": "Vanderbilt",
-     "teamId": "van-m",
-     "pids": [
-      "van-m-p5",
-      "van-m-p8"
-     ]
-    },
-    {
-     "rank": 31,
-     "names": [
-      "Alexander Frusina",
-      "Markus Molder"
-     ],
-     "school": "Texas A&M University",
-     "teamId": "tamu-m",
-     "pids": [
-      "tamu-m-n7",
-      "tamu-m-p9"
-     ]
-    },
-    {
-     "rank": 32,
-     "names": [
-      "Niels Ratiu",
-      "Chris Xu"
-     ],
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-m",
-     "pids": [
-      "unc-m-p7",
-      "unc-m-p10"
-     ]
-    },
-    {
-     "rank": 33,
-     "names": [
-      "Tyler Bowers",
-      "Freddy Blaydes"
-     ],
-     "school": "Auburn",
-     "teamId": "aub-m",
-     "pids": [
-      "aub-m-n1",
-      "aub-m-p2"
-     ]
-    },
-    {
-     "rank": 34,
-     "names": [
-      "Max Dahlin",
-      "Evan Burnett"
-     ],
-     "school": "University of Michigan",
-     "teamId": "mich-m",
-     "pids": [
-      "mich-m-p6",
-      "mich-m-p4"
-     ]
-    },
-    {
-     "rank": 35,
-     "names": [
-      "Duncan Chan",
-      "Jamie Mackenzie"
-     ],
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pids": [
-      "tcu-m-p3",
-      "tcu-m-p5"
-     ]
-    },
-    {
-     "rank": 36,
-     "names": [
-      "Henrik Bladelius",
-      "Marko Mesarovic"
-     ],
-     "school": "Clemson",
-     "teamId": "clem-m",
-     "pids": [
-      "clem-m-p1",
-      "clem-m-p6"
-     ]
-    },
-    {
-     "rank": 37,
-     "names": [
-      "Matthew Forbes",
-      "Alex Okonkwo"
-     ],
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pids": [
-      "osu-m-p3",
-      "osu-m-p8"
-     ]
-    },
-    {
-     "rank": 38,
-     "names": [
-      "Noa Vukadin",
-      "Viktor Markov"
-     ],
-     "school": "Clemson",
-     "teamId": "clem-m",
-     "pids": [
-      "clem-m-p7",
-      "clem-m-p5"
-     ]
-    },
-    {
-     "rank": 39,
-     "names": [
-      "Paul Inchauspe",
-      "Landon Ardila"
-     ],
-     "school": "Princeton",
-     "teamId": "prin-m",
-     "pids": [
-      "prin-m-p3",
-      "prin-m-p1"
-     ]
-    },
-    {
-     "rank": 40,
-     "names": [
-      "Asahi Harazaki",
-      "Alejandro Melero"
-     ],
-     "school": "University of Oklahoma",
-     "teamId": "ou-m",
-     "pids": [
-      "ou-m-p2",
-      "ou-m-p3"
-     ]
-    },
-    {
-     "rank": 41,
-     "names": [
-      "Henry Jefferson",
-      "Ty Host"
-     ],
-     "school": "University Of Florida",
-     "teamId": "fla-m",
-     "pids": [
-      "fla-m-p5",
-      "fla-m-n2"
-     ]
-    },
-    {
-     "rank": 42,
-     "names": [
-      "Jakub Vrba",
-      "Ben Weintraub"
-     ],
-     "school": "University Of Arkansas, Fayetteville",
-     "teamId": "ark-m",
-     "pids": [
-      "ark-m-p6",
-      "ark-m-p3"
-     ]
-    },
-    {
-     "rank": 43,
-     "names": [
-      "David Bakonyi",
-      "Zachary Viiala"
-     ],
-     "school": "University of Illinois at Urbana-Champaign",
-     "teamId": "ill-m",
-     "pids": [
-      "ill-m-p1",
-      "ill-m-fp219"
-     ]
-    },
-    {
-     "rank": 44,
-     "names": [
-      "Denis Petak",
-      "Ilija Palavestra"
-     ],
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pids": [
-      "osu-m-p10",
-      "osu-m-p9"
-     ]
-    },
-    {
-     "rank": 45,
-     "names": [
-      "Keegan Rice",
-      "Luca Preda"
-     ],
-     "school": "University of Virginia",
-     "teamId": "uva-m",
-     "pids": [
-      "uva-m-p8",
-      "uva-m-p6"
-     ]
-    },
-    {
-     "rank": 46,
-     "names": [
-      "Vit Kalina",
-      "Andrii Zimnokh"
-     ],
-     "school": "University Of Alabama",
-     "teamId": "ala-m",
-     "pids": [
-      "ala-m-p5",
-      "ala-m-p10"
-     ]
-    },
-    {
-     "rank": 47,
-     "names": [
-      "Nicolas Kobelt",
-      "Sydney Zick"
-     ],
-     "school": "Oklahoma State University",
-     "teamId": "okst-m",
-     "pids": [
-      "okst-m-p5",
-      "okst-m-p10"
-     ]
-    },
-    {
-     "rank": 48,
-     "names": [
-      "Sasha Rozin",
-      "Glib Sekachov"
-     ],
-     "school": "University Of Arizona",
-     "teamId": "ariz-m",
-     "pids": [
-      "ariz-m-fp225",
-      "ariz-m-fp222"
-     ]
-    },
-    {
-     "rank": 49,
-     "names": [
-      "Maxwell Exsted",
-      "Nathan Trouve"
-     ],
-     "school": "Southern California",
-     "teamId": null,
-     "pids": [
-      null,
-      null
-     ]
-    },
-    {
-     "rank": 50,
-     "names": [
-      "Seydina Andre",
-      "Filip Apltauer"
-     ],
-     "school": "Florida State",
-     "teamId": "fsu-m",
-     "pids": [
-      "fsu-m-n2",
-      "fsu-m-p1"
-     ]
-    },
-    {
-     "rank": 51,
-     "names": [
-      "Alex Fuchs",
-      "Preston Stearns"
-     ],
-     "school": "Ohio State",
-     "teamId": "osu-m",
-     "pids": [
-      "osu-m-p4",
-      "osu-m-p11"
-     ]
-    },
-    {
-     "rank": 52,
-     "names": [
-      "Sean Daryabeigi",
-      "Max Stenzer"
-     ],
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-m",
-     "pids": [
-      "sc-m-p4",
-      "sc-m-p7"
-     ]
-    },
-    {
-     "rank": 53,
-     "names": [
-      "Theo Papamalamis",
-      "Lathan Skrobarcek"
-     ],
-     "school": "Texas A&M University",
-     "teamId": "tamu-m",
-     "pids": [
-      "tamu-m-p4",
-      "tamu-m-p11"
-     ]
-    },
-    {
-     "rank": 54,
-     "names": [
-      "Andrea Meduri",
-      "Leonardo Cattaneo"
-     ],
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-m",
-     "pids": [
-      "cal-m-p8",
-      "cal-m-p3"
-     ]
-    },
-    {
-     "rank": 55,
-     "names": [
-      "Wissam Abderrahman",
-      "Mohammad Alkotop"
-     ],
-     "school": "University Of Central Florida",
-     "teamId": "ucf-m",
-     "pids": [
-      "ucf-m-p1",
-      "ucf-m-p2"
-     ]
-    },
-    {
-     "rank": 56,
-     "names": [
-      "Timofey Stepanov",
-      "Alex Aney"
-     ],
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-m",
-     "pids": [
-      "cal-m-p11",
-      "cal-m-p1"
-     ]
-    },
-    {
-     "rank": 57,
-     "names": [
-      "Rodrigo Fernandes",
-      "Eric Verdes"
+      "Rethin Pranav Senthil Kumar",
+      "Rushil Khosla"
      ],
      "school": "Cornell",
      "teamId": "corn-m",
      "pids": [
-      "corn-m-p3",
-      "corn-m-p8"
+      "corn-m-p7",
+      "corn-m-p5"
      ]
     },
     {
-     "rank": 58,
-     "names": [
-      "Igor Kudriashov",
-      "Kai Milburn"
-     ],
-     "school": "Ole Miss",
-     "teamId": "miss-m",
-     "pids": [
-      "miss-m-n3",
-      "miss-m-p6"
-     ]
-    },
-    {
-     "rank": 59,
-     "names": [
-      "Luis Llorens Saracho",
-      "Peter Nad"
-     ],
-     "school": "University of Notre Dame",
-     "teamId": "nd-m",
-     "pids": [
-      "nd-m-p7",
-      "nd-m-p6"
-     ]
-    },
-    {
-     "rank": 60,
-     "names": [
-      "Thomas Nicholas Gadecki",
-      "Hank Trondson"
-     ],
-     "school": "Oklahoma State University",
-     "teamId": "okst-m",
-     "pids": [
-      "okst-m-fp203",
-      "okst-m-p9"
-     ]
-    },
-    {
-     "rank": 61,
-     "names": [
-      "Mikail Alimli",
-      "Gabor Hornung"
-     ],
-     "school": "Florida State",
-     "teamId": "fsu-m",
-     "pids": [
-      "fsu-m-n3",
-      "fsu-m-p3"
-     ]
-    },
-    {
-     "rank": 62,
-     "names": [
-      "Julian Alonso",
-      "Maxime Dubouch"
-     ],
-     "school": "University Of Georgia",
-     "teamId": "uga-m",
-     "pids": [
-      "uga-m-n1",
-      "uga-m-n3"
-     ]
-    },
-    {
-     "rank": 63,
-     "names": [
-      "Manvydas Balciunas",
-      "Vincent Marysko"
-     ],
-     "school": "University of San Diego",
-     "teamId": "usd-m",
-     "pids": [
-      "usd-m-p1",
-      "usd-m-p5"
-     ]
-    },
-    {
-     "rank": 64,
-     "names": [
-      "Kevin Edengren",
-      "Andreas Timini"
-     ],
-     "school": "University Of Florida",
-     "teamId": "fla-m",
-     "pids": [
-      "fla-m-p3",
-      "fla-m-p10"
-     ]
-    },
-    {
-     "rank": 65,
-     "names": [
-      "Jan Klimas",
-      "Nikola Djosic"
-     ],
-     "school": "Arizona State",
-     "teamId": "asu-m",
-     "pids": [
-      "asu-m-p6",
-      "asu-m-p10"
-     ]
-    },
-    {
-     "rank": 66,
-     "names": [
-      "Khololwam Montsi",
-      "Amirkhamza Nasridinov"
-     ],
-     "school": "Texas A&M University",
-     "teamId": "tamu-m",
-     "pids": [
-      "tamu-m-n8",
-      "tamu-m-n6"
-     ]
-    },
-    {
-     "rank": 67,
-     "names": [
-      "Rushil Khosla",
-      "Rethin Pranav Senthil Kumar"
-     ],
-     "school": "Cornell",
-     "teamId": "corn-m",
-     "pids": [
-      "corn-m-p5",
-      "corn-m-p7"
-     ]
-    },
-    {
-     "rank": 68,
-     "names": [
-      "Haydar Cem Gokpinar",
-      "Ian Bracks"
-     ],
-     "school": "Oklahoma State University",
-     "teamId": "okst-m",
-     "pids": [
-      "okst-m-fp206",
-      "okst-m-p1"
-     ]
-    },
-    {
-     "rank": 69,
-     "names": [
-      "Enzo Kohlmann",
-      "Nikolas Stoot"
-     ],
-     "school": "Louisiana State University",
-     "teamId": "lsu-m",
-     "pids": [
-      "lsu-m-p4",
-      "lsu-m-n3"
-     ]
-    },
-    {
-     "rank": 70,
-     "names": [
-      "Oliver Bonding",
-      "Maximus Dussault"
-     ],
-     "school": "TCU",
-     "teamId": "tcu-m",
-     "pids": [
-      "tcu-m-p1",
-      "tcu-m-p4"
-     ]
-    },
-    {
-     "rank": 71,
-     "names": [
-      "Duje Markovina",
-      "Alvaro Jimenez Roman"
-     ],
-     "school": "Auburn",
-     "teamId": "aub-m",
-     "pids": [
-      "aub-m-n3",
-      "aub-m-n5"
-     ]
-    },
-    {
-     "rank": 72,
-     "names": [
-      "Petro Kuzmenok",
-      "Tommy Czaplinski"
-     ],
-     "school": "Rice",
-     "teamId": "rice-m",
-     "pids": [
-      "rice-m-p4",
-      "rice-m-p2"
-     ]
-    },
-    {
-     "rank": 73,
-     "names": [
-      "Zoran Ludoski",
-      "Tristan Berard"
-     ],
-     "school": "University Of Arizona",
-     "teamId": "ariz-m",
-     "pids": [
-      "ariz-m-fp224",
-      "ariz-m-n1"
-     ]
-    },
-    {
-     "rank": 74,
-     "names": [
-      "Rohan Murali",
-      "Kolos Kincses"
-     ],
-     "school": "Harvard",
-     "teamId": "harv-m",
-     "pids": [
-      "harv-m-p9",
-      "harv-m-p5"
-     ]
-    },
-    {
-     "rank": 75,
-     "names": [
-      "Cole Stelse",
-      "Alejandro Arcila"
-     ],
-     "school": "University Of Arizona",
-     "teamId": "ariz-m",
-     "pids": [
-      "ariz-m-fp313",
-      "ariz-m-fp227"
-     ]
-    },
-    {
-     "rank": 76,
-     "names": [
-      "Azariah Rusher",
-      "Justin Lyons"
-     ],
-     "school": "Florida State",
-     "teamId": "fsu-m",
-     "pids": [
-      "fsu-m-p6",
-      "fsu-m-p5"
-     ]
-    },
-    {
-     "rank": 77,
-     "names": [
-      "Jakub Kroslak",
-      "Rafael Segado Esteve"
-     ],
-     "school": "Miami (Florida)",
-     "teamId": null,
-     "pids": [
-      null,
-      null
-     ]
-    },
-    {
-     "rank": 78,
-     "names": [
-      "Devin Badenhorst",
-      "Calvin Baierl"
-     ],
-     "school": "Baylor University",
-     "teamId": "bay-m",
-     "pids": [
-      "bay-m-p1",
-      "bay-m-p2"
-     ]
-    },
-    {
-     "rank": 79,
-     "names": [
-      "Georgi Georgiev",
-      "Vikas Deo"
-     ],
-     "school": "SMU",
-     "teamId": "smu-m",
-     "pids": [
-      "smu-m-p6",
-      "smu-m-p3"
-     ]
-    },
-    {
-     "rank": 80,
-     "names": [
-      "Brendan Boland",
-      "Connor Smillie"
-     ],
-     "school": "University Of Arkansas, Fayetteville",
-     "teamId": "ark-m",
-     "pids": [
-      "ark-m-p7",
-      "ark-m-p9"
-     ]
-    },
-    {
-     "rank": 81,
-     "names": [
-      "Roy Horovitz",
-      "Stiles Brockett"
-     ],
-     "school": "University of Virginia",
-     "teamId": "uva-m",
-     "pids": [
-      "uva-m-p3",
-      "uva-m-p1"
-     ]
-    },
-    {
-     "rank": 82,
-     "names": [
-      "Aaron Sandler",
-      "Zaid Mashni"
-     ],
-     "school": "University of Pennsylvania",
-     "teamId": "penn-m",
-     "pids": [
-      "penn-m-p8",
-      "penn-m-n2"
-     ]
-    },
-    {
-     "rank": 83,
-     "names": [
-      "Benjamin Martin",
-      "Yannic Nittmann"
-     ],
-     "school": "Memphis",
-     "teamId": "mem-m",
-     "pids": [
-      "mem-m-p5",
-      "mem-m-p7"
-     ]
-    },
-    {
-     "rank": 84,
+     "rank": 7,
      "names": [
       "Sam Landau",
       "Braeden Gelletich"
@@ -2865,20 +1864,501 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 85,
+     "rank": 8,
      "names": [
-      "Miguel Avendano Cadena",
-      "Marcos Castro Fabra"
+      "Noa Vukadin",
+      "Viktor Markov"
      ],
-     "school": "UC Santa Barbara",
-     "teamId": "ucsb-m",
+     "school": "Clemson",
+     "teamId": "clem-m",
      "pids": [
-      "ucsb-m-fp183",
-      "ucsb-m-p4"
+      "clem-m-p7",
+      "clem-m-p5"
      ]
     },
     {
-     "rank": 86,
+     "rank": 9,
+     "names": [
+      "Alex Okonkwo",
+      "Matthew Forbes"
+     ],
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pids": [
+      "osu-m-p8",
+      "osu-m-p3"
+     ]
+    },
+    {
+     "rank": 10,
+     "names": [
+      "Maxwell Exsted",
+      "Nathan Trouve"
+     ],
+     "school": "Southern California",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 11,
+     "names": [
+      "Chris Xu",
+      "Niels Ratiu"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-m",
+     "pids": [
+      "unc-m-p10",
+      "unc-m-p7"
+     ]
+    },
+    {
+     "rank": 12,
+     "names": [
+      "Connor Henry Van Schalkwyk",
+      "Erik Schiessl"
+     ],
+     "school": "Baylor University",
+     "teamId": "bay-m",
+     "pids": [
+      "bay-m-fp67",
+      "bay-m-p9"
+     ]
+    },
+    {
+     "rank": 13,
+     "names": [
+      "Matisse Farzam",
+      "Tiago Pires"
+     ],
+     "school": "Clemson",
+     "teamId": "clem-m",
+     "pids": [
+      "clem-m-p3",
+      "clem-m-p8"
+     ]
+    },
+    {
+     "rank": 14,
+     "names": [
+      "Stiles Brockett",
+      "Luca Preda"
+     ],
+     "school": "University of Virginia",
+     "teamId": "uva-m",
+     "pids": [
+      "uva-m-p1",
+      "uva-m-p6"
+     ]
+    },
+    {
+     "rank": 15,
+     "names": [
+      "Tito Chavez",
+      "Alejandro Melero"
+     ],
+     "school": "University of Oklahoma",
+     "teamId": "ou-m",
+     "pids": [
+      "ou-m-n2",
+      "ou-m-p3"
+     ]
+    },
+    {
+     "rank": 16,
+     "names": [
+      "Moritz Kudernatsch",
+      "Pietro Pampanin"
+     ],
+     "school": "Ole Miss",
+     "teamId": "miss-m",
+     "pids": [
+      "miss-m-n2",
+      "miss-m-p7"
+     ]
+    },
+    {
+     "rank": 17,
+     "names": [
+      "Rohan Murali",
+      "Kolos Kincses"
+     ],
+     "school": "Harvard",
+     "teamId": "harv-m",
+     "pids": [
+      "harv-m-p9",
+      "harv-m-p5"
+     ]
+    },
+    {
+     "rank": 18,
+     "names": [
+      "Lambert Ruland",
+      "Adrien Berrut"
+     ],
+     "school": "University of San Diego",
+     "teamId": "usd-m",
+     "pids": [
+      "usd-m-p7",
+      "usd-m-p3"
+     ]
+    },
+    {
+     "rank": 19,
+     "names": [
+      "Henrik Bladelius",
+      "Marko Mesarovic"
+     ],
+     "school": "Clemson",
+     "teamId": "clem-m",
+     "pids": [
+      "clem-m-p1",
+      "clem-m-p6"
+     ]
+    },
+    {
+     "rank": 20,
+     "names": [
+      "Andres Santamarta Roig",
+      "Jangjun Kim"
+     ],
+     "school": "University of Virginia",
+     "teamId": "uva-m",
+     "pids": [
+      "uva-m-p9",
+      "uva-m-p5"
+     ]
+    },
+    {
+     "rank": 21,
+     "names": [
+      "Connor Smillie",
+      "Brendan Boland"
+     ],
+     "school": "University Of Arkansas, Fayetteville",
+     "teamId": "ark-m",
+     "pids": [
+      "ark-m-p9",
+      "ark-m-p7"
+     ]
+    },
+    {
+     "rank": 22,
+     "names": [
+      "Aaron Sandler",
+      "Justin Chung"
+     ],
+     "school": "University of Pennsylvania",
+     "teamId": "penn-m",
+     "pids": [
+      "penn-m-p8",
+      "penn-m-p6"
+     ]
+    },
+    {
+     "rank": 22,
+     "names": [
+      "Jan Kobierski",
+      "Piotr Siekanowicz"
+     ],
+     "school": "San Diego State",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 24,
+     "names": [
+      "Igor Kudriashov",
+      "Kai Milburn"
+     ],
+     "school": "Ole Miss",
+     "teamId": "miss-m",
+     "pids": [
+      "miss-m-n3",
+      "miss-m-p6"
+     ]
+    },
+    {
+     "rank": 25,
+     "names": [
+      "Cody Benton",
+      "Toby Kodat"
+     ],
+     "school": "NC State",
+     "teamId": "ncst-m",
+     "pids": [
+      "ncst-m-p1",
+      "ncst-m-n1"
+     ]
+    },
+    {
+     "rank": 26,
+     "names": [
+      "Kyle McNally",
+      "Sturle Hoff Skigelstrand"
+     ],
+     "school": "Dayton",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 27,
+     "names": [
+      "Rafael Ymer",
+      "Johan Oscar Lien"
+     ],
+     "school": "University of Kentucky",
+     "teamId": "uk-m",
+     "pids": [
+      "uk-m-n1",
+      "uk-m-n4"
+     ]
+    },
+    {
+     "rank": 28,
+     "names": [
+      "Theo Hegarty",
+      "Aleksander Blus"
+     ],
+     "school": "University Of Alabama",
+     "teamId": "ala-m",
+     "pids": [
+      "ala-m-p4",
+      "ala-m-p1"
+     ]
+    },
+    {
+     "rank": 29,
+     "names": [
+      "Ian Mayew",
+      "Kase Schinnerer"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-m",
+     "pids": [
+      "unc-m-p3",
+      "unc-m-p8"
+     ]
+    },
+    {
+     "rank": 30,
+     "names": [
+      "Ivan Sodan",
+      "Robert Yang"
+     ],
+     "school": "Brown",
+     "teamId": "brown-m",
+     "pids": [
+      "brown-m-p9",
+      "brown-m-p12"
+     ]
+    },
+    {
+     "rank": 31,
+     "names": [
+      "Freddy Blaydes",
+      "Tyler Bowers"
+     ],
+     "school": "Auburn",
+     "teamId": "aub-m",
+     "pids": [
+      "aub-m-p2",
+      "aub-m-n1"
+     ]
+    },
+    {
+     "rank": 32,
+     "names": [
+      "Shaurya Bharadwaj",
+      "Vojtech Vales"
+     ],
+     "school": "University of Pennsylvania",
+     "teamId": "penn-m",
+     "pids": [
+      "penn-m-p3",
+      "penn-m-p10"
+     ]
+    },
+    {
+     "rank": 33,
+     "names": [
+      "Sasha Rozin",
+      "Glib Sekachov"
+     ],
+     "school": "University Of Arizona",
+     "teamId": "ariz-m",
+     "pids": [
+      "ariz-m-fp225",
+      "ariz-m-fp222"
+     ]
+    },
+    {
+     "rank": 34,
+     "names": [
+      "Luca Pow",
+      "Aryan Shah"
+     ],
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pids": [
+      "wake-m-p4",
+      "wake-m-p6"
+     ]
+    },
+    {
+     "rank": 35,
+     "names": [
+      "Lucas Kimelman",
+      "Tej Bhagra"
+     ],
+     "school": "Brown",
+     "teamId": "brown-m",
+     "pids": [
+      "brown-m-p2",
+      "brown-m-p1"
+     ]
+    },
+    {
+     "rank": 36,
+     "names": [
+      "Jordan Chang",
+      "Andrew Kotzen"
+     ],
+     "school": "Columbia",
+     "teamId": "colum-m",
+     "pids": [
+      "colum-m-p2",
+      "colum-m-p6"
+     ]
+    },
+    {
+     "rank": 37,
+     "names": [
+      "William Moxon",
+      "Antonin Witz"
+     ],
+     "school": "University of South Carolina, Columbia",
+     "teamId": "sc-m",
+     "pids": [
+      "sc-m-n2",
+      "sc-m-n3"
+     ]
+    },
+    {
+     "rank": 38,
+     "names": [
+      "Abhishek Thorat",
+      "Aditya Govila"
+     ],
+     "school": "Columbia",
+     "teamId": "colum-m",
+     "pids": [
+      "colum-m-p8",
+      "colum-m-p4"
+     ]
+    },
+    {
+     "rank": 39,
+     "names": [
+      "Alexander Frusina",
+      "Markus Molder"
+     ],
+     "school": "Texas A&M University",
+     "teamId": "tamu-m",
+     "pids": [
+      "tamu-m-n7",
+      "tamu-m-p9"
+     ]
+    },
+    {
+     "rank": 40,
+     "names": [
+      "Victor Tosetto",
+      "Otso Martikainen"
+     ],
+     "school": "Tulsa",
+     "teamId": "tulsa-m",
+     "pids": [
+      "tulsa-m-p8",
+      "tulsa-m-n5"
+     ]
+    },
+    {
+     "rank": 41,
+     "names": [
+      "Eyal Shumilov",
+      "Blake Hilsen"
+     ],
+     "school": "Virginia Tech",
+     "teamId": "vt-m",
+     "pids": [
+      "vt-m-p4",
+      "vt-m-p2"
+     ]
+    },
+    {
+     "rank": 42,
+     "names": [
+      "Simeon Stankovic",
+      "Aleksandar Mitric"
+     ],
+     "school": "Princeton",
+     "teamId": "prin-m",
+     "pids": [
+      "prin-m-n2",
+      "prin-m-p5"
+     ]
+    },
+    {
+     "rank": 43,
+     "names": [
+      "Ludovico Vaccari",
+      "Imran Daniel Abdul Hazli"
+     ],
+     "school": "Texas Tech",
+     "teamId": "ttu-m",
+     "pids": [
+      "ttu-m-p8",
+      "ttu-m-p2"
+     ]
+    },
+    {
+     "rank": 44,
+     "names": [
+      "Jonathan Irwanto",
+      "Lucas Yunez"
+     ],
+     "school": "Georgia Tech",
+     "teamId": "gt-m",
+     "pids": [
+      "gt-m-fp200",
+      "gt-m-n2"
+     ]
+    },
+    {
+     "rank": 45,
+     "names": [
+      "Milan Markovits",
+      "Jordan Reznik"
+     ],
+     "school": "Princeton",
+     "teamId": "prin-m",
+     "pids": [
+      "prin-m-p4",
+      "prin-m-p7"
+     ]
+    },
+    {
+     "rank": 46,
      "names": [
       "Niksa Arsic",
       "Thiago Guglieri"
@@ -2891,49 +2371,49 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 87,
+     "rank": 47,
      "names": [
-      "Thanaphat Boosarawongse",
-      "Aditya Govila"
+      "Tarek Erlewein",
+      "William Burridge"
      ],
-     "school": "Columbia",
-     "teamId": "colum-m",
+     "school": "Drexel",
+     "teamId": null,
      "pids": [
-      "colum-m-p1",
-      "colum-m-p4"
+      null,
+      null
      ]
     },
     {
-     "rank": 88,
+     "rank": 48,
      "names": [
-      "Vojtech Vales",
-      "Shaurya Bharadwaj"
+      "Rodrigo Cruz",
+      "Pablo Roche Alcaya"
      ],
-     "school": "University of Pennsylvania",
-     "teamId": "penn-m",
+     "school": "Wichita State",
+     "teamId": "wich-m",
      "pids": [
-      "penn-m-p10",
-      "penn-m-p3"
+      "wich-m-p2",
+      "wich-m-p7"
      ]
     },
     {
-     "rank": 89,
+     "rank": 49,
      "names": [
-      "Blake Hilsen",
-      "Eyal Shumilov"
+      "Tomasz Berkieta",
+      "Lucas Marionneau"
      ],
-     "school": "Virginia Tech",
-     "teamId": "vt-m",
+     "school": "University of Texas at Austin",
+     "teamId": "tex-m",
      "pids": [
-      "vt-m-p2",
-      "vt-m-p4"
+      "tex-m-n2",
+      "tex-m-p10"
      ]
     },
     {
-     "rank": 90,
+     "rank": 50,
      "names": [
-      "Kyle McNally",
-      "Sturle Skigelstrand"
+      "Sturle Hoff Skigelstrand",
+      "Mikkel Zinder"
      ],
      "school": "Dayton",
      "teamId": null,
@@ -2941,37 +2421,557 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
       null,
       null
      ]
+    },
+    {
+     "rank": 51,
+     "names": [
+      "Denis Petak",
+      "Victor Lilov"
+     ],
+     "school": "Ohio State",
+     "teamId": "osu-m",
+     "pids": [
+      "osu-m-p10",
+      "osu-m-p6"
+     ]
+    },
+    {
+     "rank": 52,
+     "names": [
+      "Marcus Schoeman",
+      "Emil Matikainen"
+     ],
+     "school": "Pennsylvania State University",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 53,
+     "names": [
+      "Mark Havlicek",
+      "Marek Pazdera"
+     ],
+     "school": "Florida Atlantic",
+     "teamId": "fau-m",
+     "pids": [
+      "fau-m-p3",
+      "fau-m-p6"
+     ]
+    },
+    {
+     "rank": 54,
+     "names": [
+      "Wissam Abderrahman",
+      "Mohammad Alkotop"
+     ],
+     "school": "University Of Central Florida",
+     "teamId": "ucf-m",
+     "pids": [
+      "ucf-m-p1",
+      "ucf-m-p2"
+     ]
+    },
+    {
+     "rank": 55,
+     "names": [
+      "Tristan Stine",
+      "Niko Jacobson"
+     ],
+     "school": "Cleveland State",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 56,
+     "names": [
+      "Hamza El Amine",
+      "Lucas Bazin"
+     ],
+     "school": "Louisville",
+     "teamId": "lou-m",
+     "pids": [
+      "lou-m-p5",
+      "lou-m-p1"
+     ]
+    },
+    {
+     "rank": 57,
+     "names": [
+      "Minjae Kim",
+      "Connor Thomas Doig"
+     ],
+     "school": "Buffalo",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 58,
+     "names": [
+      "Patrik Meszaros",
+      "Ferdinand Kloesters"
+     ],
+     "school": "University Of Wisconsin, Madison",
+     "teamId": "wisc-m",
+     "pids": [
+      "wisc-m-p6",
+      "wisc-m-p4"
+     ]
+    },
+    {
+     "rank": 59,
+     "names": [
+      "Vincent Vohl",
+      "Jakub Jedrzejczak"
+     ],
+     "school": "Northern Arizona",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 60,
+     "names": [
+      "Lasse Poertner",
+      "Aleksa Pisaric"
+     ],
+     "school": "Pepperdine",
+     "teamId": "pepp-m",
+     "pids": [
+      "pepp-m-p4",
+      "pepp-m-p3"
+     ]
+    },
+    {
+     "rank": 61,
+     "names": [
+      "Nicholas Heng",
+      "Fredrik Krogh Solheim"
+     ],
+     "school": "University of Michigan",
+     "teamId": "mich-m",
+     "pids": [
+      "mich-m-p7",
+      "mich-m-p9"
+     ]
+    },
+    {
+     "rank": 62,
+     "names": [
+      "Peter Nad",
+      "Chase Thompson"
+     ],
+     "school": "University of Notre Dame",
+     "teamId": "nd-m",
+     "pids": [
+      "nd-m-p6",
+      "nd-m-p9"
+     ]
+    },
+    {
+     "rank": 63,
+     "names": [
+      "Nikola Jovic",
+      "Jacob Lee"
+     ],
+     "school": "Purdue",
+     "teamId": "pur-m",
+     "pids": [
+      "pur-m-p8",
+      "pur-m-p9"
+     ]
+    },
+    {
+     "rank": 64,
+     "names": [
+      "Chase Thompson",
+      "Kyran Magimay"
+     ],
+     "school": "University of Notre Dame",
+     "teamId": "nd-m",
+     "pids": [
+      "nd-m-p9",
+      "nd-m-p8"
+     ]
+    },
+    {
+     "rank": 65,
+     "names": [
+      "Luca Pow",
+      "Cornelius Alexander Shalmi"
+     ],
+     "school": "Wake Forest",
+     "teamId": "wake-m",
+     "pids": [
+      "wake-m-p4",
+      "wake-m-fp50"
+     ]
+    },
+    {
+     "rank": 66,
+     "names": [
+      "Soham Purohit",
+      "Stephane Kamendje"
+     ],
+     "school": "University of Washington",
+     "teamId": "wash-m",
+     "pids": [
+      "wash-m-p6",
+      "wash-m-p4"
+     ]
+    },
+    {
+     "rank": 67,
+     "names": [
+      "Matteo Antonescu",
+      "Zavier Augustin"
+     ],
+     "school": "Indiana University",
+     "teamId": "ind-m",
+     "pids": [
+      "ind-m-p1",
+      "ind-m-p3"
+     ]
+    },
+    {
+     "rank": 68,
+     "names": [
+      "Oren Ezerzer",
+      "Gabor Hornung"
+     ],
+     "school": "Florida State",
+     "teamId": "fsu-m",
+     "pids": [
+      "fsu-m-p2",
+      "fsu-m-p3"
+     ]
+    },
+    {
+     "rank": 69,
+     "names": [
+      "William Manning",
+      "Jules Leroux"
+     ],
+     "school": "NC State",
+     "teamId": "ncst-m",
+     "pids": [
+      "ncst-m-p4",
+      "ncst-m-p3"
+     ]
+    },
+    {
+     "rank": 70,
+     "names": [
+      "Edouard Aubert",
+      "Matthew Fullerton"
+     ],
+     "school": "University Of Wisconsin, Madison",
+     "teamId": "wisc-m",
+     "pids": [
+      "wisc-m-p1",
+      "wisc-m-p3"
+     ]
+    },
+    {
+     "rank": 71,
+     "names": [
+      "Henry Jefferson",
+      "Ty Host"
+     ],
+     "school": "University Of Florida",
+     "teamId": "fla-m",
+     "pids": [
+      "fla-m-p5",
+      "fla-m-n2"
+     ]
+    },
+    {
+     "rank": 72,
+     "names": [
+      "Nicholas Reeves",
+      "Jay Fairclough"
+     ],
+     "school": "Gonzaga",
+     "teamId": "gonz-m",
+     "pids": [
+      "gonz-m-p9",
+      "gonz-m-p2"
+     ]
+    },
+    {
+     "rank": 73,
+     "names": [
+      "Soham Purohit",
+      "Jan Chlodnicki"
+     ],
+     "school": "University of Washington",
+     "teamId": "wash-m",
+     "pids": [
+      "wash-m-p6",
+      "wash-m-p2"
+     ]
+    },
+    {
+     "rank": 74,
+     "names": [
+      "Vincent Yang",
+      "Owen Megargee"
+     ],
+     "school": "Northwestern",
+     "teamId": "nw-m",
+     "pids": [
+      "nw-m-p12",
+      "nw-m-p8"
+     ]
+    },
+    {
+     "rank": 75,
+     "names": [
+      "Armando Sotelo",
+      "Taichi Wakamatsu"
+     ],
+     "school": "St. John's",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 76,
+     "names": [
+      "Meecah Bigun",
+      "JunHao Luo"
+     ],
+     "school": "Princeton",
+     "teamId": "prin-m",
+     "pids": [
+      "prin-m-p2",
+      "prin-m-n4"
+     ]
+    },
+    {
+     "rank": 77,
+     "names": [
+      "Oscar Corwin",
+      "Jack Davison"
+     ],
+     "school": "Western Michigan",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 78,
+     "names": [
+      "Colson Wells",
+      "Jeremy Zhang"
+     ],
+     "school": "University of Illinois at Urbana-Champaign",
+     "teamId": "ill-m",
+     "pids": [
+      "ill-m-p7",
+      "ill-m-p8"
+     ]
+    },
+    {
+     "rank": 79,
+     "names": [
+      "Juan Andres Listo",
+      "Jakub Prachar"
+     ],
+     "school": "East Tennessee State",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 80,
+     "names": [
+      "Matthieu Chambonniere",
+      "Maximus Dussault"
+     ],
+     "school": "TCU",
+     "teamId": "tcu-m",
+     "pids": [
+      "tcu-m-p2",
+      "tcu-m-p4"
+     ]
+    },
+    {
+     "rank": 81,
+     "names": [
+      "Alec Gaudin",
+      "Asaf Friedler"
+     ],
+     "school": "Tulane",
+     "teamId": "tuln-m",
+     "pids": [
+      "tuln-m-p3",
+      "tuln-m-p2"
+     ]
+    },
+    {
+     "rank": 82,
+     "names": [
+      "Will Mayew",
+      "Sebastian Sec"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-m",
+     "pids": [
+      "unc-m-p4",
+      "unc-m-n1"
+     ]
+    },
+    {
+     "rank": 83,
+     "names": [
+      "Thomas Raney",
+      "Rafael Gracie"
+     ],
+     "school": "Lehigh",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 83,
+     "names": [
+      "Michael Malkin",
+      "Chase Zhao"
+     ],
+     "school": "Buffalo",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 83,
+     "names": [
+      "Juan Francisco Munoz",
+      "Arush Gupta"
+     ],
+     "school": "Campbell University",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 83,
+     "names": [
+      "Devesh Sarawanan",
+      "Ching Chang Chiu"
+     ],
+     "school": "Jackson State",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 87,
+     "names": [
+      "Piet Steveker",
+      "Ilias Hirani Worthington"
+     ],
+     "school": "Old Dominion",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 88,
+     "names": [
+      "Mitchell Lee",
+      "James Macdonald"
+     ],
+     "school": "Harvard",
+     "teamId": "harv-m",
+     "pids": [
+      "harv-m-p7",
+      "harv-m-p8"
+     ]
+    },
+    {
+     "rank": 89,
+     "names": [
+      "Noah Johnston",
+      "Maxime Dubouch"
+     ],
+     "school": "University Of Georgia",
+     "teamId": "uga-m",
+     "pids": [
+      "uga-m-p6",
+      "uga-m-n3"
+     ]
+    },
+    {
+     "rank": 90,
+     "names": [
+      "Cade Fernando",
+      "Stefan Skobelev"
+     ],
+     "school": "University of Portland",
+     "teamId": "port-m",
+     "pids": [
+      "port-m-p2",
+      "port-m-p9"
+     ]
     }
    ]
   },
   "women": {
-   "listId": "2026-27_d1_women_doubles_p2_v5",
-   "listDate": "2026-08-25",
+   "listId": "2026-27_d1_women_doubles_p4_v1",
+   "listDate": "2026-11-24",
    "rows": [
     {
      "rank": 1,
      "names": [
-      "Mimi Xu",
-      "Nina Vargova"
+      "Salakthip Ounmuang",
+      "Zoie Epps"
      ],
-     "school": "Duke",
-     "teamId": "duke-w",
+     "school": "University of Oklahoma",
+     "teamId": "ou-w",
      "pids": [
-      "duke-w-n2",
-      "duke-w-n1"
+      "ou-p8",
+      "ou-w-n1"
      ]
     },
     {
      "rank": 2,
      "names": [
-      "Roisin Gilheany",
-      "Victoria Osuigwe"
+      "Maddy Zampardo",
+      "Susanna Maltby"
      ],
-     "school": "NC State",
-     "teamId": "ncst-w",
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
      "pids": [
-      "ncst-w-p5",
-      "ncst-w-p6"
+      "unc-w-p11",
+      "unc-w-p8"
      ]
     },
     {
@@ -2990,175 +2990,6 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
     {
      "rank": 4,
      "names": [
-      "Ziva Falkner",
-      "Sonja Zhiyenbayeva"
-     ],
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pids": [
-      "pepp-w-p1",
-      "pepp-w-p7"
-     ]
-    },
-    {
-     "rank": 5,
-     "names": [
-      "Alexia Jacobs",
-      "Anna-Marie Weissheim"
-     ],
-     "school": "University of Washington",
-     "teamId": "wash-w",
-     "pids": [
-      "wash-w-p1",
-      "wash-w-fp107"
-     ]
-    },
-    {
-     "rank": 6,
-     "names": [
-      "Valery Gynina",
-      "Brooke Black"
-     ],
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pids": [
-      "fla-p3",
-      "fla-p1"
-     ]
-    },
-    {
-     "rank": 7,
-     "names": [
-      "Ashton Bowers",
-      "Ava Esposito"
-     ],
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pids": [
-      "aub-p2",
-      "aub-p4"
-     ]
-    },
-    {
-     "rank": 8,
-     "names": [
-      "Susanna Maltby",
-      "Maddy Zampardo"
-     ],
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-w",
-     "pids": [
-      "unc-w-p8",
-      "unc-w-p11"
-     ]
-    },
-    {
-     "rank": 9,
-     "names": [
-      "Merna Refaat",
-      "Emma Kamper"
-     ],
-     "school": "Auburn",
-     "teamId": "aub-w",
-     "pids": [
-      "aub-p10",
-      "aub-p6"
-     ]
-    },
-    {
-     "rank": 10,
-     "names": [
-      "Lily Fairclough",
-      "Imogen Haddad"
-     ],
-     "school": "Southern California",
-     "teamId": null,
-     "pids": [
-      null,
-      null
-     ]
-    },
-    {
-     "rank": 11,
-     "names": [
-      "Lucciana Perez",
-      "Olivia Lincer"
-     ],
-     "school": "Texas A&M University",
-     "teamId": "tamu-w",
-     "pids": [
-      "tamu-p5",
-      "tamu-w-n2"
-     ]
-    },
-    {
-     "rank": 12,
-     "names": [
-      "Emma Dong",
-      "Bella Payne"
-     ],
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pids": [
-      "uga-p3",
-      "uga-w-n1"
-     ]
-    },
-    {
-     "rank": 13,
-     "names": [
-      "Amelie Van Impe",
-      "Caroline McGinley"
-     ],
-     "school": "SMU",
-     "teamId": "smu-w",
-     "pids": [
-      "smu-w-p9",
-      "smu-w-p6"
-     ]
-    },
-    {
-     "rank": 14,
-     "names": [
-      "Alanis Hamilton",
-      "Anna Frey"
-     ],
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-w",
-     "pids": [
-      "unc-w-p5",
-      "unc-w-p4"
-     ]
-    },
-    {
-     "rank": 15,
-     "names": [
-      "Tatum Evans",
-      "Nicole Khirin"
-     ],
-     "school": "UNC Chapel Hill",
-     "teamId": "unc-w",
-     "pids": [
-      "unc-w-p3",
-      "unc-w-n3"
-     ]
-    },
-    {
-     "rank": 16,
-     "names": [
-      "Mia Slama",
-      "Lavinia Tanasie"
-     ],
-     "school": "NC State",
-     "teamId": "ncst-w",
-     "pids": [
-      "ncst-w-p7",
-      "ncst-w-p9"
-     ]
-    },
-    {
-     "rank": 17,
-     "names": [
       "Rose Marie Nijkamp",
       "Carmen Andreea Herea"
      ],
@@ -3170,202 +3001,85 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 18,
+     "rank": 5,
      "names": [
-      "Aspen Schuman",
-      "Liv Hovde"
-     ],
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pids": [
-      "duke-w-p6",
-      "duke-w-p3"
-     ]
-    },
-    {
-     "rank": 19,
-     "names": [
-      "Deniz Dilek",
-      "Aysegul Mert"
-     ],
-     "school": "University Of Georgia",
-     "teamId": "uga-w",
-     "pids": [
-      "uga-p2",
-      "uga-p7"
-     ]
-    },
-    {
-     "rank": 20,
-     "names": [
-      "Elizabeth Ionescu",
-      "Christasha McNeil"
-     ],
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pids": [
-      "tex-p6",
-      "tex-p8"
-     ]
-    },
-    {
-     "rank": 21,
-     "names": [
-      "Valerie Glozman",
-      "Alexis Blokhina"
-     ],
-     "school": "Stanford",
-     "teamId": "stan-w",
-     "pids": [
-      "stan-w-p1",
-      "stan-w-p7"
-     ]
-    },
-    {
-     "rank": 22,
-     "names": [
-      "Evialina Laskevich",
-      "Ekaterina Maklakova"
-     ],
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pids": [
-      "ou-p4",
-      "ou-w-n2"
-     ]
-    },
-    {
-     "rank": 23,
-     "names": [
-      "Jasmine Conway",
-      "Ariana Anazagasty-Pursoo"
+      "Victoria Osuigwe",
+      "Roisin Gilheany"
      ],
      "school": "NC State",
      "teamId": "ncst-w",
      "pids": [
-      "ncst-w-p3",
-      "ncst-w-p1"
+      "ncst-w-p6",
+      "ncst-w-p5"
      ]
     },
     {
-     "rank": 24,
+     "rank": 6,
      "names": [
-      "Anastasiia Gureva",
-      "Patricija Paukstyte"
+      "Gloriana Nahum",
+      "Sara Shumate"
+     ],
+     "school": "University of Oklahoma",
+     "teamId": "ou-w",
+     "pids": [
+      "ou-p6",
+      "ou-w-n4"
+     ]
+    },
+    {
+     "rank": 7,
+     "names": [
+      "Piper Charney",
+      "Reese Miller"
+     ],
+     "school": "University of Michigan",
+     "teamId": "mich-w",
+     "pids": [
+      "mich-w-p3",
+      "mich-w-p7"
+     ]
+    },
+    {
+     "rank": 8,
+     "names": [
+      "Patricija Paukstyte",
+      "Bella Payne"
      ],
      "school": "University Of Georgia",
      "teamId": "uga-w",
      "pids": [
-      "uga-p5",
-      "uga-p9"
+      "uga-p9",
+      "uga-w-n1"
      ]
     },
     {
-     "rank": 25,
+     "rank": 9,
      "names": [
-      "Lucie Urbanova",
-      "Ekaterina Ivanova"
-     ],
-     "school": "University Of Wisconsin, Madison",
-     "teamId": "wisc-w",
-     "pids": [
-      "wisc-w-p8",
-      "wisc-w-p3"
-     ]
-    },
-    {
-     "rank": 26,
-     "names": [
-      "Nikola Daubnerova",
-      "Lucie Pawlak"
-     ],
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pids": [
-      "fla-p2",
-      "fla-p8"
-     ]
-    },
-    {
-     "rank": 27,
-     "names": [
-      "Cadence Brace",
-      "Ella McDonald"
-     ],
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pids": [
-      "lsu-p8",
-      "lsu-p1"
-     ]
-    },
-    {
-     "rank": 28,
-     "names": [
-      "Sophia Cisse-Ignatiev",
-      "Audrey Spencer"
-     ],
-     "school": "Ohio State",
-     "teamId": "osu-w",
-     "pids": [
-      "osu-w-p4",
-      "osu-w-p10"
-     ]
-    },
-    {
-     "rank": 29,
-     "names": [
-      "Valeria Ray",
-      "Sophia Webster"
+      "Mia Yamakita",
+      "Erin Pearce"
      ],
      "school": "Vanderbilt",
      "teamId": "van-w",
      "pids": [
-      "van-p5",
-      "van-p8"
+      "van-p9",
+      "van-p4"
      ]
     },
     {
-     "rank": 30,
+     "rank": 10,
      "names": [
-      "Yara Bartashevich",
-      "Isabella Kruger"
+      "Teah Chavez",
+      "Sophia Cisse-Ignatiev"
      ],
-     "school": "Auburn",
-     "teamId": "aub-w",
+     "school": "Ohio State",
+     "teamId": "osu-w",
      "pids": [
-      "aub-p1",
-      "aub-p7"
+      "osu-w-p3",
+      "osu-w-p4"
      ]
     },
     {
-     "rank": 31,
-     "names": [
-      "Chantal Sauvant",
-      "Anastasiia Grechkina"
-     ],
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pids": [
-      "pepp-w-p6",
-      "pepp-w-p2"
-     ]
-    },
-    {
-     "rank": 32,
-     "names": [
-      "Helena Buchwald",
-      "Daniela Piani"
-     ],
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-w",
-     "pids": [
-      "sc-p3",
-      "sc-p9"
-     ]
-    },
-    {
-     "rank": 33,
+     "rank": 11,
      "names": [
       "Martina Genis Salas",
       "Katie Rolls"
@@ -3378,7 +3092,46 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 34,
+     "rank": 12,
+     "names": [
+      "Summer Chandler",
+      "Whitley Pate"
+     ],
+     "school": "Tulane",
+     "teamId": "tuln-w",
+     "pids": [
+      "tuln-w-p3",
+      "tuln-w-p5"
+     ]
+    },
+    {
+     "rank": 13,
+     "names": [
+      "Kyoka Kubo",
+      "Polina Koneva"
+     ],
+     "school": "University of Kansas",
+     "teamId": "ku-w",
+     "pids": [
+      "ku-w-p6",
+      "ku-w-n3"
+     ]
+    },
+    {
+     "rank": 14,
+     "names": [
+      "Sophia Webster",
+      "Valeria Ray"
+     ],
+     "school": "Vanderbilt",
+     "teamId": "van-w",
+     "pids": [
+      "van-p8",
+      "van-p5"
+     ]
+    },
+    {
+     "rank": 15,
      "names": [
       "Lexington Reed",
       "Kristina Paskauskas"
@@ -3391,202 +3144,345 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 35,
+     "rank": 16,
+     "names": [
+      "Kenna Erickson",
+      "Zuzanna Kubacha"
+     ],
+     "school": "Baylor University",
+     "teamId": "bay-w",
+     "pids": [
+      "bay-w-p2",
+      "bay-w-p4"
+     ]
+    },
+    {
+     "rank": 17,
+     "names": [
+      "Sara Svetac",
+      "Lily Taylor"
+     ],
+     "school": "Arizona State",
+     "teamId": "asu-w",
+     "pids": [
+      "asu-w-p3",
+      "asu-w-p2"
+     ]
+    },
+    {
+     "rank": 18,
+     "names": [
+      "Nicole Khirin",
+      "Tatum Evans"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pids": [
+      "unc-w-n3",
+      "unc-w-p3"
+     ]
+    },
+    {
+     "rank": 19,
      "names": [
       "Jessica Bernales",
-      "Kate Fakih"
+      "Olivia Center"
      ],
      "school": "UCLA",
      "teamId": "ucla-w",
      "pids": [
       "ucla-w-n1",
-      "ucla-w-p9"
+      "ucla-w-p8"
+     ]
+    },
+    {
+     "rank": 20,
+     "names": [
+      "Gabriella Goyins",
+      "Aryana Bartlett"
+     ],
+     "school": "North Florida",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 21,
+     "names": [
+      "Gianna Oboniye",
+      "Athina Pitta"
+     ],
+     "school": "Mississippi State",
+     "teamId": "msst-w",
+     "pids": [
+      "msst-p5",
+      "msst-p7"
+     ]
+    },
+    {
+     "rank": 22,
+     "names": [
+      "Vessa Turley",
+      "Tea Lukic"
+     ],
+     "school": "San Diego State",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 23,
+     "names": [
+      "Irina Balus",
+      "Liv Hovde"
+     ],
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pids": [
+      "duke-w-p2",
+      "duke-w-p3"
+     ]
+    },
+    {
+     "rank": 23,
+     "names": [
+      "Emma Dong",
+      "Ranah Akua Stoiber"
+     ],
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pids": [
+      "uga-p3",
+      "uga-w-n5"
+     ]
+    },
+    {
+     "rank": 25,
+     "names": [
+      "Ella Nielsen",
+      "Emily Robertson"
+     ],
+     "school": "Gonzaga",
+     "teamId": "gonz-w",
+     "pids": [
+      "gonz-w-p6",
+      "gonz-w-p8"
+     ]
+    },
+    {
+     "rank": 26,
+     "names": [
+      "Aranai Martinez",
+      "Daniella O'Neill"
+     ],
+     "school": "Liberty University",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 27,
+     "names": [
+      "Imogen Haddad",
+      "Lily Fairclough"
+     ],
+     "school": "Southern California",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 28,
+     "names": [
+      "Alanis Hamilton",
+      "Anna Frey"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pids": [
+      "unc-w-p5",
+      "unc-w-p4"
+     ]
+    },
+    {
+     "rank": 29,
+     "names": [
+      "Lillie Murphy",
+      "Elle Warren"
+     ],
+     "school": "Furman",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 30,
+     "names": [
+      "Nikola Daubnerova",
+      "Brooke Black"
+     ],
+     "school": "University Of Florida",
+     "teamId": "fla-w",
+     "pids": [
+      "fla-p2",
+      "fla-p1"
+     ]
+    },
+    {
+     "rank": 31,
+     "names": [
+      "Sarah Mildren",
+      "Alyson Shannon"
+     ],
+     "school": "University Of Tennessee, Knoxville",
+     "teamId": "tenn-w",
+     "pids": [
+      "tenn-w-n2",
+      "tenn-w-n4"
+     ]
+    },
+    {
+     "rank": 32,
+     "names": [
+      "Joanna Kennedy",
+      "Laura Putz"
+     ],
+     "school": "Florida State",
+     "teamId": "fsu-w",
+     "pids": [
+      "fsu-w-p6",
+      "fsu-w-p8"
+     ]
+    },
+    {
+     "rank": 33,
+     "names": [
+      "Theadora Rabman",
+      "Aya Manning"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pids": [
+      "unc-w-p9",
+      "unc-w-n4"
+     ]
+    },
+    {
+     "rank": 34,
+     "names": [
+      "Brooklyn Olson",
+      "Sophie Llewellyn"
+     ],
+     "school": "SMU",
+     "teamId": "smu-w",
+     "pids": [
+      "smu-w-n1",
+      "smu-w-p5"
+     ]
+    },
+    {
+     "rank": 35,
+     "names": [
+      "Audrey Spencer",
+      "Anna Bennett"
+     ],
+     "school": "Ohio State",
+     "teamId": "osu-w",
+     "pids": [
+      "osu-w-p10",
+      "osu-w-p1"
      ]
     },
     {
      "rank": 36,
      "names": [
-      "Vivian Yang",
-      "Alyssa James"
-     ],
-     "school": "University of Virginia",
-     "teamId": "uva-w",
-     "pids": [
-      "uva-w-p8",
-      "uva-w-p3"
-     ]
-    },
-    {
-     "rank": 37,
-     "names": [
-      "Duru Soke",
-      "Shihomi Li Xuan Leong"
-     ],
-     "school": "Pepperdine",
-     "teamId": "pepp-w",
-     "pids": [
-      "pepp-w-p5",
-      "pepp-w-fp121"
-     ]
-    },
-    {
-     "rank": 38,
-     "names": [
-      "Sara Suchankova",
-      "Candela Yecora"
-     ],
-     "school": "Clemson",
-     "teamId": "clem-w",
-     "pids": [
-      "clem-w-n1",
-      "clem-w-p5"
-     ]
-    },
-    {
-     "rank": 39,
-     "names": [
-      "Sara Shumate",
-      "Gloriana Nahum"
-     ],
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pids": [
-      "ou-w-n4",
-      "ou-p6"
-     ]
-    },
-    {
-     "rank": 40,
-     "names": [
-      "Zoie Epps",
-      "Salakthip Ounmang"
-     ],
-     "school": "University of Oklahoma",
-     "teamId": "ou-w",
-     "pids": [
-      "ou-w-n1",
-      "ou-p8"
-     ]
-    },
-    {
-     "rank": 41,
-     "names": [
-      "Reese Miller",
-      "Piper Charney"
-     ],
-     "school": "University of Michigan",
-     "teamId": "mich-w",
-     "pids": [
-      "mich-w-p7",
-      "mich-w-p3"
-     ]
-    },
-    {
-     "rank": 42,
-     "names": [
-      "Zuzanna Kubacha",
-      "Kenna Erickson"
-     ],
-     "school": "Baylor University",
-     "teamId": "bay-w",
-     "pids": [
-      "bay-w-p4",
-      "bay-w-p2"
-     ]
-    },
-    {
-     "rank": 43,
-     "names": [
-      "Kavya Karra",
-      "Stephanie Yakoff"
-     ],
-     "school": "Harvard",
-     "teamId": "harv-w",
-     "pids": [
-      "harv-w-p3",
-      "harv-w-p11"
-     ]
-    },
-    {
-     "rank": 44,
-     "names": [
       "Alessia Cau",
-      "Nao Nishino"
+      "Lucy King Oyebog Atang"
      ],
      "school": "Ohio State",
      "teamId": "osu-w",
      "pids": [
       "osu-w-p2",
-      "osu-w-p6"
+      "osu-w-p8"
      ]
     },
     {
-     "rank": 45,
+     "rank": 37,
      "names": [
-      "Olivia Center",
-      "Ahmani Guichard"
-     ],
-     "school": "UCLA",
-     "teamId": "ucla-w",
-     "pids": [
-      "ucla-w-p8",
-      "ucla-w-p5"
-     ]
-    },
-    {
-     "rank": 46,
-     "names": [
-      "Addison Lanton",
-      "Dora Miskovic"
-     ],
-     "school": "Louisiana State University",
-     "teamId": "lsu-w",
-     "pids": [
-      "lsu-p4",
-      "lsu-w-n3"
-     ]
-    },
-    {
-     "rank": 47,
-     "names": [
-      "Josie Usereau",
-      "Maria Garcia"
-     ],
-     "school": "University Of Arizona",
-     "teamId": "ariz-w",
-     "pids": [
-      "ariz-w-p9",
-      "ariz-w-p2"
-     ]
-    },
-    {
-     "rank": 48,
-     "names": [
-      "Katrin Pavkova",
-      "Panna Bartha"
-     ],
-     "school": "Florida Atlantic",
-     "teamId": "fau-w",
-     "pids": [
-      "fau-w-p5",
-      "fau-w-p2"
-     ]
-    },
-    {
-     "rank": 49,
-     "names": [
-      "Vilma Krebs Hyllested",
-      "Maria Shmakova"
+      "Hannah Read",
+      "Vilma Krebs Hyllested"
      ],
      "school": "University of San Diego",
      "teamId": "usd-w",
      "pids": [
-      "usd-w-p3",
-      "usd-w-p8"
+      "usd-w-p7",
+      "usd-w-p3"
      ]
     },
     {
-     "rank": 50,
+     "rank": 38,
+     "names": [
+      "Nicole Okhtenberg",
+      "Ariana Gilbert"
+     ],
+     "school": "Florida State",
+     "teamId": "fsu-w",
+     "pids": [
+      "fsu-w-p7",
+      "fsu-w-p4"
+     ]
+    },
+    {
+     "rank": 39,
+     "names": [
+      "Katie Rolls",
+      "Mara Gae"
+     ],
+     "school": "University of Virginia",
+     "teamId": "uva-w",
+     "pids": [
+      "uva-w-p7",
+      "uva-w-p1"
+     ]
+    },
+    {
+     "rank": 40,
+     "names": [
+      "Alexia Jacobs",
+      "Anna-Marie Weissheim"
+     ],
+     "school": "University of Washington",
+     "teamId": "wash-w",
+     "pids": [
+      "wash-w-p1",
+      "wash-w-fp107"
+     ]
+    },
+    {
+     "rank": 41,
+     "names": [
+      "Naomi Xu",
+      "Mao Mushika"
+     ],
+     "school": "University Of California, Berkeley",
+     "teamId": "cal-w",
+     "pids": [
+      "cal-w-p9",
+      "cal-w-p6"
+     ]
+    },
+    {
+     "rank": 42,
      "names": [
       "Xin Tong Wang",
       "Giorgia Roselli"
@@ -3599,324 +3495,90 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 51,
+     "rank": 43,
      "names": [
-      "Irina Balus",
-      "Shavit Kimchi"
-     ],
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pids": [
-      "duke-w-p2",
-      "duke-w-p4"
-     ]
-    },
-    {
-     "rank": 52,
-     "names": [
-      "Shannon Lam",
-      "Eugenia Zozaya Menendez"
+      "Alyssa James",
+      "Vivian Yang"
      ],
      "school": "University of Virginia",
      "teamId": "uva-w",
      "pids": [
-      "uva-w-p5",
-      "uva-w-p9"
+      "uva-w-p3",
+      "uva-w-p8"
      ]
     },
     {
-     "rank": 53,
+     "rank": 44,
      "names": [
-      "Joanna Kennedy",
-      "Amelia Bissett"
-     ],
-     "school": "Florida State",
-     "teamId": "fsu-w",
-     "pids": [
-      "fsu-w-p6",
-      "fsu-w-n1"
-     ]
-    },
-    {
-     "rank": 54,
-     "names": [
-      "Kaitlyn Carnicella",
-      "Anna Bella Bianca Bergqvist Larsson"
-     ],
-     "school": "University of South Carolina, Columbia",
-     "teamId": "sc-w",
-     "pids": [
-      "sc-p4",
-      "sc-w-n4"
-     ]
-    },
-    {
-     "rank": 55,
-     "names": [
-      "Francesca Mattioli",
-      "Rinon Okuwaki"
-     ],
-     "school": "University Of Tennessee, Knoxville",
-     "teamId": "tenn-w",
-     "pids": [
-      "tenn-p5",
-      "tenn-w-n3"
-     ]
-    },
-    {
-     "rank": 56,
-     "names": [
-      "Andrea Nova",
-      "Riley Crowder"
-     ],
-     "school": "Ole Miss",
-     "teamId": "miss-w",
-     "pids": [
-      "miss-p6",
-      "miss-p2"
-     ]
-    },
-    {
-     "rank": 57,
-     "names": [
-      "Jantje Tilbuerger",
-      "Marina Gatell"
-     ],
-     "school": "University Of Central Florida",
-     "teamId": "ucf-w",
-     "pids": [
-      "ucf-w-p9",
-      "ucf-w-p3"
-     ]
-    },
-    {
-     "rank": 58,
-     "names": [
-      "Mathilde Ngijol Carre",
-      "Salma Drugdova"
-     ],
-     "school": "University of Texas at Austin",
-     "teamId": "tex-w",
-     "pids": [
-      null,
-      "tex-p4"
-     ]
-    },
-    {
-     "rank": 59,
-     "names": [
-      "Kira Matushkina",
-      "Cayetana Gay"
-     ],
-     "school": "TCU",
-     "teamId": "tcu-w",
-     "pids": [
-      "tcu-w-p6",
-      "tcu-w-p5"
-     ]
-    },
-    {
-     "rank": 60,
-     "names": [
-      "Bianca Molnar",
-      "Gabriella Rawles"
-     ],
-     "school": "University of Notre Dame",
-     "teamId": "nd-w",
-     "pids": [
-      "nd-w-p10",
-      "nd-w-p5"
-     ]
-    },
-    {
-     "rank": 61,
-     "names": [
-      "Claire An",
-      "Eleana Yu"
-     ],
-     "school": "Duke",
-     "teamId": "duke-w",
-     "pids": [
-      "duke-w-p1",
-      "duke-w-p7"
-     ]
-    },
-    {
-     "rank": 62,
-     "names": [
-      "Katie Spencer",
-      "Conley Raidt"
-     ],
-     "school": "University of Nebraska-Lincoln",
-     "teamId": "neb-w",
-     "pids": [
-      "neb-w-p9",
-      "neb-w-p7"
-     ]
-    },
-    {
-     "rank": 63,
-     "names": [
-      "Karolina Kozakova",
-      "Jermine Sherif"
+      "Marina Markina",
+      "Nela Jandova"
      ],
      "school": "University of Washington",
      "teamId": "wash-w",
      "pids": [
-      "wash-w-p3",
-      "wash-w-p7"
+      "wash-w-p5",
+      "wash-w-p2"
      ]
     },
     {
-     "rank": 64,
+     "rank": 45,
      "names": [
-      "Alice Soulie",
-      "Alice Battesti"
-     ],
-     "school": "Ole Miss",
-     "teamId": "miss-w",
-     "pids": [
-      "miss-p7",
-      "miss-p1"
-     ]
-    },
-    {
-     "rank": 65,
-     "names": [
-      "Capucine Jauffret",
-      "Allegra Korpanec Davies"
-     ],
-     "school": "University Of Florida",
-     "teamId": "fla-w",
-     "pids": [
-      "fla-w-n3",
-      "fla-w-n2"
-     ]
-    },
-    {
-     "rank": 66,
-     "names": [
-      "Ema Kovacevic",
-      "Oliwia Orlinska"
+      "Diya Challa",
+      "Emma Ghirardato"
      ],
      "school": "University of Maryland, College Park",
      "teamId": "umd-w",
      "pids": [
-      "umd-w-p7",
-      "umd-w-p9"
+      "umd-w-p2",
+      "umd-w-p5"
      ]
     },
     {
-     "rank": 67,
+     "rank": 46,
      "names": [
-      "Johanne Svendsen",
-      "Mao Mushika"
+      "Jessica MacCallum",
+      "Natalie Lynch"
      ],
-     "school": "University Of California, Berkeley",
-     "teamId": "cal-w",
+     "school": "Cal Poly",
+     "teamId": "cpoly-w",
      "pids": [
-      "cal-w-p8",
-      "cal-w-p6"
+      "cpoly-w-p7",
+      "cpoly-w-p6"
      ]
     },
     {
-     "rank": 68,
+     "rank": 47,
      "names": [
-      "Maeve Thornton",
+      "Aspen Schuman",
+      "Liv Hovde"
+     ],
+     "school": "Duke",
+     "teamId": "duke-w",
+     "pids": [
+      "duke-w-p6",
+      "duke-w-p3"
+     ]
+    },
+    {
+     "rank": 48,
+     "names": [
+      "Francesca Mattioli",
       "Stefani Webb"
      ],
      "school": "University Of Tennessee, Knoxville",
      "teamId": "tenn-w",
      "pids": [
-      "tenn-p8",
+      "tenn-p5",
       "tenn-w-n5"
      ]
     },
     {
-     "rank": 69,
+     "rank": 49,
      "names": [
-      "Teah Chavez",
-      "Hephzibah Oluwadare"
+      "Stella Remander",
+      "Priya Nelson"
      ],
-     "school": "Ohio State",
-     "teamId": "osu-w",
-     "pids": [
-      "osu-w-p3",
-      "osu-w-p7"
-     ]
-    },
-    {
-     "rank": 70,
-     "names": [
-      "Martyna Ostrzygalo",
-      "Sophia Christodoulou"
-     ],
-     "school": "University Of Arizona",
-     "teamId": "ariz-w",
-     "pids": [
-      "ariz-w-p6",
-      "ariz-w-n2"
-     ]
-    },
-    {
-     "rank": 71,
-     "names": [
-      "Emilija Tverijonaite",
-      "Lily Taylor"
-     ],
-     "school": "Arizona State",
-     "teamId": "asu-w",
-     "pids": [
-      "asu-w-p4",
-      "asu-w-p2"
-     ]
-    },
-    {
-     "rank": 72,
-     "names": [
-      "Ruby Cooling",
-      "Arina Bulatova"
-     ],
-     "school": "Texas A&M University",
-     "teamId": "tamu-w",
-     "pids": [
-      "tamu-w-n3",
-      "tamu-w-n8"
-     ]
-    },
-    {
-     "rank": 73,
-     "names": [
-      "Peyton Capuano",
-      "Michela Moore"
-     ],
-     "school": "Dartmouth College",
-     "teamId": "dart-w",
-     "pids": [
-      "dart-w-p1",
-      "dart-w-p9"
-     ]
-    },
-    {
-     "rank": 74,
-     "names": [
-      "Tola Glowacka",
-      "Isabella Camacho"
-     ],
-     "school": "Boston College",
-     "teamId": "bc-w",
-     "pids": [
-      "bc-w-p5",
-      "bc-w-fp140"
-     ]
-    },
-    {
-     "rank": 75,
-     "names": [
-      "Daniela Borruel",
-      "Kiara Zabkova"
-     ],
-     "school": "Southern California",
+     "school": "Saint Mary's (California)",
      "teamId": null,
      "pids": [
       null,
@@ -3924,49 +3586,335 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
-     "rank": 76,
+     "rank": 50,
      "names": [
-      "Ellison Reynoldson",
-      "Kaede Usui"
+      "Amalia Widdowson",
+      "Shona Nakano"
      ],
-     "school": "University Of Wisconsin, Madison",
-     "teamId": "wisc-w",
+     "school": "Charlotte",
+     "teamId": "clt-w",
      "pids": [
-      "wisc-w-p6",
-      "wisc-w-p9"
+      "clt-w-p7",
+      "clt-w-p6"
      ]
     },
     {
-     "rank": 77,
+     "rank": 51,
      "names": [
-      "Amy Lee",
-      "Kenzie Nguyen"
+      "Sofiia Mykhailets",
+      "Cristina Ramos Sierra"
      ],
-     "school": "Columbia",
-     "teamId": "colum-w",
+     "school": "TCU",
+     "teamId": "tcu-w",
      "pids": [
-      "colum-w-n4",
-      "colum-w-n3"
+      "tcu-w-p7",
+      "tcu-w-p10"
      ]
     },
     {
-     "rank": 78,
+     "rank": 52,
      "names": [
-      "Naomi Xu",
-      "Nika Hurkacz"
+      "Ziva Falkner",
+      "Chantal Sauvant"
+     ],
+     "school": "Pepperdine",
+     "teamId": "pepp-w",
+     "pids": [
+      "pepp-w-p1",
+      "pepp-w-p6"
+     ]
+    },
+    {
+     "rank": 53,
+     "names": [
+      "Ava Esposito",
+      "Ashton Bowers"
+     ],
+     "school": "Auburn",
+     "teamId": "aub-w",
+     "pids": [
+      "aub-p4",
+      "aub-p2"
+     ]
+    },
+    {
+     "rank": 54,
+     "names": [
+      "Laura Brunkel",
+      "Chloe Noel"
+     ],
+     "school": "University of Oklahoma",
+     "teamId": "ou-w",
+     "pids": [
+      "ou-p1",
+      "ou-p7"
+     ]
+    },
+    {
+     "rank": 55,
+     "names": [
+      "Chantal Sauvant",
+      "Anastasiia Grechkina"
+     ],
+     "school": "Pepperdine",
+     "teamId": "pepp-w",
+     "pids": [
+      "pepp-w-p6",
+      "pepp-w-p2"
+     ]
+    },
+    {
+     "rank": 56,
+     "names": [
+      "Patricija Paukstyte",
+      "Nadia Lagaev"
+     ],
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pids": [
+      "uga-p9",
+      "uga-w-n2"
+     ]
+    },
+    {
+     "rank": 57,
+     "names": [
+      "Aya El Aouni",
+      "Nada Fouad"
+     ],
+     "school": "Louisiana State University",
+     "teamId": "lsu-w",
+     "pids": [
+      "lsu-w-n2",
+      "lsu-w-n5"
+     ]
+    },
+    {
+     "rank": 58,
+     "names": [
+      "Audrey Spencer",
+      "Sophia Cisse-Ignatiev"
+     ],
+     "school": "Ohio State",
+     "teamId": "osu-w",
+     "pids": [
+      "osu-w-p10",
+      "osu-w-p4"
+     ]
+    },
+    {
+     "rank": 59,
+     "names": [
+      "Caroline McGinley",
+      "Amelie Van Impe"
+     ],
+     "school": "SMU",
+     "teamId": "smu-w",
+     "pids": [
+      "smu-w-p6",
+      "smu-w-p9"
+     ]
+    },
+    {
+     "rank": 60,
+     "names": [
+      "Andrea Nova",
+      "Alice Soulie"
+     ],
+     "school": "Ole Miss",
+     "teamId": "miss-w",
+     "pids": [
+      "miss-p6",
+      "miss-p7"
+     ]
+    },
+    {
+     "rank": 61,
+     "names": [
+      "Nahyeong Cho",
+      "Meg McCarty"
+     ],
+     "school": "University of Kansas",
+     "teamId": "ku-w",
+     "pids": [
+      "ku-w-p3",
+      "ku-w-p7"
+     ]
+    },
+    {
+     "rank": 62,
+     "names": [
+      "Anastasia Bozova",
+      "Helene Schnack"
+     ],
+     "school": "Loyola Marymount University",
+     "teamId": "lmu-w",
+     "pids": [
+      "lmu-w-p1",
+      "lmu-w-p7"
+     ]
+    },
+    {
+     "rank": 63,
+     "names": [
+      "Martina Markov",
+      "Emilie Lugon"
+     ],
+     "school": "Cal State Fullerton",
+     "teamId": "csuf-w",
+     "pids": [
+      "csuf-w-p4",
+      "csuf-w-fp405"
+     ]
+    },
+    {
+     "rank": 64,
+     "names": [
+      "Aysegul Mert",
+      "Deniz Dilek"
+     ],
+     "school": "University Of Georgia",
+     "teamId": "uga-w",
+     "pids": [
+      "uga-p7",
+      "uga-p2"
+     ]
+    },
+    {
+     "rank": 65,
+     "names": [
+      "Lily Pradkin",
+      "Marianne Angel"
+     ],
+     "school": "UC Santa Barbara",
+     "teamId": "ucsb-w",
+     "pids": [
+      "ucsb-w-p6",
+      "ucsb-w-n1"
+     ]
+    },
+    {
+     "rank": 66,
+     "names": [
+      "Lainey O'Neil",
+      "Madeline Kroupetski"
+     ],
+     "school": "Richmond",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 67,
+     "names": [
+      "Jantje Tilbuerger",
+      "Marta Mariia Makarova"
+     ],
+     "school": "University Of Central Florida",
+     "teamId": "ucf-w",
+     "pids": [
+      "ucf-w-p9",
+      "ucf-w-p5"
+     ]
+    },
+    {
+     "rank": 67,
+     "names": [
+      "Maeve Thornton",
+      "Rinon Okuwaki"
+     ],
+     "school": "University Of Tennessee, Knoxville",
+     "teamId": "tenn-w",
+     "pids": [
+      "tenn-p8",
+      "tenn-w-n3"
+     ]
+    },
+    {
+     "rank": 69,
+     "names": [
+      "Panna Bartha",
+      "Katrin Pavkova"
+     ],
+     "school": "Florida Atlantic",
+     "teamId": "fau-w",
+     "pids": [
+      "fau-w-p2",
+      "fau-w-p5"
+     ]
+    },
+    {
+     "rank": 70,
+     "names": [
+      "Laura Cilekova",
+      "Mille Johanna Moerk"
      ],
      "school": "University Of California, Berkeley",
      "teamId": "cal-w",
      "pids": [
-      "cal-w-p9",
-      "cal-w-p4"
+      "cal-w-p1",
+      "cal-w-p5"
      ]
     },
     {
-     "rank": 79,
+     "rank": 71,
      "names": [
-      "Michaela Laki",
-      "Dominika Podhajecka"
+      "Zuzanna Frankowska",
+      "Mischka Sinclaire Goenadi"
+     ],
+     "school": "Rutgers University",
+     "teamId": "rut-w",
+     "pids": [
+      "rut-w-p4",
+      "rut-w-p9"
+     ]
+    },
+    {
+     "rank": 72,
+     "names": [
+      "Na Dong",
+      "Ligaya Murray"
+     ],
+     "school": "Baylor University",
+     "teamId": "bay-w",
+     "pids": [
+      "bay-w-fp231",
+      "bay-w-p5"
+     ]
+    },
+    {
+     "rank": 73,
+     "names": [
+      "Ana Hollweg",
+      "Elena Morales Dorantes"
+     ],
+     "school": "McNeese",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 74,
+     "names": [
+      "Ekaterina Ivanova",
+      "Ellison Reynoldson"
+     ],
+     "school": "University Of Wisconsin, Madison",
+     "teamId": "wisc-w",
+     "pids": [
+      "wisc-w-p3",
+      "wisc-w-p6"
+     ]
+    },
+    {
+     "rank": 75,
+     "names": [
+      "Jaquelyn Ogunwale",
+      "Berrak Kocak"
      ],
      "school": "Miami (Florida)",
      "teamId": null,
@@ -3976,12 +3924,77 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
      ]
     },
     {
+     "rank": 76,
+     "names": [
+      "June Bjork",
+      "Nora Svensson"
+     ],
+     "school": "Florida Gulf Coast",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 77,
+     "names": [
+      "Tatum Evans",
+      "Alanis Hamilton"
+     ],
+     "school": "UNC Chapel Hill",
+     "teamId": "unc-w",
+     "pids": [
+      "unc-w-p3",
+      "unc-w-p5"
+     ]
+    },
+    {
+     "rank": 77,
+     "names": [
+      "Maelie Monfils",
+      "Patricia Grigoras"
+     ],
+     "school": "Pennsylvania State University",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 79,
+     "names": [
+      "Katelynn Kock",
+      "Khayli Buckels"
+     ],
+     "school": "Omaha",
+     "teamId": null,
+     "pids": [
+      null,
+      null
+     ]
+    },
+    {
      "rank": 80,
      "names": [
-      "Zdena Safarova",
-      "Tereza Polakova"
+      "Abby Kelliher",
+      "Ariana Gilbert"
      ],
-     "school": "Boise State",
+     "school": "Florida State",
+     "teamId": "fsu-w",
+     "pids": [
+      "fsu-w-p5",
+      "fsu-w-p4"
+     ]
+    },
+    {
+     "rank": 81,
+     "names": [
+      "Natalia Castaneda Guerrero",
+      "Valentina Vallova"
+     ],
+     "school": "University of Wisconsin-Milwaukee",
      "teamId": null,
      "pids": [
       null,
@@ -3991,131 +4004,157 @@ export const itaRankedLists = globalThis.__BAGEL_REMOTE__?.["itaRankedLists"]?.i
     {
      "rank": 81,
      "names": [
-      "Alyssa Ahn",
-      "Tianmei Wang"
+      "Alissia Aleksandra Kivi",
+      "Yuki Mizuguchi"
      ],
-     "school": "Stanford",
-     "teamId": "stan-w",
+     "school": "Stetson",
+     "teamId": null,
      "pids": [
-      "stan-w-p3",
-      "stan-w-p6"
+      null,
+      null
      ]
     },
     {
-     "rank": 82,
+     "rank": 81,
      "names": [
-      "Kaya Moe",
-      "Aishi Das"
+      "Ujin Batsukh",
+      "Giuliana Ciangherotti"
      ],
-     "school": "Auburn",
-     "teamId": "aub-w",
+     "school": "North Texas",
+     "teamId": "unt-w",
      "pids": [
-      "aub-p8",
-      "aub-p3"
+      "unt-w-p1",
+      "unt-w-p4"
      ]
     },
     {
-     "rank": 83,
+     "rank": 81,
      "names": [
-      "Mia Yamakita",
-      "Trinetra Vijayakumar"
+      "Ruby Cooling",
+      "Kori Montoya"
      ],
-     "school": "Vanderbilt",
-     "teamId": "van-w",
+     "school": "Texas A&M University",
+     "teamId": "tamu-w",
      "pids": [
-      "van-p9",
-      "van-p7"
+      "tamu-w-n3",
+      "tamu-w-n7"
      ]
     },
     {
-     "rank": 84,
+     "rank": 81,
      "names": [
-      "Emma Ghirardato",
-      "Diya Challa"
+      "Isabel Pacheco",
+      "Mia Jones"
      ],
-     "school": "University of Maryland, College Park",
-     "teamId": "umd-w",
+     "school": "Belmont University",
+     "teamId": null,
      "pids": [
-      "umd-w-p5",
-      "umd-w-p2"
-     ]
-    },
-    {
-     "rank": 85,
-     "names": [
-      "Marelie Raath",
-      "Neena Feldman"
-     ],
-     "school": "Northwestern",
-     "teamId": "nw-w",
-     "pids": [
-      "nw-w-p6",
-      "nw-w-p2"
+      null,
+      null
      ]
     },
     {
      "rank": 86,
      "names": [
-      "Hi'ilani Williams",
-      "Alessandra Teodosescu"
+      "Cornelia Kack",
+      "Lisa Kranec"
      ],
-     "school": "Indiana University",
-     "teamId": "ind-w",
+     "school": "Elon",
+     "teamId": null,
      "pids": [
-      "ind-w-p10",
-      "ind-w-p8"
+      null,
+      null
      ]
     },
     {
-     "rank": 87,
+     "rank": 86,
      "names": [
-      "Malak El Allami",
-      "Margot Phanthala"
+      "Scarlett Nicholson",
+      "Jana Hossam Salah"
      ],
-     "school": "Columbia",
-     "teamId": "colum-w",
+     "school": "University Of Florida",
+     "teamId": "fla-w",
      "pids": [
-      "colum-w-p2",
-      "colum-w-n2"
+      "fla-p5",
+      "fla-w-n1"
      ]
     },
     {
      "rank": 88,
      "names": [
-      "Tess Bucher",
-      "Alice Xu"
+      "Varvara Bernovich",
+      "Sabrina Balderrama"
      ],
-     "school": "University of Illinois at Urbana-Champaign",
-     "teamId": "ill-w",
+     "school": "Kansas State University",
+     "teamId": "ksu-w",
      "pids": [
-      "ill-w-p1",
-      "ill-w-p10"
+      "ksu-w-p2",
+      "ksu-w-p1"
      ]
     },
     {
      "rank": 89,
      "names": [
-      "Reese Sager",
-      "Asuncion Jadue"
+      "Kavya Karra",
+      "Stephanie Yakoff"
      ],
-     "school": "University of Kentucky",
-     "teamId": "uk-w",
+     "school": "Harvard",
+     "teamId": "harv-w",
      "pids": [
-      "uk-p9",
-      "uk-p3"
+      "harv-w-p3",
+      "harv-w-p11"
      ]
     },
     {
      "rank": 90,
      "names": [
-      "Erica Jessel",
-      "Aely Arai"
+      "Sasha Sakura Stula",
+      "Clara Nilsson"
      ],
-     "school": "Northwestern",
-     "teamId": "nw-w",
+     "school": "DePaul",
+     "teamId": null,
      "pids": [
-      "nw-w-p3",
-      "nw-w-n1"
+      null,
+      null
+     ]
+    },
+    {
+     "rank": 90,
+     "names": [
+      "Ni Xi",
+      "Tegan Bush"
+     ],
+     "school": "Louisiana State University",
+     "teamId": "lsu-w",
+     "pids": [
+      "lsu-w-n1",
+      "lsu-w-n4"
+     ]
+    },
+    {
+     "rank": 90,
+     "names": [
+      "Emma Dvorackova",
+      "Nela Linhartova"
+     ],
+     "school": "Memphis",
+     "teamId": "mem-w",
+     "pids": [
+      "mem-w-p1",
+      "mem-w-p3"
+     ]
+    },
+    {
+     "rank": 90,
+     "names": [
+      "Ameia Sorey",
+      "Nicole Sifuentes"
+     ],
+     "school": "Indiana University",
+     "teamId": "ind-w",
+     "pids": [
+      "ind-w-p7",
+      "ind-w-p6"
      ]
     }
    ]

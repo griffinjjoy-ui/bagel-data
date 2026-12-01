@@ -13,19 +13,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uga-w-n3": {
-  "rank": 80,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 21,
+  "wins": 10,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "duke-w-n2": {
-  "rank": 81,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 9,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "ou-w-n3": {
@@ -37,11 +37,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "unc-w-n1": {
-  "rank": 85,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 16,
+  "wins": 13,
+  "losses": 6,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "aub-p3": {
@@ -61,11 +61,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "fsu-w-p6": {
-  "rank": 94,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 43,
+  "wins": 3,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "aub-w-n1": {
@@ -109,27 +109,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uva-w-p5": {
-  "rank": 112,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 23,
+  "wins": 12,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uga-w-n5": {
-  "rank": 113,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 4,
+  "wins": 8,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "mich-w-n2": {
-  "rank": 116,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 73,
+  "wins": 11,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "tamu-w-n3": {
@@ -165,19 +165,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uva-m-p6": {
-  "rank": 78,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 9,
+  "wins": 13,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "ou-m-n4": {
-  "rank": 81,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 71,
+  "wins": 5,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "lsu-m-n1": {
@@ -197,35 +197,35 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ncst-m-n1": {
-  "rank": 85,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 17,
+  "wins": 9,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "clem-m-p9": {
-  "rank": 87,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 49,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tex-m-n2": {
-  "rank": 88,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 20,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "duke-m-p1": {
-  "rank": 90,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 33,
+  "wins": 13,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "prin-m-n2": {
@@ -245,11 +245,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-m-p10": {
-  "rank": 96,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 93,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "lsu-m-n2": {
@@ -309,19 +309,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-m-p6": {
-  "rank": 124,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 59,
+  "wins": 9,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "harv-m-n2": {
-  "rank": 20,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p1_v3",
+  "rank": 61,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "uva-m-p2": {
@@ -366,26 +366,26 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
  },
  "uva-m-p8": {
   "rank": 6,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "wins": 5,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "osu-m-p5": {
-  "rank": 7,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 12,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tamu-m-p4": {
-  "rank": 8,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 7,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tex-m-n1": {
@@ -397,27 +397,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-m-p3": {
-  "rank": 10,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 65,
+  "wins": 3,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "ark-m-p6": {
-  "rank": 11,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 47,
+  "wins": 4,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "osu-m-p11": {
-  "rank": 12,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 90,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "wake-m-p5": {
@@ -429,27 +429,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uk-m-p7": {
-  "rank": 14,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 75,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tamu-m-n6": {
-  "rank": 15,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 16,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "corn-m-p3": {
-  "rank": 16,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 26,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "lsu-m-p2": {
@@ -469,11 +469,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "wake-m-p4": {
-  "rank": 19,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 2,
+  "wins": 9,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tex-m-p6": {
@@ -485,11 +485,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "tcu-m-p9": {
-  "rank": 21,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 8,
+  "wins": 15,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "ucla-m-p8": {
@@ -509,19 +509,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "clem-m-p5": {
-  "rank": 24,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 48,
+  "wins": 3,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "harv-m-p9": {
-  "rank": 25,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 114,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "clem-m-p4": {
@@ -533,19 +533,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-m-p8": {
-  "rank": 27,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 44,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "bay-m-fp67": {
-  "rank": 28,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 3,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "ucla-m-p10": {
@@ -557,11 +557,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uk-m-p2": {
-  "rank": 30,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 5,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "duke-m-p8": {
@@ -581,19 +581,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uva-m-p5": {
-  "rank": 33,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 30,
+  "wins": 12,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "sc-m-p3": {
-  "rank": 34,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 13,
+  "wins": 9,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "rice-m-p4": {
@@ -613,11 +613,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ariz-m-fp225": {
-  "rank": 37,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 15,
+  "wins": 12,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "cal-m-fp2": {
@@ -629,19 +629,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "fla-m-p5": {
-  "rank": 39,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 91,
+  "wins": 2,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "sc-m-p4": {
-  "rank": 41,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 45,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tenn-m-n5": {
@@ -653,11 +653,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "tex-m-p11": {
-  "rank": 43,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 106,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "harv-m-p1": {
@@ -693,11 +693,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ucla-m-p4": {
-  "rank": 49,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 22,
+  "wins": 8,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "ala-m-p6": {
@@ -709,19 +709,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-m-p2": {
-  "rank": 51,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 28,
+  "wins": 3,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "miss-m-n1": {
-  "rank": 52,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 38,
+  "wins": 7,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "uk-m-p5": {
@@ -741,19 +741,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ind-m-p6": {
-  "rank": 55,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 23,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "stan-m-p3": {
-  "rank": 56,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 78,
+  "wins": 1,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tamu-m-n7": {
@@ -773,43 +773,43 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "cal-m-p11": {
-  "rank": 59,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 60,
+  "wins": 2,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "usd-m-p1": {
-  "rank": 60,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 69,
+  "wins": 5,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "msst-m-p3": {
-  "rank": 61,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 35,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "ou-m-p5": {
-  "rank": 62,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 102,
+  "wins": 5,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "pur-m-p6": {
-  "rank": 63,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 50,
+  "wins": 8,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "lsu-m-p7": {
@@ -853,35 +853,35 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "pepp-m-p4": {
-  "rank": 69,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 34,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tex-m-p7": {
-  "rank": 70,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 41,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "wake-m-p6": {
-  "rank": 71,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 14,
+  "wins": 10,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "pepp-m-p3": {
-  "rank": 72,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 24,
+  "wins": 7,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "wake-m-p1": {
@@ -933,11 +933,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "tcu-m-fp30": {
-  "rank": 80,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 1,
+  "wins": 7,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tcu-m-p1": {
@@ -957,27 +957,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "clem-m-p7": {
-  "rank": 89,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 11,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "tcu-m-fp28": {
-  "rank": 93,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 31,
+  "wins": 12,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "bay-m-p9": {
-  "rank": 94,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 18,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "msst-m-p9": {
@@ -997,19 +997,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "usd-m-p5": {
-  "rank": 98,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 112,
+  "wins": 5,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "uga-m-n1": {
-  "rank": 101,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 100,
+  "wins": 8,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "lsu-m-p4": {
@@ -1029,19 +1029,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "wake-m-p3": {
-  "rank": 104,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 4,
+  "wins": 11,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "sc-m-n1": {
-  "rank": 105,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 19,
+  "wins": 9,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "pepp-m-p5": {
@@ -1101,11 +1101,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "clem-m-p3": {
-  "rank": 117,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 85,
+  "wins": 4,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "cal-m-p9": {
@@ -1117,19 +1117,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ou-m-p2": {
-  "rank": 121,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 55,
+  "wins": 9,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "smu-m-p6": {
-  "rank": 122,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_singles_p2_v2",
+  "rank": 117,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
   "region": null
  },
  "unc-m-p7": {
@@ -1165,11 +1165,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-w-p9": {
-  "rank": 3,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 1,
+  "wins": 8,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "osu-w-p3": {
@@ -1181,27 +1181,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uga-p7": {
-  "rank": 5,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 52,
+  "wins": 2,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "mich-w-p3": {
-  "rank": 6,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 67,
+  "wins": 8,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "duke-w-p2": {
-  "rank": 7,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 22,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "lsu-p8": {
@@ -1221,27 +1221,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ncst-w-p7": {
-  "rank": 10,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 8,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "fla-w-n1": {
-  "rank": 11,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 34,
+  "wins": 3,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "smu-w-p9": {
-  "rank": 12,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 11,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "ucla-w-p7": {
@@ -1253,27 +1253,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "van-p5": {
-  "rank": 14,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 122,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "asu-w-p4": {
-  "rank": 15,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 66,
+  "wins": 3,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "pepp-w-p2": {
-  "rank": 16,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 46,
+  "wins": 7,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "fla-p3": {
@@ -1309,11 +1309,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "unc-w-p3": {
-  "rank": 21,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 6,
+  "wins": 9,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "ou-p5": {
@@ -1325,11 +1325,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "sc-p4": {
-  "rank": 23,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 20,
+  "wins": 11,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "sc-p3": {
@@ -1349,19 +1349,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "tex-w-n1": {
-  "rank": 26,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 7,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uga-p2": {
-  "rank": 27,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 42,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "cal-w-p8": {
@@ -1389,35 +1389,35 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "duke-w-p6": {
-  "rank": 31,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 10,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uva-w-p8": {
-  "rank": 32,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 64,
+  "wins": 12,
+  "losses": 6,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "ncst-w-p9": {
-  "rank": 33,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 18,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "aub-p2": {
-  "rank": 34,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 29,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "tex-p9": {
@@ -1429,19 +1429,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "wisc-w-p3": {
-  "rank": 36,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 26,
+  "wins": 8,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "osu-w-p4": {
-  "rank": 37,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 12,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uga-p5": {
@@ -1453,11 +1453,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "osu-w-p6": {
-  "rank": 39,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 3,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "tenn-w-n3": {
@@ -1477,11 +1477,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ku-w-p6": {
-  "rank": 42,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 39,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "smu-w-p5": {
@@ -1517,43 +1517,43 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "tcu-w-p1": {
-  "rank": 47,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 99,
+  "wins": 1,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uva-w-p7": {
-  "rank": 48,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 2,
+  "wins": 16,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "tamu-w-n1": {
-  "rank": 49,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 19,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "mich-w-p7": {
-  "rank": 50,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 47,
+  "wins": 6,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "cal-w-p6": {
-  "rank": 51,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 69,
+  "wins": 4,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "bc-w-p6": {
@@ -1565,27 +1565,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "bay-w-p4": {
-  "rank": 53,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 50,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uga-p3": {
-  "rank": 54,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 5,
+  "wins": 11,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "harv-w-p11": {
-  "rank": 55,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 25,
+  "wins": 10,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "uk-p10": {
@@ -1597,11 +1597,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "colum-w-n2": {
-  "rank": 57,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 75,
+  "wins": 6,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "duke-w-p3": {
@@ -1613,19 +1613,19 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "uva-w-p9": {
-  "rank": 59,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 35,
+  "wins": 14,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "tamu-p8": {
-  "rank": 60,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 89,
+  "wins": 4,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "fsu-w-p9": {
@@ -1637,11 +1637,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "lsu-p4": {
-  "rank": 63,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 27,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "mich-w-fp400": {
@@ -1749,11 +1749,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ucf-w-p9": {
-  "rank": 77,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 41,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "aub-p10": {
@@ -1765,11 +1765,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "fla-p1": {
-  "rank": 82,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 51,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "pepp-w-p5": {
@@ -1805,27 +1805,27 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ou-p7": {
-  "rank": 91,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 116,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "rice-w-p8": {
-  "rank": 93,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 44,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "unc-w-n3": {
-  "rank": 95,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 55,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "umd-w-p5": {
@@ -1901,11 +1901,11 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "ou-p8": {
-  "rank": 109,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "rank": 14,
+  "wins": 12,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  },
  "dart-w-p1": {
@@ -1973,11 +1973,899 @@ export const collegeRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.colle
   "region": null
  },
  "okst-w-p4": {
+  "rank": 31,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "prin-m-p1": {
+  "rank": 10,
+  "wins": 13,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "pepp-m-p1": {
+  "rank": 25,
+  "wins": 11,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "uga-m-n2": {
+  "rank": 27,
+  "wins": 15,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "asu-m-p2": {
+  "rank": 29,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "pur-m-n2": {
+  "rank": 32,
+  "wins": 10,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "penn-m-p6": {
+  "rank": 39,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "sc-m-p8": {
+  "rank": 40,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "usd-m-p3": {
+  "rank": 42,
+  "wins": 10,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "tamu-m-n5": {
+  "rank": 43,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "penn-m-p3": {
+  "rank": 46,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "uga-m-n3": {
+  "rank": 51,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "unc-m-n1": {
+  "rank": 52,
+  "wins": 3,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "cal-m-p10": {
+  "rank": 53,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ttu-m-p1": {
+  "rank": 54,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "harv-m-p7": {
+  "rank": 57,
+  "wins": 11,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ttu-m-p6": {
+  "rank": 62,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "cal-m-p7": {
+  "rank": 63,
+  "wins": 8,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ucsb-m-p11": {
+  "rank": 64,
+  "wins": 8,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "wake-m-fp50": {
+  "rank": 66,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "okst-m-p9": {
+  "rank": 68,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "colum-m-p4": {
+  "rank": 70,
+  "wins": 5,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "corn-m-p7": {
+  "rank": 72,
+  "wins": 10,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "clem-m-p1": {
+  "rank": 73,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "aub-m-n4": {
+  "rank": 74,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ucla-m-p3": {
+  "rank": 76,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ill-m-fp219": {
+  "rank": 77,
+  "wins": 4,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "corn-m-p8": {
+  "rank": 79,
+  "wins": 4,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "unc-m-p3": {
+  "rank": 80,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "uga-m-p6": {
+  "rank": 81,
+  "wins": 9,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "tulsa-m-p9": {
+  "rank": 82,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ill-m-p8": {
+  "rank": 84,
+  "wins": 10,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "miss-m-n2": {
+  "rank": 86,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "aub-m-p7": {
+  "rank": 87,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "unc-m-p10": {
+  "rank": 88,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "asu-m-p3": {
+  "rank": 89,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "nw-m-p1": {
+  "rank": 94,
+  "wins": 6,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "colum-m-p3": {
+  "rank": 95,
+  "wins": 10,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "tex-m-p5": {
+  "rank": 97,
+  "wins": 10,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ariz-m-fp222": {
+  "rank": 98,
+  "wins": 14,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "lmu-m-p2": {
+  "rank": 99,
+  "wins": 8,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "msu-m-p3": {
+  "rank": 101,
+  "wins": 3,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "asu-m-p4": {
+  "rank": 103,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "cal-m-p8": {
+  "rank": 104,
+  "wins": 7,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "wash-m-p6": {
+  "rank": 107,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ariz-m-n1": {
+  "rank": 108,
+  "wins": 10,
+  "losses": 8,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "bay-m-p3": {
+  "rank": 109,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ou-m-n2": {
+  "rank": 110,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "osu-m-p1": {
+  "rank": 113,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "stan-m-p10": {
+  "rank": 115,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "asu-m-p10": {
+  "rank": 116,
+  "wins": 3,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "stan-m-p9": {
+  "rank": 119,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "scu-m-p7": {
+  "rank": 120,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "ucla-m-p1": {
+  "rank": 121,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "haw-m-n2": {
+  "rank": 122,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "scu-m-p8": {
+  "rank": 123,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "wake-m-p2": {
   "rank": 124,
-  "wins": 0,
-  "losses": 0,
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_singles_p2_v1",
+  "wins": 9,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "colum-m-n4": {
+  "rank": 125,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_singles_p4_v1",
+  "region": null
+ },
+ "uga-p9": {
+  "rank": 13,
+  "wins": 19,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "uga-w-n1": {
+  "rank": 15,
+  "wins": 12,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "utah-w-p2": {
+  "rank": 17,
+  "wins": 12,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "unc-w-p11": {
+  "rank": 24,
+  "wins": 12,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ucla-w-p5": {
+  "rank": 30,
+  "wins": 9,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "fau-w-p6": {
+  "rank": 32,
+  "wins": 7,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "gt-w-fp207": {
+  "rank": 33,
+  "wins": 12,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "sc-p10": {
+  "rank": 36,
+  "wins": 10,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ariz-w-p6": {
+  "rank": 37,
+  "wins": 6,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ou-p1": {
+  "rank": 38,
+  "wins": 10,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "msst-p5": {
+  "rank": 40,
+  "wins": 7,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "penn-w-p10": {
+  "rank": 45,
+  "wins": 13,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "wisc-w-p8": {
+  "rank": 49,
+  "wins": 4,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "duke-w-p7": {
+  "rank": 53,
+  "wins": 7,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ucf-w-p5": {
+  "rank": 54,
+  "wins": 10,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "sc-w-n1": {
+  "rank": 57,
+  "wins": 4,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "unc-w-p9": {
+  "rank": 58,
+  "wins": 11,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ttu-w-n2": {
+  "rank": 59,
+  "wins": 11,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "tulsa-w-n2": {
+  "rank": 60,
+  "wins": 10,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ucsb-w-n1": {
+  "rank": 62,
+  "wins": 9,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ind-w-p10": {
+  "rank": 63,
+  "wins": 9,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "miss-p6": {
+  "rank": 65,
+  "wins": 6,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ncst-w-p3": {
+  "rank": 67,
+  "wins": 11,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "wake-w-n2": {
+  "rank": 70,
+  "wins": 5,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "uva-w-p1": {
+  "rank": 72,
+  "wins": 3,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "yale-w-p3": {
+  "rank": 74,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "unc-w-p4": {
+  "rank": 77,
+  "wins": 12,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "osu-w-p1": {
+  "rank": 78,
+  "wins": 3,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "tamu-w-n5": {
+  "rank": 79,
+  "wins": 9,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ariz-w-p4": {
+  "rank": 80,
+  "wins": 4,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "usf-w-n2": {
+  "rank": 82,
+  "wins": 4,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "miss-p1": {
+  "rank": 83,
+  "wins": 9,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "nd-w-p1": {
+  "rank": 84,
+  "wins": 3,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "asu-w-p3": {
+  "rank": 85,
+  "wins": 12,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "duke-w-p4": {
+  "rank": 86,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "prin-w-p10": {
+  "rank": 87,
+  "wins": 9,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ncst-w-p6": {
+  "rank": 88,
+  "wins": 5,
+  "losses": 5,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ala-p7": {
+  "rank": 90,
+  "wins": 6,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "gt-w-n2": {
+  "rank": 92,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "wake-w-n1": {
+  "rank": 93,
+  "wins": 9,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "okst-w-p5": {
+  "rank": 94,
+  "wins": 9,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "asu-w-p2": {
+  "rank": 97,
+  "wins": 10,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ttu-w-p8": {
+  "rank": 98,
+  "wins": 12,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "lsu-w-n4": {
+  "rank": 100,
+  "wins": 7,
+  "losses": 6,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "uk-p5": {
+  "rank": 102,
+  "wins": 8,
+  "losses": 1,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "clem-w-p5": {
+  "rank": 103,
+  "wins": 5,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ncst-w-p8": {
+  "rank": 104,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "unc-w-n2": {
+  "rank": 105,
+  "wins": 9,
+  "losses": 6,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "usd-w-n1": {
+  "rank": 117,
+  "wins": 8,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "byu-w-p1": {
+  "rank": 119,
+  "wins": 7,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "wash-w-p1": {
+  "rank": 120,
+  "wins": 6,
+  "losses": 4,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "ucsb-w-p2": {
+  "rank": 121,
+  "wins": 7,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "nw-w-p3": {
+  "rank": 124,
+  "wins": 10,
+  "losses": 2,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
+  "region": null
+ },
+ "rice-w-p4": {
+  "rank": 125,
+  "wins": 7,
+  "losses": 3,
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_singles_p4_v1",
   "region": null
  }
 };
@@ -2945,15 +3833,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "osu-m-p1|osu-m-p2": {
-  "rank": 3,
-  "wins": 0,
-  "losses": 0,
+  "rank": 2,
+  "wins": 9,
+  "losses": 1,
   "players": [
    "osu-m-p1",
    "osu-m-p2"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "wake-m-p5|wake-m-p8": {
@@ -2981,15 +3869,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "tcu-m-fp28|tcu-m-p9": {
-  "rank": 6,
-  "wins": 0,
-  "losses": 0,
+  "rank": 1,
+  "wins": 10,
+  "losses": 1,
   "players": [
    "tcu-m-fp28",
    "tcu-m-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "clem-m-p4|clem-m-p9": {
@@ -3005,15 +3893,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "wake-m-p4|wake-m-p6": {
-  "rank": 8,
-  "wins": 0,
-  "losses": 0,
+  "rank": 34,
+  "wins": 1,
+  "losses": 1,
   "players": [
    "wake-m-p4",
    "wake-m-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "uk-m-p1|uk-m-p2": {
@@ -3053,15 +3941,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "sc-m-n1|sc-m-p3": {
-  "rank": 12,
-  "wins": 0,
-  "losses": 0,
+  "rank": 3,
+  "wins": 8,
+  "losses": 3,
   "players": [
    "sc-m-n1",
    "sc-m-p3"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "ucla-m-p10|ucla-m-p8": {
@@ -3077,27 +3965,27 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "bay-m-fp67|bay-m-p9": {
-  "rank": 14,
-  "wins": 0,
-  "losses": 0,
+  "rank": 12,
+  "wins": 7,
+  "losses": 3,
   "players": [
    "bay-m-fp67",
    "bay-m-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "osu-m-p5|osu-m-p7": {
-  "rank": 15,
-  "wins": 0,
-  "losses": 0,
+  "rank": 4,
+  "wins": 4,
+  "losses": 2,
   "players": [
    "osu-m-p5",
    "osu-m-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "tenn-m-n5|tenn-m-n6": {
@@ -3137,15 +4025,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "pepp-m-p3|pepp-m-p4": {
-  "rank": 19,
-  "wins": 0,
-  "losses": 0,
+  "rank": 60,
+  "wins": 7,
+  "losses": 4,
   "players": [
    "pepp-m-p3",
    "pepp-m-p4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "tex-m-p5|tex-m-p7": {
@@ -3173,15 +4061,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "miss-m-n2|miss-m-p7": {
-  "rank": 22,
-  "wins": 0,
-  "losses": 0,
+  "rank": 16,
+  "wins": 4,
+  "losses": 2,
   "players": [
    "miss-m-n2",
    "miss-m-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "pepp-m-p2|pepp-m-p5": {
@@ -3233,39 +4121,39 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ncst-m-p3|ncst-m-p4": {
-  "rank": 27,
-  "wins": 0,
-  "losses": 0,
+  "rank": 69,
+  "wins": 3,
+  "losses": 2,
   "players": [
    "ncst-m-p3",
    "ncst-m-p4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "usd-m-p3|usd-m-p7": {
-  "rank": 28,
-  "wins": 0,
-  "losses": 0,
+  "rank": 18,
+  "wins": 4,
+  "losses": 2,
   "players": [
    "usd-m-p3",
    "usd-m-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "uva-m-p5|uva-m-p9": {
-  "rank": 29,
-  "wins": 0,
-  "losses": 0,
+  "rank": 20,
+  "wins": 6,
+  "losses": 3,
   "players": [
    "uva-m-p5",
    "uva-m-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "van-m-p5|van-m-p8": {
@@ -3281,39 +4169,39 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "tamu-m-n7|tamu-m-p9": {
-  "rank": 31,
-  "wins": 0,
-  "losses": 0,
+  "rank": 39,
+  "wins": 2,
+  "losses": 1,
   "players": [
    "tamu-m-n7",
    "tamu-m-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "unc-m-p10|unc-m-p7": {
-  "rank": 32,
-  "wins": 0,
-  "losses": 0,
+  "rank": 11,
+  "wins": 7,
+  "losses": 3,
   "players": [
    "unc-m-p10",
    "unc-m-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "aub-m-n1|aub-m-p2": {
-  "rank": 33,
-  "wins": 0,
-  "losses": 0,
+  "rank": 31,
+  "wins": 7,
+  "losses": 3,
   "players": [
    "aub-m-n1",
    "aub-m-p2"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "mich-m-p4|mich-m-p6": {
@@ -3341,39 +4229,39 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "clem-m-p1|clem-m-p6": {
-  "rank": 36,
-  "wins": 0,
-  "losses": 0,
+  "rank": 19,
+  "wins": 5,
+  "losses": 2,
   "players": [
    "clem-m-p1",
    "clem-m-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "osu-m-p3|osu-m-p8": {
-  "rank": 37,
-  "wins": 0,
-  "losses": 0,
+  "rank": 9,
+  "wins": 8,
+  "losses": 3,
   "players": [
    "osu-m-p3",
    "osu-m-p8"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "clem-m-p5|clem-m-p7": {
-  "rank": 38,
-  "wins": 0,
-  "losses": 0,
+  "rank": 8,
+  "wins": 6,
+  "losses": 2,
   "players": [
    "clem-m-p5",
    "clem-m-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "prin-m-p1|prin-m-p3": {
@@ -3401,15 +4289,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "fla-m-n2|fla-m-p5": {
-  "rank": 41,
-  "wins": 0,
-  "losses": 0,
+  "rank": 71,
+  "wins": 5,
+  "losses": 2,
   "players": [
    "fla-m-n2",
    "fla-m-p5"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "ark-m-p3|ark-m-p6": {
@@ -3485,15 +4373,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ariz-m-fp222|ariz-m-fp225": {
-  "rank": 48,
-  "wins": 0,
-  "losses": 0,
+  "rank": 33,
+  "wins": 2,
+  "losses": 2,
   "players": [
    "ariz-m-fp222",
    "ariz-m-fp225"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "fsu-m-n2|fsu-m-p1": {
@@ -3557,15 +4445,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ucf-m-p1|ucf-m-p2": {
-  "rank": 55,
-  "wins": 0,
+  "rank": 54,
+  "wins": 5,
   "losses": 0,
   "players": [
    "ucf-m-p1",
    "ucf-m-p2"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "cal-m-p1|cal-m-p11": {
@@ -3593,15 +4481,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "miss-m-n3|miss-m-p6": {
-  "rank": 58,
-  "wins": 0,
-  "losses": 0,
+  "rank": 24,
+  "wins": 10,
+  "losses": 2,
   "players": [
    "miss-m-n3",
    "miss-m-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "nd-m-p6|nd-m-p7": {
@@ -3701,15 +4589,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "corn-m-p5|corn-m-p7": {
-  "rank": 67,
-  "wins": 0,
-  "losses": 0,
+  "rank": 6,
+  "wins": 9,
+  "losses": 2,
   "players": [
    "corn-m-p5",
    "corn-m-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "okst-m-fp206|okst-m-p1": {
@@ -3785,15 +4673,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "harv-m-p5|harv-m-p9": {
-  "rank": 74,
-  "wins": 0,
-  "losses": 0,
+  "rank": 17,
+  "wins": 8,
+  "losses": 2,
   "players": [
    "harv-m-p5",
    "harv-m-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "ariz-m-fp227|ariz-m-fp313": {
@@ -3845,15 +4733,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ark-m-p7|ark-m-p9": {
-  "rank": 80,
-  "wins": 0,
-  "losses": 0,
+  "rank": 21,
+  "wins": 5,
+  "losses": 2,
   "players": [
    "ark-m-p7",
    "ark-m-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "uva-m-p1|uva-m-p3": {
@@ -3893,15 +4781,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ind-m-p5|ind-m-p6": {
-  "rank": 84,
-  "wins": 0,
-  "losses": 0,
+  "rank": 7,
+  "wins": 10,
+  "losses": 3,
   "players": [
    "ind-m-p5",
    "ind-m-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "ucsb-m-fp183|ucsb-m-p4": {
@@ -3917,15 +4805,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ttu-m-p1|ttu-m-p3": {
-  "rank": 86,
-  "wins": 0,
-  "losses": 0,
+  "rank": 46,
+  "wins": 9,
+  "losses": 3,
   "players": [
    "ttu-m-p1",
    "ttu-m-p3"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "colum-m-p1|colum-m-p4": {
@@ -3941,27 +4829,27 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "penn-m-p10|penn-m-p3": {
-  "rank": 88,
-  "wins": 0,
-  "losses": 0,
+  "rank": 32,
+  "wins": 8,
+  "losses": 4,
   "players": [
    "penn-m-p10",
    "penn-m-p3"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "vt-m-p2|vt-m-p4": {
-  "rank": 89,
-  "wins": 0,
-  "losses": 0,
+  "rank": 41,
+  "wins": 9,
+  "losses": 4,
   "players": [
    "vt-m-p2",
    "vt-m-p4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_men_doubles_p1_v3",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
   "region": null
  },
  "duke-w-n1|duke-w-n2": {
@@ -3977,27 +4865,27 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ncst-w-p5|ncst-w-p6": {
-  "rank": 2,
-  "wins": 0,
-  "losses": 0,
+  "rank": 5,
+  "wins": 12,
+  "losses": 2,
   "players": [
    "ncst-w-p5",
    "ncst-w-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "osu-w-p5|osu-w-p9": {
   "rank": 3,
-  "wins": 0,
-  "losses": 0,
+  "wins": 5,
+  "losses": 2,
   "players": [
    "osu-w-p5",
    "osu-w-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "pepp-w-p1|pepp-w-p7": {
@@ -4013,15 +4901,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "wash-w-fp107|wash-w-p1": {
-  "rank": 5,
-  "wins": 0,
-  "losses": 0,
+  "rank": 40,
+  "wins": 6,
+  "losses": 4,
   "players": [
    "wash-w-fp107",
    "wash-w-p1"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "fla-p1|fla-p3": {
@@ -4037,27 +4925,27 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "aub-p2|aub-p4": {
-  "rank": 7,
-  "wins": 0,
-  "losses": 0,
+  "rank": 53,
+  "wins": 3,
+  "losses": 3,
   "players": [
    "aub-p2",
    "aub-p4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "unc-w-p11|unc-w-p8": {
-  "rank": 8,
-  "wins": 0,
-  "losses": 0,
+  "rank": 2,
+  "wins": 9,
+  "losses": 1,
   "players": [
    "unc-w-p11",
    "unc-w-p8"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "aub-p10|aub-p6": {
@@ -4097,39 +4985,39 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "smu-w-p6|smu-w-p9": {
-  "rank": 13,
-  "wins": 0,
-  "losses": 0,
+  "rank": 59,
+  "wins": 3,
+  "losses": 3,
   "players": [
    "smu-w-p6",
    "smu-w-p9"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "unc-w-p4|unc-w-p5": {
-  "rank": 14,
-  "wins": 0,
-  "losses": 0,
+  "rank": 28,
+  "wins": 5,
+  "losses": 1,
   "players": [
    "unc-w-p4",
    "unc-w-p5"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "unc-w-n3|unc-w-p3": {
-  "rank": 15,
-  "wins": 0,
-  "losses": 0,
+  "rank": 18,
+  "wins": 3,
+  "losses": 2,
   "players": [
    "unc-w-n3",
    "unc-w-p3"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "ncst-w-p7|ncst-w-p9": {
@@ -4145,39 +5033,39 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "tex-p5|tex-w-n1": {
-  "rank": 17,
-  "wins": 0,
-  "losses": 0,
+  "rank": 4,
+  "wins": 5,
+  "losses": 2,
   "players": [
    "tex-p5",
    "tex-w-n1"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "duke-w-p3|duke-w-p6": {
-  "rank": 18,
-  "wins": 0,
+  "rank": 47,
+  "wins": 1,
   "losses": 0,
   "players": [
    "duke-w-p3",
    "duke-w-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "uga-p2|uga-p7": {
-  "rank": 19,
-  "wins": 0,
-  "losses": 0,
+  "rank": 64,
+  "wins": 1,
+  "losses": 2,
   "players": [
    "uga-p2",
    "uga-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "tex-p6|tex-p8": {
@@ -4277,27 +5165,27 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "osu-w-p10|osu-w-p4": {
-  "rank": 28,
-  "wins": 0,
-  "losses": 0,
+  "rank": 58,
+  "wins": 3,
+  "losses": 2,
   "players": [
    "osu-w-p10",
    "osu-w-p4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "van-p5|van-p8": {
-  "rank": 29,
-  "wins": 0,
-  "losses": 0,
+  "rank": 14,
+  "wins": 8,
+  "losses": 3,
   "players": [
    "van-p5",
    "van-p8"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "aub-p1|aub-p7": {
@@ -4313,15 +5201,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "pepp-w-p2|pepp-w-p6": {
-  "rank": 31,
-  "wins": 0,
-  "losses": 0,
+  "rank": 55,
+  "wins": 1,
+  "losses": 3,
   "players": [
    "pepp-w-p2",
    "pepp-w-p6"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "sc-p3|sc-p9": {
@@ -4337,27 +5225,27 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "uva-w-p2|uva-w-p7": {
-  "rank": 33,
-  "wins": 0,
-  "losses": 0,
+  "rank": 11,
+  "wins": 5,
+  "losses": 2,
   "players": [
    "uva-w-p2",
    "uva-w-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "tamu-p8|tamu-w-n1": {
-  "rank": 34,
-  "wins": 0,
-  "losses": 0,
+  "rank": 15,
+  "wins": 5,
+  "losses": 3,
   "players": [
    "tamu-p8",
    "tamu-w-n1"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "ucla-w-n1|ucla-w-p9": {
@@ -4373,15 +5261,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "uva-w-p3|uva-w-p8": {
-  "rank": 36,
-  "wins": 0,
-  "losses": 0,
+  "rank": 43,
+  "wins": 10,
+  "losses": 2,
   "players": [
    "uva-w-p3",
    "uva-w-p8"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "pepp-w-fp121|pepp-w-p5": {
@@ -4409,63 +5297,63 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "ou-p6|ou-w-n4": {
-  "rank": 39,
-  "wins": 0,
-  "losses": 0,
+  "rank": 6,
+  "wins": 9,
+  "losses": 2,
   "players": [
    "ou-p6",
    "ou-w-n4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "ou-p8|ou-w-n1": {
-  "rank": 40,
-  "wins": 0,
-  "losses": 0,
+  "rank": 1,
+  "wins": 9,
+  "losses": 1,
   "players": [
    "ou-p8",
    "ou-w-n1"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "mich-w-p3|mich-w-p7": {
-  "rank": 41,
-  "wins": 0,
-  "losses": 0,
+  "rank": 7,
+  "wins": 11,
+  "losses": 4,
   "players": [
    "mich-w-p3",
    "mich-w-p7"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "bay-w-p2|bay-w-p4": {
-  "rank": 42,
-  "wins": 0,
-  "losses": 0,
+  "rank": 16,
+  "wins": 4,
+  "losses": 2,
   "players": [
    "bay-w-p2",
    "bay-w-p4"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "harv-w-p11|harv-w-p3": {
-  "rank": 43,
-  "wins": 0,
-  "losses": 0,
+  "rank": 89,
+  "wins": 7,
+  "losses": 2,
   "players": [
    "harv-w-p11",
    "harv-w-p3"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "osu-w-p2|osu-w-p6": {
@@ -4517,15 +5405,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "fau-w-p2|fau-w-p5": {
-  "rank": 48,
-  "wins": 0,
-  "losses": 0,
+  "rank": 69,
+  "wins": 4,
+  "losses": 5,
   "players": [
    "fau-w-p2",
    "fau-w-p5"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "usd-w-p3|usd-w-p8": {
@@ -4541,15 +5429,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "wich-w-p5|wich-w-p8": {
-  "rank": 50,
-  "wins": 0,
-  "losses": 0,
+  "rank": 42,
+  "wins": 5,
+  "losses": 4,
   "players": [
    "wich-w-p5",
    "wich-w-p8"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "duke-w-p2|duke-w-p4": {
@@ -4901,15 +5789,15 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   "region": null
  },
  "umd-w-p2|umd-w-p5": {
-  "rank": 84,
-  "wins": 0,
-  "losses": 0,
+  "rank": 45,
+  "wins": 7,
+  "losses": 2,
   "players": [
    "umd-w-p2",
    "umd-w-p5"
   ],
-  "listDate": "2026-08-25",
-  "listId": "2026-27_d1_women_doubles_p2_v5",
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  },
  "nw-w-p2|nw-w-p6": {
@@ -4982,6 +5870,1158 @@ export const doublesRanks = globalThis.__BAGEL_REMOTE__?.["collegeRanks"]?.doubl
   ],
   "listDate": "2026-08-25",
   "listId": "2026-27_d1_women_doubles_p2_v5",
+  "region": null
+ },
+ "colum-m-n4|colum-m-p3": {
+  "rank": 5,
+  "wins": 6,
+  "losses": 1,
+  "players": [
+   "colum-m-n4",
+   "colum-m-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "clem-m-p3|clem-m-p8": {
+  "rank": 13,
+  "wins": 6,
+  "losses": 3,
+  "players": [
+   "clem-m-p3",
+   "clem-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "uva-m-p1|uva-m-p6": {
+  "rank": 14,
+  "wins": 7,
+  "losses": 2,
+  "players": [
+   "uva-m-p1",
+   "uva-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "ou-m-n2|ou-m-p3": {
+  "rank": 15,
+  "wins": 9,
+  "losses": 2,
+  "players": [
+   "ou-m-n2",
+   "ou-m-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "penn-m-p6|penn-m-p8": {
+  "rank": 22,
+  "wins": 8,
+  "losses": 2,
+  "players": [
+   "penn-m-p6",
+   "penn-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "ncst-m-n1|ncst-m-p1": {
+  "rank": 25,
+  "wins": 5,
+  "losses": 1,
+  "players": [
+   "ncst-m-n1",
+   "ncst-m-p1"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "uk-m-n1|uk-m-n4": {
+  "rank": 27,
+  "wins": 4,
+  "losses": 1,
+  "players": [
+   "uk-m-n1",
+   "uk-m-n4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "ala-m-p1|ala-m-p4": {
+  "rank": 28,
+  "wins": 10,
+  "losses": 4,
+  "players": [
+   "ala-m-p1",
+   "ala-m-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "unc-m-p3|unc-m-p8": {
+  "rank": 29,
+  "wins": 6,
+  "losses": 3,
+  "players": [
+   "unc-m-p3",
+   "unc-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "brown-m-p12|brown-m-p9": {
+  "rank": 30,
+  "wins": 6,
+  "losses": 3,
+  "players": [
+   "brown-m-p12",
+   "brown-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "brown-m-p1|brown-m-p2": {
+  "rank": 35,
+  "wins": 5,
+  "losses": 2,
+  "players": [
+   "brown-m-p1",
+   "brown-m-p2"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "colum-m-p2|colum-m-p6": {
+  "rank": 36,
+  "wins": 9,
+  "losses": 3,
+  "players": [
+   "colum-m-p2",
+   "colum-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "sc-m-n2|sc-m-n3": {
+  "rank": 37,
+  "wins": 2,
+  "losses": 1,
+  "players": [
+   "sc-m-n2",
+   "sc-m-n3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "colum-m-p4|colum-m-p8": {
+  "rank": 38,
+  "wins": 3,
+  "losses": 0,
+  "players": [
+   "colum-m-p4",
+   "colum-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "tulsa-m-n5|tulsa-m-p8": {
+  "rank": 40,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "tulsa-m-n5",
+   "tulsa-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "prin-m-n2|prin-m-p5": {
+  "rank": 42,
+  "wins": 10,
+  "losses": 2,
+  "players": [
+   "prin-m-n2",
+   "prin-m-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "ttu-m-p2|ttu-m-p8": {
+  "rank": 43,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "ttu-m-p2",
+   "ttu-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "gt-m-fp200|gt-m-n2": {
+  "rank": 44,
+  "wins": 3,
+  "losses": 1,
+  "players": [
+   "gt-m-fp200",
+   "gt-m-n2"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "prin-m-p4|prin-m-p7": {
+  "rank": 45,
+  "wins": 3,
+  "losses": 2,
+  "players": [
+   "prin-m-p4",
+   "prin-m-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "wich-m-p2|wich-m-p7": {
+  "rank": 48,
+  "wins": 7,
+  "losses": 2,
+  "players": [
+   "wich-m-p2",
+   "wich-m-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "tex-m-n2|tex-m-p10": {
+  "rank": 49,
+  "wins": 2,
+  "losses": 1,
+  "players": [
+   "tex-m-n2",
+   "tex-m-p10"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "osu-m-p10|osu-m-p6": {
+  "rank": 51,
+  "wins": 4,
+  "losses": 0,
+  "players": [
+   "osu-m-p10",
+   "osu-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "fau-m-p3|fau-m-p6": {
+  "rank": 53,
+  "wins": 5,
+  "losses": 2,
+  "players": [
+   "fau-m-p3",
+   "fau-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "lou-m-p1|lou-m-p5": {
+  "rank": 56,
+  "wins": 7,
+  "losses": 3,
+  "players": [
+   "lou-m-p1",
+   "lou-m-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "wisc-m-p4|wisc-m-p6": {
+  "rank": 58,
+  "wins": 2,
+  "losses": 3,
+  "players": [
+   "wisc-m-p4",
+   "wisc-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "mich-m-p7|mich-m-p9": {
+  "rank": 61,
+  "wins": 7,
+  "losses": 4,
+  "players": [
+   "mich-m-p7",
+   "mich-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "nd-m-p6|nd-m-p9": {
+  "rank": 62,
+  "wins": 6,
+  "losses": 1,
+  "players": [
+   "nd-m-p6",
+   "nd-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "pur-m-p8|pur-m-p9": {
+  "rank": 63,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "pur-m-p8",
+   "pur-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "nd-m-p8|nd-m-p9": {
+  "rank": 64,
+  "wins": 4,
+  "losses": 0,
+  "players": [
+   "nd-m-p8",
+   "nd-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "wake-m-fp50|wake-m-p4": {
+  "rank": 65,
+  "wins": 4,
+  "losses": 1,
+  "players": [
+   "wake-m-fp50",
+   "wake-m-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "wash-m-p4|wash-m-p6": {
+  "rank": 66,
+  "wins": 1,
+  "losses": 1,
+  "players": [
+   "wash-m-p4",
+   "wash-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "ind-m-p1|ind-m-p3": {
+  "rank": 67,
+  "wins": 2,
+  "losses": 0,
+  "players": [
+   "ind-m-p1",
+   "ind-m-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "fsu-m-p2|fsu-m-p3": {
+  "rank": 68,
+  "wins": 2,
+  "losses": 2,
+  "players": [
+   "fsu-m-p2",
+   "fsu-m-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "wisc-m-p1|wisc-m-p3": {
+  "rank": 70,
+  "wins": 3,
+  "losses": 1,
+  "players": [
+   "wisc-m-p1",
+   "wisc-m-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "gonz-m-p2|gonz-m-p9": {
+  "rank": 72,
+  "wins": 7,
+  "losses": 2,
+  "players": [
+   "gonz-m-p2",
+   "gonz-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "wash-m-p2|wash-m-p6": {
+  "rank": 73,
+  "wins": 5,
+  "losses": 1,
+  "players": [
+   "wash-m-p2",
+   "wash-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "nw-m-p12|nw-m-p8": {
+  "rank": 74,
+  "wins": 6,
+  "losses": 2,
+  "players": [
+   "nw-m-p12",
+   "nw-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "prin-m-n4|prin-m-p2": {
+  "rank": 76,
+  "wins": 7,
+  "losses": 2,
+  "players": [
+   "prin-m-n4",
+   "prin-m-p2"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "ill-m-p7|ill-m-p8": {
+  "rank": 78,
+  "wins": 4,
+  "losses": 2,
+  "players": [
+   "ill-m-p7",
+   "ill-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "tcu-m-p2|tcu-m-p4": {
+  "rank": 80,
+  "wins": 12,
+  "losses": 3,
+  "players": [
+   "tcu-m-p2",
+   "tcu-m-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "tuln-m-p2|tuln-m-p3": {
+  "rank": 81,
+  "wins": 1,
+  "losses": 2,
+  "players": [
+   "tuln-m-p2",
+   "tuln-m-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "unc-m-n1|unc-m-p4": {
+  "rank": 82,
+  "wins": 4,
+  "losses": 2,
+  "players": [
+   "unc-m-n1",
+   "unc-m-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "harv-m-p7|harv-m-p8": {
+  "rank": 88,
+  "wins": 4,
+  "losses": 1,
+  "players": [
+   "harv-m-p7",
+   "harv-m-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "uga-m-n3|uga-m-p6": {
+  "rank": 89,
+  "wins": 3,
+  "losses": 3,
+  "players": [
+   "uga-m-n3",
+   "uga-m-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "port-m-p2|port-m-p9": {
+  "rank": 90,
+  "wins": 7,
+  "losses": 1,
+  "players": [
+   "port-m-p2",
+   "port-m-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_men_doubles_p3_v1",
+  "region": null
+ },
+ "uga-p9|uga-w-n1": {
+  "rank": 8,
+  "wins": 9,
+  "losses": 4,
+  "players": [
+   "uga-p9",
+   "uga-w-n1"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "van-p4|van-p9": {
+  "rank": 9,
+  "wins": 9,
+  "losses": 2,
+  "players": [
+   "van-p4",
+   "van-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "osu-w-p3|osu-w-p4": {
+  "rank": 10,
+  "wins": 5,
+  "losses": 1,
+  "players": [
+   "osu-w-p3",
+   "osu-w-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "tuln-w-p3|tuln-w-p5": {
+  "rank": 12,
+  "wins": 10,
+  "losses": 2,
+  "players": [
+   "tuln-w-p3",
+   "tuln-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ku-w-n3|ku-w-p6": {
+  "rank": 13,
+  "wins": 8,
+  "losses": 2,
+  "players": [
+   "ku-w-n3",
+   "ku-w-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "asu-w-p2|asu-w-p3": {
+  "rank": 17,
+  "wins": 6,
+  "losses": 2,
+  "players": [
+   "asu-w-p2",
+   "asu-w-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ucla-w-n1|ucla-w-p8": {
+  "rank": 19,
+  "wins": 6,
+  "losses": 2,
+  "players": [
+   "ucla-w-n1",
+   "ucla-w-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "msst-p5|msst-p7": {
+  "rank": 21,
+  "wins": 8,
+  "losses": 2,
+  "players": [
+   "msst-p5",
+   "msst-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "duke-w-p2|duke-w-p3": {
+  "rank": 23,
+  "wins": 2,
+  "losses": 1,
+  "players": [
+   "duke-w-p2",
+   "duke-w-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "uga-p3|uga-w-n5": {
+  "rank": 23,
+  "wins": 5,
+  "losses": 1,
+  "players": [
+   "uga-p3",
+   "uga-w-n5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "gonz-w-p6|gonz-w-p8": {
+  "rank": 25,
+  "wins": 4,
+  "losses": 1,
+  "players": [
+   "gonz-w-p6",
+   "gonz-w-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "fla-p1|fla-p2": {
+  "rank": 30,
+  "wins": 3,
+  "losses": 1,
+  "players": [
+   "fla-p1",
+   "fla-p2"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "tenn-w-n2|tenn-w-n4": {
+  "rank": 31,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "tenn-w-n2",
+   "tenn-w-n4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "fsu-w-p6|fsu-w-p8": {
+  "rank": 32,
+  "wins": 3,
+  "losses": 2,
+  "players": [
+   "fsu-w-p6",
+   "fsu-w-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "unc-w-n4|unc-w-p9": {
+  "rank": 33,
+  "wins": 4,
+  "losses": 3,
+  "players": [
+   "unc-w-n4",
+   "unc-w-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "smu-w-n1|smu-w-p5": {
+  "rank": 34,
+  "wins": 4,
+  "losses": 2,
+  "players": [
+   "smu-w-n1",
+   "smu-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "osu-w-p1|osu-w-p10": {
+  "rank": 35,
+  "wins": 8,
+  "losses": 2,
+  "players": [
+   "osu-w-p1",
+   "osu-w-p10"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "osu-w-p2|osu-w-p8": {
+  "rank": 36,
+  "wins": 4,
+  "losses": 2,
+  "players": [
+   "osu-w-p2",
+   "osu-w-p8"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "usd-w-p3|usd-w-p7": {
+  "rank": 37,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "usd-w-p3",
+   "usd-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "fsu-w-p4|fsu-w-p7": {
+  "rank": 38,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "fsu-w-p4",
+   "fsu-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "uva-w-p1|uva-w-p7": {
+  "rank": 39,
+  "wins": 3,
+  "losses": 1,
+  "players": [
+   "uva-w-p1",
+   "uva-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "cal-w-p6|cal-w-p9": {
+  "rank": 41,
+  "wins": 6,
+  "losses": 3,
+  "players": [
+   "cal-w-p6",
+   "cal-w-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "wash-w-p2|wash-w-p5": {
+  "rank": 44,
+  "wins": 8,
+  "losses": 1,
+  "players": [
+   "wash-w-p2",
+   "wash-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "cpoly-w-p6|cpoly-w-p7": {
+  "rank": 46,
+  "wins": 9,
+  "losses": 2,
+  "players": [
+   "cpoly-w-p6",
+   "cpoly-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "tenn-p5|tenn-w-n5": {
+  "rank": 48,
+  "wins": 2,
+  "losses": 1,
+  "players": [
+   "tenn-p5",
+   "tenn-w-n5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "clt-w-p6|clt-w-p7": {
+  "rank": 50,
+  "wins": 7,
+  "losses": 1,
+  "players": [
+   "clt-w-p6",
+   "clt-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "tcu-w-p10|tcu-w-p7": {
+  "rank": 51,
+  "wins": 9,
+  "losses": 1,
+  "players": [
+   "tcu-w-p10",
+   "tcu-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "pepp-w-p1|pepp-w-p6": {
+  "rank": 52,
+  "wins": 1,
+  "losses": 1,
+  "players": [
+   "pepp-w-p1",
+   "pepp-w-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ou-p1|ou-p7": {
+  "rank": 54,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "ou-p1",
+   "ou-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "uga-p9|uga-w-n2": {
+  "rank": 56,
+  "wins": 4,
+  "losses": 0,
+  "players": [
+   "uga-p9",
+   "uga-w-n2"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "lsu-w-n2|lsu-w-n5": {
+  "rank": 57,
+  "wins": 3,
+  "losses": 1,
+  "players": [
+   "lsu-w-n2",
+   "lsu-w-n5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "miss-p6|miss-p7": {
+  "rank": 60,
+  "wins": 4,
+  "losses": 2,
+  "players": [
+   "miss-p6",
+   "miss-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ku-w-p3|ku-w-p7": {
+  "rank": 61,
+  "wins": 6,
+  "losses": 2,
+  "players": [
+   "ku-w-p3",
+   "ku-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "lmu-w-p1|lmu-w-p7": {
+  "rank": 62,
+  "wins": 4,
+  "losses": 1,
+  "players": [
+   "lmu-w-p1",
+   "lmu-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "csuf-w-fp405|csuf-w-p4": {
+  "rank": 63,
+  "wins": 6,
+  "losses": 2,
+  "players": [
+   "csuf-w-fp405",
+   "csuf-w-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ucsb-w-n1|ucsb-w-p6": {
+  "rank": 65,
+  "wins": 5,
+  "losses": 3,
+  "players": [
+   "ucsb-w-n1",
+   "ucsb-w-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ucf-w-p5|ucf-w-p9": {
+  "rank": 67,
+  "wins": 5,
+  "losses": 1,
+  "players": [
+   "ucf-w-p5",
+   "ucf-w-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "tenn-p8|tenn-w-n3": {
+  "rank": 67,
+  "wins": 4,
+  "losses": 2,
+  "players": [
+   "tenn-p8",
+   "tenn-w-n3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "cal-w-p1|cal-w-p5": {
+  "rank": 70,
+  "wins": 7,
+  "losses": 4,
+  "players": [
+   "cal-w-p1",
+   "cal-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "rut-w-p4|rut-w-p9": {
+  "rank": 71,
+  "wins": 7,
+  "losses": 4,
+  "players": [
+   "rut-w-p4",
+   "rut-w-p9"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "bay-w-fp231|bay-w-p5": {
+  "rank": 72,
+  "wins": 5,
+  "losses": 5,
+  "players": [
+   "bay-w-fp231",
+   "bay-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "wisc-w-p3|wisc-w-p6": {
+  "rank": 74,
+  "wins": 5,
+  "losses": 2,
+  "players": [
+   "wisc-w-p3",
+   "wisc-w-p6"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "unc-w-p3|unc-w-p5": {
+  "rank": 77,
+  "wins": 8,
+  "losses": 2,
+  "players": [
+   "unc-w-p3",
+   "unc-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "fsu-w-p4|fsu-w-p5": {
+  "rank": 80,
+  "wins": 3,
+  "losses": 1,
+  "players": [
+   "fsu-w-p4",
+   "fsu-w-p5"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "unt-w-p1|unt-w-p4": {
+  "rank": 81,
+  "wins": 5,
+  "losses": 0,
+  "players": [
+   "unt-w-p1",
+   "unt-w-p4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "tamu-w-n3|tamu-w-n7": {
+  "rank": 81,
+  "wins": 4,
+  "losses": 0,
+  "players": [
+   "tamu-w-n3",
+   "tamu-w-n7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "fla-p5|fla-w-n1": {
+  "rank": 86,
+  "wins": 1,
+  "losses": 1,
+  "players": [
+   "fla-p5",
+   "fla-w-n1"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ksu-w-p1|ksu-w-p2": {
+  "rank": 88,
+  "wins": 7,
+  "losses": 2,
+  "players": [
+   "ksu-w-p1",
+   "ksu-w-p2"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "lsu-w-n1|lsu-w-n4": {
+  "rank": 90,
+  "wins": 2,
+  "losses": 1,
+  "players": [
+   "lsu-w-n1",
+   "lsu-w-n4"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "mem-w-p1|mem-w-p3": {
+  "rank": 90,
+  "wins": 4,
+  "losses": 1,
+  "players": [
+   "mem-w-p1",
+   "mem-w-p3"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
+  "region": null
+ },
+ "ind-w-p6|ind-w-p7": {
+  "rank": 90,
+  "wins": 5,
+  "losses": 1,
+  "players": [
+   "ind-w-p6",
+   "ind-w-p7"
+  ],
+  "listDate": "2026-11-24",
+  "listId": "2026-27_d1_women_doubles_p4_v1",
   "region": null
  }
 };
