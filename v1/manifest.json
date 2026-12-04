@@ -1,5 +1,5 @@
 {
- "version": "0de8819d79",
+ "version": "cbfb6c522e",
  "asOf": "2026-12-04",
  "files": {
   "proRankings.js": {
@@ -11,8 +11,8 @@
    "bytes": 419623
   },
   "upcoming.js": {
-   "hash": "54e5210bf4",
-   "bytes": 7714
+   "hash": "1f489814a8",
+   "bytes": 5078
   },
   "itaNational.js": {
    "hash": "1053914dc4",

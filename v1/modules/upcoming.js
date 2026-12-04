@@ -14,12 +14,12 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "fla-m-p10",
-  "name": "Andreas Timini",
-  "teamId": "fla-m",
+  "playerId": "pepp-m-p3",
+  "name": "Aleksa Pisaric",
+  "teamId": "pepp-m",
   "gender": "men",
-  "opponent": "Erik Schiessl",
-  "event": "M15 Tallahassee",
+  "opponent": "Jacob Brumm",
+  "event": "M15 San Diego",
   "date": "2026-12-04",
   "day": "today"
  },
@@ -34,91 +34,11 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "cal-m-p9",
-  "name": "Bernardo Munk Mesa",
-  "teamId": "cal-m",
-  "gender": "men",
-  "opponent": "Ignacio Parisca",
-  "event": "M15 Madrid",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
   "playerId": "clem-m-p9",
   "name": "Bruno Kuzuhara",
   "teamId": "clem-m",
   "gender": "men",
   "opponent": "Jamie Mackenzie",
-  "event": "M25 Port St. Lucie",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "msst-m-h4",
-  "name": "Carles Hernandez",
-  "teamId": "msst-m",
-  "gender": "men",
-  "opponent": "Pablo Perez Ramos",
-  "event": "M15 Madrid",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "unc-w-h8",
-  "name": "Carson Tanguilig",
-  "teamId": "unc-w",
-  "gender": "women",
-  "opponent": "Madison Sieg",
-  "event": "W35 Boca Raton",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "asu-w-h8",
-  "name": "Chelsea Fontenel",
-  "teamId": "asu-w",
-  "gender": "women",
-  "opponent": "Klara Blazkova",
-  "event": "W15 Lousada",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "bay-m-p9",
-  "name": "Erik Schiessl",
-  "teamId": "bay-m",
-  "gender": "men",
-  "opponent": "Andreas Timini",
-  "event": "M15 Tallahassee",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "corn-m-h11",
-  "name": "Evan Bynoe",
-  "teamId": "corn-m",
-  "gender": "men",
-  "opponent": "Ivan Gakhov",
-  "event": "M25 Port St. Lucie",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "rice-w-h2",
-  "name": "Federica Trevisan",
-  "teamId": "rice-w",
-  "gender": "women",
-  "opponent": "Sae Noguchi",
-  "event": "W15 Antalya",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "duke-m-h2",
-  "name": "Garrett Johns",
-  "teamId": "duke-m",
-  "gender": "men",
-  "opponent": "Tristan Mccormick",
   "event": "M25 Port St. Lucie",
   "date": "2026-12-04",
   "day": "today"
@@ -144,12 +64,12 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "tenn-m-h7",
-  "name": "Johannus Monday",
-  "teamId": "tenn-m",
+  "playerId": "bay-m-h14",
+  "name": "Jacob Brumm",
+  "teamId": "bay-m",
   "gender": "men",
-  "opponent": "Thomas Faurel",
-  "event": "Chisinau 2 Challenger",
+  "opponent": "Aleksa Pisaric",
+  "event": "M15 San Diego",
   "date": "2026-12-04",
   "day": "today"
  },
@@ -164,52 +84,12 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "tcu-m-h5",
-  "name": "Lui Maxted",
-  "teamId": "tcu-m",
+  "playerId": "pepp-m-p4",
+  "name": "Lasse Poertner",
+  "teamId": "pepp-m",
   "gender": "men",
-  "opponent": "Michael Vrbensky",
-  "event": "Trnava Challenger",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "fsu-m-fp23",
-  "name": "Luis Felipe Miguel",
-  "teamId": "fsu-m",
-  "gender": "men",
-  "opponent": "Seydina Andre",
-  "event": "M15 Tallahassee",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "ou-m-p6",
-  "name": "Luka Talan Lopatic",
-  "teamId": "ou-m",
-  "gender": "men",
-  "opponent": "Jack Loge",
-  "event": "Chisinau 2 Challenger",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "usc-w-h12",
-  "name": "Madison Sieg",
-  "teamId": "usc-w",
-  "gender": "women",
-  "opponent": "Carson Tanguilig",
-  "event": "W35 Boca Raton",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "clem-m-fp162",
-  "name": "Manuel Plunger",
-  "teamId": "clem-m",
-  "gender": "men",
-  "opponent": "Gonzalo Zeitune",
-  "event": "M15 Lima",
+  "opponent": "Andrew Johnson",
+  "event": "M15 San Diego",
   "date": "2026-12-04",
   "day": "today"
  },
@@ -224,124 +104,114 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "asu-m-p10",
-  "name": "Nikola Djosic",
-  "teamId": "asu-m",
+  "playerId": "ucf-m-p7",
+  "name": "Nicolas Oliveira",
+  "teamId": "ucf-m",
   "gender": "men",
-  "opponent": "Pranav Karthik",
-  "event": "M15 Gwalior",
+  "opponent": "Henrique Ortenblad Nogueira",
+  "event": "M25 Barueri",
   "date": "2026-12-04",
   "day": "today"
  },
  {
-  "playerId": "usc-m-h10",
-  "name": "Oscar Weightman",
-  "teamId": "usc-m",
+  "playerId": "uci-m-h7",
+  "name": "Noah Zamora",
+  "teamId": "uci-m",
   "gender": "men",
-  "opponent": "Nicholas Campbell",
-  "event": "M15 Heraklion",
+  "opponent": "Nav Dayal",
+  "event": "M15 San Diego",
   "date": "2026-12-04",
   "day": "today"
  },
  {
-  "playerId": "fla-m-p8",
-  "name": "Pablo Perez Ramos",
-  "teamId": "fla-m",
+  "playerId": "lsu-m-p1",
+  "name": "Olaf Pieczkowski",
+  "teamId": "lsu-m",
   "gender": "men",
-  "opponent": "Carles Hernandez",
-  "event": "M15 Madrid",
+  "opponent": "Henry Lieberman",
+  "event": "M15 San Diego",
   "date": "2026-12-04",
   "day": "today"
+ },
+ {
+  "playerId": "tamu-m-p4",
+  "name": "Theo Papamalamis",
+  "teamId": "tamu-m",
+  "gender": "men",
+  "opponent": "Tito Chavez",
+  "event": "M15 San Diego",
+  "date": "2026-12-04",
+  "day": "today"
+ },
+ {
+  "playerId": "wake-m-h17",
+  "name": "Ioannis Xilas",
+  "teamId": "wake-m",
+  "gender": "men",
+  "opponent": "Mees Rottgering",
+  "event": "Hersonissos 5 Challenger",
+  "date": "2026-12-05",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tcu-m-h5",
+  "name": "Lui Maxted",
+  "teamId": "tcu-m",
+  "gender": "men",
+  "opponent": "Robin Catry",
+  "event": "Trnava Challenger",
+  "date": "2026-12-05",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ou-m-p6",
+  "name": "Luka Talan Lopatic",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Kilian Feldbausch",
+  "event": "Chisinau 2 Challenger",
+  "date": "2026-12-05",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "wake-m-p5",
+  "name": "Mees Rottgering",
+  "teamId": "wake-m",
+  "gender": "men",
+  "opponent": "Ioannis Xilas",
+  "event": "Hersonissos 5 Challenger",
+  "date": "2026-12-05",
+  "day": "tomorrow"
  },
  {
   "playerId": "usc-m-h3",
   "name": "Peter Makk",
   "teamId": "usc-m",
   "gender": "men",
-  "opponent": "Adrian Oetzbach",
+  "opponent": "Filip Misolic",
   "event": "Soma Bay Challenger",
-  "date": "2026-12-04",
-  "day": "today"
+  "date": "2026-12-05",
+  "day": "tomorrow"
  },
  {
-  "playerId": "ncst-w-h11",
-  "name": "Priska Nugroho",
-  "teamId": "ncst-w",
-  "gender": "women",
-  "opponent": "Shruti Ahlawat",
-  "event": "W15 Gurugram",
-  "date": "2026-12-04",
-  "day": "today"
+  "playerId": "uga-m-h5",
+  "name": "Philip Henning",
+  "teamId": "uga-m",
+  "gender": "men",
+  "opponent": "Alejo Sanchez Quilez",
+  "event": "Hersonissos 5 Challenger",
+  "date": "2026-12-05",
+  "day": "tomorrow"
  },
  {
   "playerId": "ncst-m-h3",
   "name": "Robin Catry",
   "teamId": "ncst-m",
   "gender": "men",
-  "opponent": "Milos Karol",
+  "opponent": "Lui Maxted",
   "event": "Trnava Challenger",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "port-m-h5",
-  "name": "Sema Pankin",
-  "teamId": "port-m",
-  "gender": "men",
-  "opponent": "John Echeverria",
-  "event": "M25 Monastir",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "uga-p10",
-  "name": "Sofia Rojas",
-  "teamId": "uga-w",
-  "gender": "women",
-  "opponent": "Marta Soriano Santiago",
-  "event": "W15 Monastir",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "uga-m-h16",
-  "name": "Tristan McCormick",
-  "teamId": "uga-m",
-  "gender": "men",
-  "opponent": "Garrett Johns",
-  "event": "M25 Port St. Lucie",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "fsu-w-h5",
-  "name": "Victoria Allen",
-  "teamId": "fsu-w",
-  "gender": "women",
-  "opponent": "Martha Matoula",
-  "event": "W50 Heraklion",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "usf-m-n1",
-  "name": "Walid Ahouda",
-  "teamId": "usf-m",
-  "gender": "men",
-  "opponent": "Benjamin Thomas George",
-  "event": "M25 Punta Cana",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "utah-w-h8",
-  "name": "Yasmin Ezzat",
-  "teamId": "utah-w",
-  "gender": "women",
-  "opponent": "Sandra Samir",
-  "event": "W15 Sharm ElSheikh",
-  "date": "2026-12-04",
-  "day": "today"
+  "date": "2026-12-05",
+  "day": "tomorrow"
  }
 ];
 
