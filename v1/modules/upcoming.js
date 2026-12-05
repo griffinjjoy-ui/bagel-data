@@ -8,39 +8,79 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Agustin Cuellar",
   "teamId": "usf-m",
   "gender": "men",
-  "opponent": "Fantino Alberca De Las Casas",
+  "opponent": "Valentin Basel",
   "event": "M15 Santa Cruz",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "day": "today"
  },
  {
-  "playerId": "pepp-m-p3",
-  "name": "Aleksa Pisaric",
-  "teamId": "pepp-m",
-  "gender": "men",
-  "opponent": "Jacob Brumm",
-  "event": "M15 San Diego",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "uva-w-p11",
-  "name": "Annabelle Xu",
-  "teamId": "uva-w",
+  "playerId": "tamu-w-n8",
+  "name": "Arina Bulatova",
+  "teamId": "tamu-w",
   "gender": "women",
-  "opponent": "Yuliana Lizarazo",
-  "event": "W15 Lima",
-  "date": "2026-12-04",
+  "opponent": "Carson Tanguilig",
+  "event": "W35 Boca Raton",
+  "date": "2026-12-05",
   "day": "today"
  },
  {
-  "playerId": "clem-m-p9",
-  "name": "Bruno Kuzuhara",
-  "teamId": "clem-m",
+  "playerId": "cal-m-p9",
+  "name": "Bernardo Munk Mesa",
+  "teamId": "cal-m",
+  "gender": "men",
+  "opponent": "Alejandro Manzanera Pertusa",
+  "event": "M15 Madrid",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "msst-m-h4",
+  "name": "Carles Hernandez",
+  "teamId": "msst-m",
+  "gender": "men",
+  "opponent": "Valentin Gonzalez-Galino",
+  "event": "M15 Madrid",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "unc-w-h8",
+  "name": "Carson Tanguilig",
+  "teamId": "unc-w",
+  "gender": "women",
+  "opponent": "Arina Bulatova",
+  "event": "W35 Boca Raton",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "asu-w-h8",
+  "name": "Chelsea Fontenel",
+  "teamId": "asu-w",
+  "gender": "women",
+  "opponent": "Aleksandra Iankovskaia",
+  "event": "W15 Lousada",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "bay-m-p9",
+  "name": "Erik Schiessl",
+  "teamId": "bay-m",
+  "gender": "men",
+  "opponent": "Johan Oscar Lien",
+  "event": "M15 Tallahassee",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "duke-m-h2",
+  "name": "Garrett Johns",
+  "teamId": "duke-m",
   "gender": "men",
   "opponent": "Jamie Mackenzie",
   "event": "M25 Port St. Lucie",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "day": "today"
  },
  {
@@ -48,9 +88,9 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Henry Jefferson",
   "teamId": "fla-m",
   "gender": "men",
-  "opponent": "Kevin Edengren",
+  "opponent": "Seydina Andre",
   "event": "M15 Tallahassee",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "day": "today"
  },
  {
@@ -58,89 +98,9 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Ilinca Amariei",
   "teamId": "tamu-w",
   "gender": "women",
-  "opponent": "Barbara Gatica",
+  "opponent": "Arantxa Rus",
   "event": "W50 Punta Cana",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "bay-m-h14",
-  "name": "Jacob Brumm",
-  "teamId": "bay-m",
-  "gender": "men",
-  "opponent": "Aleksa Pisaric",
-  "event": "M15 San Diego",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "fla-m-p3",
-  "name": "Kevin Edengren",
-  "teamId": "fla-m",
-  "gender": "men",
-  "opponent": "Henry Jefferson",
-  "event": "M15 Tallahassee",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "pepp-m-p4",
-  "name": "Lasse Poertner",
-  "teamId": "pepp-m",
-  "gender": "men",
-  "opponent": "Andrew Johnson",
-  "event": "M15 San Diego",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "bay-m-h11",
-  "name": "Matias Soto",
-  "teamId": "bay-m",
-  "gender": "men",
-  "opponent": "Nicolas Kicker",
-  "event": "Temuco Challenger",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "ucf-m-p7",
-  "name": "Nicolas Oliveira",
-  "teamId": "ucf-m",
-  "gender": "men",
-  "opponent": "Henrique Ortenblad Nogueira",
-  "event": "M25 Barueri",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "uci-m-h7",
-  "name": "Noah Zamora",
-  "teamId": "uci-m",
-  "gender": "men",
-  "opponent": "Nav Dayal",
-  "event": "M15 San Diego",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "lsu-m-p1",
-  "name": "Olaf Pieczkowski",
-  "teamId": "lsu-m",
-  "gender": "men",
-  "opponent": "Henry Lieberman",
-  "event": "M15 San Diego",
-  "date": "2026-12-04",
-  "day": "today"
- },
- {
-  "playerId": "tamu-m-p4",
-  "name": "Theo Papamalamis",
-  "teamId": "tamu-m",
-  "gender": "men",
-  "opponent": "Tito Chavez",
-  "event": "M15 San Diego",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "day": "today"
  },
  {
@@ -151,7 +111,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Mees Rottgering",
   "event": "Hersonissos 5 Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "pepp-m-p4",
+  "name": "Lasse Poertner",
+  "teamId": "pepp-m",
+  "gender": "men",
+  "opponent": "Gianluca Brunkow",
+  "event": "M15 San Diego",
+  "date": "2026-12-05",
+  "day": "today"
  },
  {
   "playerId": "tcu-m-h5",
@@ -161,7 +131,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Robin Catry",
   "event": "Trnava Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ou-m-p6",
@@ -171,7 +141,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Kilian Feldbausch",
   "event": "Chisinau 2 Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "wake-m-p5",
@@ -181,7 +151,47 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Ioannis Xilas",
   "event": "Hersonissos 5 Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "tex-m-h2",
+  "name": "Micah Braswell",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Hugo Hashimoto",
+  "event": "M15 San Diego",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "ucf-m-p7",
+  "name": "Nicolas Oliveira",
+  "teamId": "ucf-m",
+  "gender": "men",
+  "opponent": "Joao Pedro Didoni Bonini",
+  "event": "M25 Barueri",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "tenn-m-n5",
+  "name": "Orel Kimhi",
+  "teamId": "tenn-m",
+  "gender": "men",
+  "opponent": "Amaury Raynel",
+  "event": "M15 Heraklion",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "usc-m-h10",
+  "name": "Oscar Weightman",
+  "teamId": "usc-m",
+  "gender": "men",
+  "opponent": "Maxence Bertimon",
+  "event": "M15 Heraklion",
+  "date": "2026-12-05",
+  "day": "today"
  },
  {
   "playerId": "usc-m-h3",
@@ -191,7 +201,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Filip Misolic",
   "event": "Soma Bay Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "uga-m-h5",
@@ -201,7 +211,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Alejo Sanchez Quilez",
   "event": "Hersonissos 5 Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "ncst-w-h11",
+  "name": "Priska Nugroho",
+  "teamId": "ncst-w",
+  "gender": "women",
+  "opponent": "Sonal Patil",
+  "event": "W15 Gurugram",
+  "date": "2026-12-05",
+  "day": "today"
  },
  {
   "playerId": "ncst-m-h3",
@@ -211,11 +231,31 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Lui Maxted",
   "event": "Trnava Challenger",
   "date": "2026-12-05",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "uga-p10",
+  "name": "Sofia Rojas",
+  "teamId": "uga-w",
+  "gender": "women",
+  "opponent": "Iva Marinkovic",
+  "event": "W15 Monastir",
+  "date": "2026-12-05",
+  "day": "today"
+ },
+ {
+  "playerId": "usf-m-n1",
+  "name": "Walid Ahouda",
+  "teamId": "usf-m",
+  "gender": "men",
+  "opponent": "Arthur Nagel",
+  "event": "M25 Punta Cana",
+  "date": "2026-12-05",
+  "day": "today"
  }
 ];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-04","2026-12-05"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-05","2026-12-06"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
