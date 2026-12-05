@@ -4,92 +4,12 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "usf-m-p3",
-  "name": "Agustin Cuellar",
-  "teamId": "usf-m",
-  "gender": "men",
-  "opponent": "Valentin Basel",
-  "event": "M15 Santa Cruz",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "tamu-w-n8",
-  "name": "Arina Bulatova",
-  "teamId": "tamu-w",
-  "gender": "women",
-  "opponent": "Carson Tanguilig",
-  "event": "W35 Boca Raton",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "cal-m-p9",
-  "name": "Bernardo Munk Mesa",
-  "teamId": "cal-m",
-  "gender": "men",
-  "opponent": "Alejandro Manzanera Pertusa",
-  "event": "M15 Madrid",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "msst-m-h4",
-  "name": "Carles Hernandez",
-  "teamId": "msst-m",
-  "gender": "men",
-  "opponent": "Valentin Gonzalez-Galino",
-  "event": "M15 Madrid",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "unc-w-h8",
-  "name": "Carson Tanguilig",
-  "teamId": "unc-w",
-  "gender": "women",
-  "opponent": "Arina Bulatova",
-  "event": "W35 Boca Raton",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "asu-w-h8",
-  "name": "Chelsea Fontenel",
-  "teamId": "asu-w",
-  "gender": "women",
-  "opponent": "Aleksandra Iankovskaia",
-  "event": "W15 Lousada",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "bay-m-p9",
-  "name": "Erik Schiessl",
-  "teamId": "bay-m",
-  "gender": "men",
-  "opponent": "Johan Oscar Lien",
-  "event": "M15 Tallahassee",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
   "playerId": "duke-m-h2",
   "name": "Garrett Johns",
   "teamId": "duke-m",
   "gender": "men",
   "opponent": "Jamie Mackenzie",
   "event": "M25 Port St. Lucie",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "fla-m-p5",
-  "name": "Henry Jefferson",
-  "teamId": "fla-m",
-  "gender": "men",
-  "opponent": "Seydina Andre",
-  "event": "M15 Tallahassee",
   "date": "2026-12-05",
   "day": "today"
  },
@@ -104,52 +24,12 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "wake-m-h17",
-  "name": "Ioannis Xilas",
-  "teamId": "wake-m",
-  "gender": "men",
-  "opponent": "Mees Rottgering",
-  "event": "Hersonissos 5 Challenger",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
   "playerId": "pepp-m-p4",
   "name": "Lasse Poertner",
   "teamId": "pepp-m",
   "gender": "men",
   "opponent": "Gianluca Brunkow",
   "event": "M15 San Diego",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "tcu-m-h5",
-  "name": "Lui Maxted",
-  "teamId": "tcu-m",
-  "gender": "men",
-  "opponent": "Robin Catry",
-  "event": "Trnava Challenger",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "ou-m-p6",
-  "name": "Luka Talan Lopatic",
-  "teamId": "ou-m",
-  "gender": "men",
-  "opponent": "Kilian Feldbausch",
-  "event": "Chisinau 2 Challenger",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "wake-m-p5",
-  "name": "Mees Rottgering",
-  "teamId": "wake-m",
-  "gender": "men",
-  "opponent": "Ioannis Xilas",
-  "event": "Hersonissos 5 Challenger",
   "date": "2026-12-05",
   "day": "today"
  },
@@ -174,84 +54,164 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "tenn-m-n5",
-  "name": "Orel Kimhi",
-  "teamId": "tenn-m",
+  "playerId": "temple-m-n1",
+  "name": "Adrien Ducruet",
+  "teamId": "temple-m",
   "gender": "men",
-  "opponent": "Amaury Raynel",
-  "event": "M15 Heraklion",
-  "date": "2026-12-05",
-  "day": "today"
+  "opponent": "Ali Habib",
+  "event": "Nonthaburi 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
  },
  {
-  "playerId": "usc-m-h10",
-  "name": "Oscar Weightman",
-  "teamId": "usc-m",
+  "playerId": "ark-m-h14",
+  "name": "Alexandre Reco",
+  "teamId": "ark-m",
   "gender": "men",
-  "opponent": "Maxence Bertimon",
-  "event": "M15 Heraklion",
-  "date": "2026-12-05",
-  "day": "today"
+  "opponent": "Oleksandr Ovcharenko",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
  },
  {
-  "playerId": "usc-m-h3",
-  "name": "Peter Makk",
-  "teamId": "usc-m",
+  "playerId": "aub-m-p1",
+  "name": "Billy Blaydes",
+  "teamId": "aub-m",
   "gender": "men",
-  "opponent": "Filip Misolic",
-  "event": "Soma Bay Challenger",
-  "date": "2026-12-05",
-  "day": "today"
+  "opponent": "Giulio Perego",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
  },
  {
-  "playerId": "uga-m-h5",
-  "name": "Philip Henning",
-  "teamId": "uga-m",
+  "playerId": "ark-m-p4",
+  "name": "Eric Padgham",
+  "teamId": "ark-m",
   "gender": "men",
-  "opponent": "Alejo Sanchez Quilez",
+  "opponent": "Tai Sach",
+  "event": "Nonthaburi 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "wake-m-h3",
+  "name": "Filippo Moroni",
+  "teamId": "wake-m",
+  "gender": "men",
+  "opponent": "Aidan Mchugh",
+  "event": "Trnava 2 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tamu-m-h6",
+  "name": "Giulio Perego",
+  "teamId": "tamu-m",
+  "gender": "men",
+  "opponent": "Billy Blaydes",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "usd-m-h3",
+  "name": "Iiro Vasa",
+  "teamId": "usd-m",
+  "gender": "men",
+  "opponent": "Mario Gonzalez Fernandez",
+  "event": "Trnava 2 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tex-m-p9",
+  "name": "Kalin Ivanovski",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Dominik Recek",
+  "event": "Trnava 2 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tcu-m-h5",
+  "name": "Lui Maxted",
+  "teamId": "tcu-m",
+  "gender": "men",
+  "opponent": "Gavin Young",
+  "event": "Trnava Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ou-m-p6",
+  "name": "Luka Talan Lopatic",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Thomas Faurel",
+  "event": "Chisinau 2 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ncst-m-fp370",
+  "name": "Martin Borisiouk",
+  "teamId": "ncst-m",
+  "gender": "men",
+  "opponent": "Michael Vrbensky",
+  "event": "Trnava 2 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "wake-m-p5",
+  "name": "Mees Rottgering",
+  "teamId": "wake-m",
+  "gender": "men",
+  "opponent": "Ryan Peniston",
   "event": "Hersonissos 5 Challenger",
-  "date": "2026-12-05",
-  "day": "today"
+  "date": "2026-12-06",
+  "day": "tomorrow"
  },
  {
   "playerId": "ncst-w-h11",
   "name": "Priska Nugroho",
   "teamId": "ncst-w",
   "gender": "women",
-  "opponent": "Sonal Patil",
+  "opponent": "Kamonwan Yodpetch",
   "event": "W15 Gurugram",
-  "date": "2026-12-05",
-  "day": "today"
+  "date": "2026-12-06",
+  "day": "tomorrow"
  },
  {
   "playerId": "ncst-m-h3",
   "name": "Robin Catry",
   "teamId": "ncst-m",
   "gender": "men",
-  "opponent": "Lui Maxted",
-  "event": "Trnava Challenger",
-  "date": "2026-12-05",
-  "day": "today"
+  "opponent": "Jelle Sels",
+  "event": "Trnava 2 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
  },
  {
-  "playerId": "uga-p10",
-  "name": "Sofia Rojas",
-  "teamId": "uga-w",
-  "gender": "women",
-  "opponent": "Iva Marinkovic",
-  "event": "W15 Monastir",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "usf-m-n1",
-  "name": "Walid Ahouda",
-  "teamId": "usf-m",
+  "playerId": "miss-m-p2",
+  "name": "Stefano D'Agostino",
+  "teamId": "miss-m",
   "gender": "men",
-  "opponent": "Arthur Nagel",
-  "event": "M25 Punta Cana",
-  "date": "2026-12-05",
-  "day": "today"
+  "opponent": "Louis Allen",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tenn-m-h11",
+  "name": "Younes Lalami",
+  "teamId": "tenn-m",
+  "gender": "men",
+  "opponent": "Grigory Shebekin",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-06",
+  "day": "tomorrow"
  }
 ];
 
