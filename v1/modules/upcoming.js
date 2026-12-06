@@ -4,66 +4,6 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "duke-m-h2",
-  "name": "Garrett Johns",
-  "teamId": "duke-m",
-  "gender": "men",
-  "opponent": "Jamie Mackenzie",
-  "event": "M25 Port St. Lucie",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "tamu-p3",
-  "name": "Ilinca Amariei",
-  "teamId": "tamu-w",
-  "gender": "women",
-  "opponent": "Arantxa Rus",
-  "event": "W50 Punta Cana",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "pepp-m-p4",
-  "name": "Lasse Poertner",
-  "teamId": "pepp-m",
-  "gender": "men",
-  "opponent": "Gianluca Brunkow",
-  "event": "M15 San Diego",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "tex-m-h2",
-  "name": "Micah Braswell",
-  "teamId": "tex-m",
-  "gender": "men",
-  "opponent": "Hugo Hashimoto",
-  "event": "M15 San Diego",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "ucf-m-p7",
-  "name": "Nicolas Oliveira",
-  "teamId": "ucf-m",
-  "gender": "men",
-  "opponent": "Joao Pedro Didoni Bonini",
-  "event": "M25 Barueri",
-  "date": "2026-12-05",
-  "day": "today"
- },
- {
-  "playerId": "temple-m-n1",
-  "name": "Adrien Ducruet",
-  "teamId": "temple-m",
-  "gender": "men",
-  "opponent": "Ali Habib",
-  "event": "Nonthaburi 3 Challenger",
-  "date": "2026-12-06",
-  "day": "tomorrow"
- },
- {
   "playerId": "ark-m-h14",
   "name": "Alexandre Reco",
   "teamId": "ark-m",
@@ -71,7 +11,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Oleksandr Ovcharenko",
   "event": "Monastir 3 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "aub-m-p1",
@@ -81,17 +21,67 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Giulio Perego",
   "event": "Monastir 3 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
-  "playerId": "ark-m-p4",
-  "name": "Eric Padgham",
-  "teamId": "ark-m",
+  "playerId": "msst-m-h4",
+  "name": "Carles Hernandez",
+  "teamId": "msst-m",
   "gender": "men",
-  "opponent": "Tai Sach",
-  "event": "Nonthaburi 3 Challenger",
+  "opponent": "Alejandro Manzanera Pertusa",
+  "event": "M15 Madrid",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "unc-w-h8",
+  "name": "Carson Tanguilig",
+  "teamId": "unc-w",
+  "gender": "women",
+  "opponent": "Victoria Hu",
+  "event": "W35 Boca Raton",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "asu-w-h8",
+  "name": "Chelsea Fontenel",
+  "teamId": "asu-w",
+  "gender": "women",
+  "opponent": "Eliz Maloney",
+  "event": "W15 Lousada",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "mem-m-h2",
+  "name": "Conor Gannon",
+  "teamId": "mem-m",
+  "gender": "men",
+  "opponent": "Joshua Charlton",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "bay-m-p9",
+  "name": "Erik Schiessl",
+  "teamId": "bay-m",
+  "gender": "men",
+  "opponent": "Seydina Andre",
+  "event": "M15 Tallahassee",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "tamu-m-h16",
+  "name": "Filip Pieczonka",
+  "teamId": "tamu-m",
+  "gender": "men",
+  "opponent": "John Hallquist Lithen",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "wake-m-h3",
@@ -101,7 +91,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Aidan Mchugh",
   "event": "Trnava 2 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "tamu-m-h6",
@@ -111,7 +101,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Billy Blaydes",
   "event": "Monastir 3 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "ill-m-h3",
+  "name": "Hunter Heck",
+  "teamId": "ill-m",
+  "gender": "men",
+  "opponent": "Ben Jones",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "usd-m-h3",
@@ -121,7 +121,37 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Mario Gonzalez Fernandez",
   "event": "Trnava 2 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "tamu-p3",
+  "name": "Ilinca Amariei",
+  "teamId": "tamu-w",
+  "gender": "women",
+  "opponent": "Nuria Brancaccio",
+  "event": "W50 Punta Cana",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "miss-m-h3",
+  "name": "John Hallquist Lithen",
+  "teamId": "miss-m",
+  "gender": "men",
+  "opponent": "Filip Pieczonka",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "ore-m-h2",
+  "name": "Joshua Charlton",
+  "teamId": "ore-m",
+  "gender": "men",
+  "opponent": "Conor Gannon",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "tex-m-p9",
@@ -131,7 +161,27 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Dominik Recek",
   "event": "Trnava 2 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "pepp-m-p4",
+  "name": "Lasse Poertner",
+  "teamId": "pepp-m",
+  "gender": "men",
+  "opponent": "Micah Braswell",
+  "event": "M15 San Diego",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "tcu-m-h2",
+  "name": "Luc Fomba",
+  "teamId": "tcu-m",
+  "gender": "men",
+  "opponent": "William Rejchtman Vinciguerra",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "tcu-m-h5",
@@ -141,7 +191,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Gavin Young",
   "event": "Trnava Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ou-m-p6",
@@ -151,7 +201,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Thomas Faurel",
   "event": "Chisinau 2 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ncst-m-fp370",
@@ -161,7 +211,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Michael Vrbensky",
   "event": "Trnava 2 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "wake-m-p5",
@@ -171,7 +221,27 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Ryan Peniston",
   "event": "Hersonissos 5 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "tex-m-h2",
+  "name": "Micah Braswell",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Lasse Poertner",
+  "event": "M15 San Diego",
+  "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "ucf-m-p7",
+  "name": "Nicolas Oliveira",
+  "teamId": "ucf-m",
+  "gender": "men",
+  "opponent": "Rafael Tosetto",
+  "event": "M25 Barueri",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "ncst-w-h11",
@@ -181,7 +251,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Kamonwan Yodpetch",
   "event": "W15 Gurugram",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ncst-m-h3",
@@ -191,7 +261,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Jelle Sels",
   "event": "Trnava 2 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "uga-p10",
+  "name": "Sofia Rojas",
+  "teamId": "uga-w",
+  "gender": "women",
+  "opponent": "Matilde Mariani",
+  "event": "W15 Monastir",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "miss-m-p2",
@@ -201,7 +281,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Louis Allen",
   "event": "Monastir 3 Challenger",
   "date": "2026-12-06",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "unc-m-h2",
+  "name": "Vladislav Melnic",
+  "teamId": "unc-m",
+  "gender": "men",
+  "opponent": "Arthur Cazaux",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-06",
+  "day": "today"
  },
  {
   "playerId": "tenn-m-h11",
@@ -211,11 +301,191 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Grigory Shebekin",
   "event": "Monastir 3 Challenger",
   "date": "2026-12-06",
+  "day": "today"
+ },
+ {
+  "playerId": "usf-m-p3",
+  "name": "Agustin Cuellar",
+  "teamId": "usf-m",
+  "gender": "men",
+  "opponent": "Lucas Andrade Da Silva",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "neb-m-h9",
+  "name": "Anton Shepp",
+  "teamId": "neb-m",
+  "gender": "men",
+  "opponent": "Carl Emil Overbeck",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "usd-m-h8",
+  "name": "August Holmgren",
+  "teamId": "usd-m",
+  "gender": "men",
+  "opponent": "Yanaki Milev",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "cal-m-h6",
+  "name": "Carl Emil Overbeck",
+  "teamId": "cal-m",
+  "gender": "men",
+  "opponent": "Anton Shepp",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "pepp-m-h1",
+  "name": "Daniel De Jonge",
+  "teamId": "pepp-m",
+  "gender": "men",
+  "opponent": "Oskar Brostrom Poulsen",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ttu-m-h2",
+  "name": "Franco Ribero",
+  "teamId": "ttu-m",
+  "gender": "men",
+  "opponent": "Vladyslav Orlov",
+  "event": "Rio De Janeiro Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "wake-m-h17",
+  "name": "Ioannis Xilas",
+  "teamId": "wake-m",
+  "gender": "men",
+  "opponent": "Juan Cruz Martin Manzano",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tenn-m-h7",
+  "name": "Johannus Monday",
+  "teamId": "tenn-m",
+  "gender": "men",
+  "opponent": "Michael Geerts",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ill-m-fp217",
+  "name": "Kenta Miyoshi",
+  "teamId": "ill-m",
+  "gender": "men",
+  "opponent": "Federico Arnaboldi",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "gt-m-h3",
+  "name": "Keshav Chopra",
+  "teamId": "gt-m",
+  "gender": "men",
+  "opponent": "Boris Arias",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "fla-m-p1",
+  "name": "Lorenzo Claverie",
+  "teamId": "fla-m",
+  "gender": "men",
+  "opponent": "Nicolas Jarry",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "sc-m-p1",
+  "name": "Lucas Andrade da Silva",
+  "teamId": "sc-m",
+  "gender": "men",
+  "opponent": "Agustin Eduardo Cuellar Lorberg",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ou-m-n4",
+  "name": "Luciano Emanuel Ambrogi",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Juan Alejandro Hernandez",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ou-m-p1",
+  "name": "Luis Alvarez",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Radu David Turcanu",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ttu-m-h1",
+  "name": "Olle Wallin",
+  "teamId": "ttu-m",
+  "gender": "men",
+  "opponent": "Elmer Moller",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "bay-m-h7",
+  "name": "Oskar Brostrom Poulsen",
+  "teamId": "bay-m",
+  "gender": "men",
+  "opponent": "Daniel De Jonge",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "prin-m-p3",
+  "name": "Paul Inchauspe",
+  "teamId": "prin-m",
+  "gender": "men",
+  "opponent": "Thomas Faurel",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-07",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "port-m-h5",
+  "name": "Sema Pankin",
+  "teamId": "port-m",
+  "gender": "men",
+  "opponent": "Petr Bar Biryukov",
+  "event": "Monastir 3 Challenger",
+  "date": "2026-12-07",
   "day": "tomorrow"
  }
 ];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-05","2026-12-06"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-06","2026-12-07"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
