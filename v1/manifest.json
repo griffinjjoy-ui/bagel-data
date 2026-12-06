@@ -1,6 +1,6 @@
 {
- "version": "4097f386a0",
- "asOf": "2026-12-05",
+ "version": "a17262b75c",
+ "asOf": "2026-12-06",
  "files": {
   "proRankings.js": {
    "hash": "3f99ca6346",
@@ -19,8 +19,8 @@
    "bytes": 13090
   },
   "itaDraws.js": {
-   "hash": "79331be606",
-   "bytes": 50820
+   "hash": "9eeae9970e",
+   "bytes": 521
   },
   "collegeRanks.js": {
    "hash": "6e8a9ca840",
@@ -51,7 +51,7 @@
    "bytes": 119617
   },
   "itaTournaments.js": {
-   "hash": "dd8944fde4",
+   "hash": "addc7813a8",
    "bytes": 4022687
   },
   "rankHistory.js": {
