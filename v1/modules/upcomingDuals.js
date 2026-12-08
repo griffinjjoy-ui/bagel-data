@@ -651,6 +651,63 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "94AC5C82-E1E7-4B37-85E0-41DD13D9590B",
+  "date": "2027-01-16",
+  "dateTime": "2027-01-16T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "rice-w",
+   "name": "Rice University",
+   "side": 2
+  }
+ },
+ {
+  "id": "C20722CF-5DF5-43F1-9A69-F4DBC225CB73",
+  "date": "2027-01-16",
+  "dateTime": "2027-01-16T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "U.S. Naval Academy",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "temple-w",
+   "name": "Temple University",
+   "side": 2
+  }
+ },
+ {
+  "id": "AEB76F42-06EF-4DC6-8410-672C898ECF80",
+  "date": "2027-01-16",
+  "dateTime": "2027-01-16T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Youngstown State Univ.",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "psu-m",
+   "name": "Penn State University",
+   "side": 2
+  }
+ },
+ {
   "id": "8CC81D84-9A91-4608-8F80-FBE4B05E93F0",
   "date": "2027-01-16",
   "dateTime": "2027-01-16T22:00:00.000Z",
@@ -1141,6 +1198,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Morgan State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "40A0344E-2A73-40A6-8DC8-03048771A5EC",
+  "date": "2027-01-18",
+  "dateTime": "2027-01-18T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "lmu-w",
+   "name": "Loyola Marymount University",
    "side": 2
   }
  },
@@ -3615,6 +3691,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "E294B393-874B-429E-89A3-31DA2B1EF667",
+  "date": "2027-01-30",
+  "dateTime": "2027-01-30T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Cleveland State University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "corn-w",
+   "name": "Cornell University",
+   "side": 2
+  }
+ },
+ {
   "id": "BF22DED4-9331-4662-9D7A-496B81DD9CCF",
   "date": "2027-01-30",
   "dateTime": "2027-01-30T18:00:00.000Z",
@@ -5021,25 +5116,6 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
-  "id": "D43C952F-7213-4914-936C-E6F4CF7BB6AD",
-  "date": "2027-02-07",
-  "dateTime": "2027-02-07T05:00:00.000Z",
-  "gender": "men",
-  "isConferenceMatch": false,
-  "home": 2,
-  "neutral": false,
-  "t1": {
-   "teamId": "fla-m",
-   "name": "University of Florida",
-   "side": 1
-  },
-  "t2": {
-   "teamId": "tcu-m",
-   "name": "Texas Christian University",
-   "side": 2
-  }
- },
- {
   "id": "AC0472C2-5412-4071-AE04-DBED8D2A45B0",
   "date": "2027-02-07",
   "dateTime": "2027-02-07T06:00:00.000Z",
@@ -6180,6 +6256,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "4A11240D-6EC2-47F2-868E-B887E4315867",
+  "date": "2027-02-14",
+  "dateTime": "2027-02-14T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "pac-w",
+   "name": "University Of The Pacific",
+   "side": 2
+  }
+ },
+ {
   "id": "5E3FFE76-DC33-4296-9B99-33A3B8949143",
   "date": "2027-02-14",
   "dateTime": "2027-02-14T19:00:00.000Z",
@@ -6366,6 +6461,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "stan-w",
    "name": "Stanford University",
+   "side": 2
+  }
+ },
+ {
+  "id": "5F3C1AA6-B589-42A4-802B-9FF8993E2E1E",
+  "date": "2027-02-19",
+  "dateTime": "2027-02-19T05:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "isu-w",
+   "name": "Iowa State University",
    "side": 2
   }
  },
@@ -9049,6 +9163,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "E8A1E153-1277-481B-A2F5-6BB1A848406B",
+  "date": "2027-03-07",
+  "dateTime": "2027-03-07T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "csun-w",
+   "name": "California State University, Northridge",
+   "side": 2
+  }
+ },
+ {
   "id": "2835F889-4AE3-4D6F-94A5-C4E11513B72E",
   "date": "2027-03-07",
   "dateTime": "2027-03-07T20:00:00.000Z",
@@ -9254,6 +9387,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "tcu-w",
    "name": "Texas Christian University",
+   "side": 2
+  }
+ },
+ {
+  "id": "465917A7-80FE-45E4-9921-E64F163583DC",
+  "date": "2027-03-11",
+  "dateTime": "2027-03-11T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "mem-w",
+   "name": "University Of Memphis",
    "side": 2
   }
  },
@@ -9714,6 +9866,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "6785C666-D89E-4067-95B6-C035B216DC44",
+  "date": "2027-03-13",
+  "dateTime": "2027-03-13T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Connecticut",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "brown-w",
+   "name": "Brown University",
+   "side": 2
+  }
+ },
+ {
   "id": "24CDC629-8343-49E4-A79A-F7D81E93C086",
   "date": "2027-03-13",
   "dateTime": "2027-03-13T23:00:00.000Z",
@@ -10052,6 +10223,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wake-m",
    "name": "Wake Forest University",
+   "side": 2
+  }
+ },
+ {
+  "id": "0613F853-73CD-4E2F-A631-C2EB22838C73",
+  "date": "2027-03-14",
+  "dateTime": "2027-03-14T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "fla-m",
+   "name": "University of Florida",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "utsa-m",
+   "name": "Univ. Of Texas, San Antonio",
    "side": 2
   }
  },
@@ -11325,6 +11515,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "okst-m",
    "name": "Oklahoma State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "F1C3C4FB-A647-4115-868F-7A1858615801",
+  "date": "2027-03-25",
+  "dateTime": "2027-03-25T10:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "haw-w",
+   "name": "University Of Hawaii",
    "side": 2
   }
  },
@@ -14023,6 +14232,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "clt-w",
    "name": "UNC Charlotte",
+   "side": 2
+  }
+ },
+ {
+  "id": "F44341D8-C44E-44AD-8580-D01264984C56",
+  "date": "2027-04-11",
+  "dateTime": "2027-04-11T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Nevada, Las Vegas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucd-w",
+   "name": "Univ. Of California, Davis",
    "side": 2
   }
  },
