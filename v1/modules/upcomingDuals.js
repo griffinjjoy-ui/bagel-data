@@ -3919,6 +3919,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "1C4BB19B-2110-4877-AB14-D884E13B07C7",
+  "date": "2027-01-30",
+  "dateTime": "2027-01-30T15:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Old Dominion University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "fsu-w",
+   "name": "Florida State University",
+   "side": 2
+  }
+ },
+ {
   "id": "3CF30151-67B8-43D4-BEBB-D69EBD8BE940",
   "date": "2027-01-30",
   "dateTime": "2027-01-30T16:00:00.000Z",
@@ -5097,6 +5116,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "F4F090DD-59C5-4A13-B95B-8D13AFFE344A",
+  "date": "2027-02-05",
+  "dateTime": "2027-02-05T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Old Dominion University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ku-w",
+   "name": "University Of Kansas",
+   "side": 2
+  }
+ },
+ {
   "id": "CBD4993A-E3BC-4472-8A02-F11424306F31",
   "date": "2027-02-05",
   "dateTime": "2027-02-05T23:00:00.000Z",
@@ -5663,6 +5701,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wake-w",
    "name": "Wake Forest University",
+   "side": 2
+  }
+ },
+ {
+  "id": "DD78282C-643C-48AD-918E-D8418A4DB4AB",
+  "date": "2027-02-07",
+  "dateTime": "2027-02-07T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Old Dominion University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "umd-w",
+   "name": "University Of Maryland/College Park",
    "side": 2
   }
  },
@@ -11557,6 +11614,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "956F64C8-CB23-4493-9048-DA50376F462B",
+  "date": "2027-03-18",
+  "dateTime": "2027-03-18T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Old Dominion University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "miami-w",
+   "name": "University Of Miami",
+   "side": 2
+  }
+ },
+ {
   "id": "8F1730FC-AE45-4E54-ABB1-92DADE4995B3",
   "date": "2027-03-18",
   "dateTime": "2027-03-18T21:30:00.000Z",
@@ -15809,6 +15885,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Northern Illinois Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "D8D89105-F2B8-432D-93CC-FA0EB108AC83",
+  "date": "2027-04-11",
+  "dateTime": "2027-04-11T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Univ. Of Texas, Dallas",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "smu-m",
+   "name": "Southern Methodist Univ.",
    "side": 2
   }
  },

@@ -1,5 +1,5 @@
 {
- "version": "162b26c6fd",
+ "version": "b64f60da96",
  "asOf": "2026-12-11",
  "files": {
   "proRankings.js": {
@@ -11,8 +11,8 @@
    "bytes": 419623
   },
   "upcoming.js": {
-   "hash": "6e8389c083",
-   "bytes": 6450
+   "hash": "70f1488820",
+   "bytes": 6376
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -31,8 +31,8 @@
    "bytes": 75762
   },
   "upcomingDuals.js": {
-   "hash": "2db76cf86c",
-   "bytes": 333467
+   "hash": "718b56f969",
+   "bytes": 335357
   },
   "collegeTournaments.js": {
    "hash": "f99c6d8018",
@@ -63,8 +63,8 @@
    "bytes": 386104
   },
   "recentProEvents.js": {
-   "hash": "f22ecea469",
-   "bytes": 24059
+   "hash": "599dedf0db",
+   "bytes": 21619
   }
  }
 }
