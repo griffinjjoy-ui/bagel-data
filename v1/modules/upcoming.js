@@ -4,264 +4,144 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
+  "playerId": "ucf-m-h5",
+  "name": "Alan Rubio",
+  "teamId": "ucf-m",
+  "gender": "men",
+  "opponent": "Olaf Pieczkowski",
+  "event": "M15 San Diego",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "uva-w-p11",
+  "name": "Annabelle Xu",
+  "teamId": "uva-w",
+  "gender": "women",
+  "opponent": "Bianca Jolie Fernandez",
+  "event": "W15 Lima",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "ucla-w-p1",
+  "name": "Bianca Fernandez",
+  "teamId": "ucla-w",
+  "gender": "women",
+  "opponent": "Annabelle Xu",
+  "event": "W15 Lima",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "duke-m-h2",
+  "name": "Garrett Johns",
+  "teamId": "duke-m",
+  "gender": "men",
+  "opponent": "Maximilian Figl",
+  "event": "M25 Punta Cana",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "uk-m-p5",
+  "name": "Jack Loutit",
+  "teamId": "uk-m",
+  "gender": "men",
+  "opponent": "Oscar Brown",
+  "event": "M15 Hamilton",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "tex-m-h2",
+  "name": "Micah Braswell",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Emon Van Loben Sels",
+  "event": "M15 San Diego",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "usd-m-p6",
+  "name": "Neo Niedner",
+  "teamId": "usd-m",
+  "gender": "men",
+  "opponent": "Manvydas Balciunas",
+  "event": "M15 San Diego",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "uci-m-h7",
+  "name": "Noah Zamora",
+  "teamId": "uci-m",
+  "gender": "men",
+  "opponent": "Carel Aubriel Ngounoue",
+  "event": "M15 San Diego",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "lsu-m-p1",
+  "name": "Olaf Pieczkowski",
+  "teamId": "lsu-m",
+  "gender": "men",
+  "opponent": "Alan Fernando Rubio Fierros",
+  "event": "M15 San Diego",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
+  "playerId": "unc-m-h9",
+  "name": "Ryan Seggerman",
+  "teamId": "unc-m",
+  "gender": "men",
+  "opponent": "Hugo Hashimoto",
+  "event": "M15 San Diego",
+  "date": "2026-12-10",
+  "day": "today"
+ },
+ {
   "playerId": "temple-m-n1",
   "name": "Adrien Ducruet",
   "teamId": "temple-m",
   "gender": "men",
-  "opponent": "Marat Sharipov (RUS)",
+  "opponent": "Max Purcell",
   "event": "Nonthaburi 3 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
+  "date": "2026-12-11",
+  "day": "tomorrow"
  },
  {
-  "playerId": "fla-w-n2",
-  "name": "Allegra Korpanec Davies",
-  "teamId": "fla-w",
+  "playerId": "aub-p3",
+  "name": "Aishi Das",
+  "teamId": "aub-w",
   "gender": "women",
-  "opponent": "Lan Mi",
-  "event": "W35 Weston",
-  "date": "2026-12-10",
-  "day": "today"
+  "opponent": "Amy Stevens",
+  "event": "W15 Hamilton",
+  "date": "2026-12-11",
+  "day": "tomorrow"
  },
  {
-  "playerId": "usd-m-h8",
-  "name": "August Holmgren",
-  "teamId": "usd-m",
-  "gender": "men",
-  "opponent": "Johannus Monday",
-  "event": "Copenhagen Challenger",
-  "date": "2026-12-10",
-  "day": "today"
+  "playerId": "van-w-h3",
+  "name": "Amy Stevens",
+  "teamId": "van-w",
+  "gender": "women",
+  "opponent": "Aishi Das",
+  "event": "W15 Hamilton",
+  "date": "2026-12-11",
+  "day": "tomorrow"
  },
  {
   "playerId": "wash-m-h7",
   "name": "Cesar Bouchelaghem",
   "teamId": "wash-m",
   "gender": "men",
-  "opponent": "Ammar Elamin",
+  "opponent": "Mohamed Nazim Makhlouf",
   "event": "M15 Monastir",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "rice-w-h2",
-  "name": "Federica Trevisan",
-  "teamId": "rice-w",
-  "gender": "women",
-  "opponent": "Emily Victoria Eigelsbach",
-  "event": "W15 Antalya",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "tamu-m-h16",
-  "name": "Filip Pieczonka",
-  "teamId": "tamu-m",
-  "gender": "men",
-  "opponent": "Elmer Moller",
-  "event": "Copenhagen Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "msst-m-h9",
-  "name": "Florian Broska",
-  "teamId": "msst-m",
-  "gender": "men",
-  "opponent": "Gilles Arnaud Bailly",
-  "event": "Monastir 3 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "tenn-m-h7",
-  "name": "Johannus Monday",
-  "teamId": "tenn-m",
-  "gender": "men",
-  "opponent": "August Holmgren",
-  "event": "Copenhagen Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "miss-m-p6",
-  "name": "Kai Milburn",
-  "teamId": "miss-m",
-  "gender": "men",
-  "opponent": "Nikolas Baker",
-  "event": "M15 Hamilton",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "ill-m-fp217",
-  "name": "Kenta Miyoshi",
-  "teamId": "ill-m",
-  "gender": "men",
-  "opponent": "Rares Teodor Pieleanu",
-  "event": "Copenhagen Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "gt-m-h3",
-  "name": "Keshav Chopra",
-  "teamId": "gt-m",
-  "gender": "men",
-  "opponent": "Luciano Emanuel Ambrogi",
-  "event": "La Paz 1 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "corn-w-h13",
-  "name": "Lan Mi",
-  "teamId": "corn-w",
-  "gender": "women",
-  "opponent": "Allegra Korpanec Davies",
-  "event": "W35 Weston",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "ou-m-n4",
-  "name": "Luciano Emanuel Ambrogi",
-  "teamId": "ou-m",
-  "gender": "men",
-  "opponent": "Keshav Chopra",
-  "event": "La Paz 1 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "tcu-m-h5",
-  "name": "Lui Maxted",
-  "teamId": "tcu-m",
-  "gender": "men",
-  "opponent": "Martin Borisiouk",
-  "event": "Trnava 2 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "ncst-m-fp370",
-  "name": "Martin Borisiouk",
-  "teamId": "ncst-m",
-  "gender": "men",
-  "opponent": "Lui Maxted",
-  "event": "Trnava 2 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "asu-m-p3",
-  "name": "Niels Villard",
-  "teamId": "asu-m",
-  "gender": "men",
-  "opponent": "Mohammad Alkotop",
-  "event": "M25 Islamabad",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "mich-m-h4",
-  "name": "Nino Ehrenschneider",
-  "teamId": "mich-m",
-  "gender": "men",
-  "opponent": "Max Wiskandt",
-  "event": "Trnava 2 Challenger",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "sc-w-n3",
-  "name": "Pietra Rivoli",
-  "teamId": "sc-w",
-  "gender": "women",
-  "opponent": "Mariana Soares",
-  "event": "W15 Mogi das Cruzes",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "penn-w-h1",
-  "name": "Sabine Rutlauka",
-  "teamId": "penn-w",
-  "gender": "women",
-  "opponent": "Laima Vladson",
-  "event": "W35 Sharm ElSheikh",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "uga-m-p3",
-  "name": "Santiago Giamichelle",
-  "teamId": "uga-m",
-  "gender": "men",
-  "opponent": "Ivan Dreycopp",
-  "event": "M15 Santiago",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "asu-m-fp38",
-  "name": "Shu Matsuoka",
-  "teamId": "asu-m",
-  "gender": "men",
-  "opponent": "Alexander Chang",
-  "event": "M25 Singapore",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "uga-p10",
-  "name": "Sofia Rojas",
-  "teamId": "uga-w",
-  "gender": "women",
-  "opponent": "Cindy Langlais",
-  "event": "W15 Monastir",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
-  "gender": "women",
-  "opponent": "Sera Nishimoto",
-  "event": "W15 Hua Hin",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "okst-m-h4",
-  "name": "Tyler Zink",
-  "teamId": "okst-m",
-  "gender": "men",
-  "opponent": "Leyton Rivera",
-  "event": "M25 Punta Cana",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "usf-m-n1",
-  "name": "Walid Ahouda",
-  "teamId": "usf-m",
-  "gender": "men",
-  "opponent": "Alexander Weis",
-  "event": "M25 Punta Cana",
-  "date": "2026-12-10",
-  "day": "today"
- },
- {
-  "playerId": "aub-p1",
-  "name": "Yara Bartashevich",
-  "teamId": "aub-w",
-  "gender": "women",
-  "opponent": "Aurora Zantedeschi",
-  "event": "W50 Punta Cana",
-  "date": "2026-12-10",
-  "day": "today"
+  "date": "2026-12-11",
+  "day": "tomorrow"
  },
  {
   "playerId": "pepp-m-h1",
@@ -269,6 +149,36 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "teamId": "pepp-m",
   "gender": "men",
   "opponent": "Buvaysar Gadamauri",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "rice-w-h2",
+  "name": "Federica Trevisan",
+  "teamId": "rice-w",
+  "gender": "women",
+  "opponent": "Diana-Ioana Simionescu",
+  "event": "W15 Antalya",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tenn-m-h7",
+  "name": "Johannus Monday",
+  "teamId": "tenn-m",
+  "gender": "men",
+  "opponent": "Kenta Miyoshi",
+  "event": "Copenhagen Challenger",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ill-m-fp217",
+  "name": "Kenta Miyoshi",
+  "teamId": "ill-m",
+  "gender": "men",
+  "opponent": "Johannus Monday",
   "event": "Copenhagen Challenger",
   "date": "2026-12-11",
   "day": "tomorrow"
@@ -284,12 +194,62 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "tomorrow"
  },
  {
+  "playerId": "ou-m-n4",
+  "name": "Luciano Emanuel Ambrogi",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Felipe De Dios",
+  "event": "La Paz 1 Challenger",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tcu-m-h5",
+  "name": "Lui Maxted",
+  "teamId": "tcu-m",
+  "gender": "men",
+  "opponent": "Lukas Pokorny",
+  "event": "Trnava 2 Challenger",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
   "playerId": "ou-m-p1",
   "name": "Luis Alvarez",
   "teamId": "ou-m",
   "gender": "men",
   "opponent": "Franco Agamenone",
   "event": "La Paz 1 Challenger",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "asu-m-p3",
+  "name": "Niels Villard",
+  "teamId": "asu-m",
+  "gender": "men",
+  "opponent": "Mohammad Alkotop",
+  "event": "M25 Islamabad",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "asu-m-fp38",
+  "name": "Shu Matsuoka",
+  "teamId": "asu-m",
+  "gender": "men",
+  "opponent": "Arthur Weber",
+  "event": "M25 Singapore",
+  "date": "2026-12-11",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "isu-w-h3",
+  "name": "Thasaporn Naklo",
+  "teamId": "isu-w",
+  "gender": "women",
+  "opponent": "Fang An Lin",
+  "event": "W15 Hua Hin",
   "date": "2026-12-11",
   "day": "tomorrow"
  }
