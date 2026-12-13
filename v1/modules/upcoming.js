@@ -4,13 +4,13 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "lsu-w-n2",
-  "name": "Aya El Aouni",
-  "teamId": "lsu-w",
-  "gender": "women",
-  "opponent": "Marie Vogt",
-  "event": "W15 Lima",
-  "date": "2026-12-12",
+  "playerId": "temple-m-n1",
+  "name": "Adrien Ducruet",
+  "teamId": "temple-m",
+  "gender": "men",
+  "opponent": "Tri Srisen",
+  "event": "Nonthaburi 4 Challenger",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
@@ -18,29 +18,49 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Cesar Bouchelaghem",
   "teamId": "wash-m",
   "gender": "men",
-  "opponent": "Nicolas Tepmahc",
+  "opponent": "Aljaz Jeran",
   "event": "M15 Monastir",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
-  "playerId": "lsu-m-p4",
-  "name": "Enzo Kohlmann De Freitas",
-  "teamId": "lsu-m",
-  "gender": "men",
-  "opponent": "Noah Lopez",
-  "event": "M15 Lima",
-  "date": "2026-12-12",
-  "day": "today"
- },
- {
-  "playerId": "rice-w-h2",
-  "name": "Federica Trevisan",
-  "teamId": "rice-w",
+  "playerId": "csuf-w-p5",
+  "name": "Chloe Schwarz",
+  "teamId": "csuf-w",
   "gender": "women",
-  "opponent": "Maria Sara Popa",
-  "event": "W15 Antalya",
-  "date": "2026-12-12",
+  "opponent": "Naomi Mckenzie",
+  "event": "W50 Tauranga",
+  "date": "2026-12-13",
+  "day": "today"
+ },
+ {
+  "playerId": "tamu-m-h6",
+  "name": "Giulio Perego",
+  "teamId": "tamu-m",
+  "gender": "men",
+  "opponent": "Cem Ilkel",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-13",
+  "day": "today"
+ },
+ {
+  "playerId": "uci-m-p9",
+  "name": "Hiroki Sakagawa",
+  "teamId": "uci-m",
+  "gender": "men",
+  "opponent": "Kamonpanyakorn Thadpong",
+  "event": "M15 Singapore",
+  "date": "2026-12-13",
+  "day": "today"
+ },
+ {
+  "playerId": "ill-m-h3",
+  "name": "Hunter Heck",
+  "teamId": "ill-m",
+  "gender": "men",
+  "opponent": "Martin Borisiouk",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
@@ -48,9 +68,9 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Johannus Monday",
   "teamId": "tenn-m",
   "gender": "men",
-  "opponent": "Daniel Rincon",
+  "opponent": "Arthur Cazaux",
   "event": "Copenhagen Challenger",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
@@ -58,19 +78,9 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Lucas Andrade da Silva",
   "teamId": "sc-m",
   "gender": "men",
-  "opponent": "Luciano Emanuel Ambrogi",
+  "opponent": "Luis Carlos Alvarez Valdes",
   "event": "La Paz 1 Challenger",
-  "date": "2026-12-12",
-  "day": "today"
- },
- {
-  "playerId": "ou-m-n4",
-  "name": "Luciano Emanuel Ambrogi",
-  "teamId": "ou-m",
-  "gender": "men",
-  "opponent": "Lucas Andrade Da Silva",
-  "event": "La Paz 1 Challenger",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
@@ -78,9 +88,9 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Lui Maxted",
   "teamId": "tcu-m",
   "gender": "men",
-  "opponent": "Max Wiskandt",
+  "opponent": "Milos Karol",
   "event": "Trnava 2 Challenger",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
@@ -88,60 +98,80 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Luis Alvarez",
   "teamId": "ou-m",
   "gender": "men",
-  "opponent": "Mateus Alves",
+  "opponent": "Lucas Andrade Da Silva",
   "event": "La Paz 1 Challenger",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
-  "playerId": "uci-m-h7",
-  "name": "Noah Zamora",
-  "teamId": "uci-m",
+  "playerId": "ncst-m-fp370",
+  "name": "Martin Borisiouk",
+  "teamId": "ncst-m",
   "gender": "men",
-  "opponent": "Olaf Pieczkowski",
-  "event": "M15 San Diego",
-  "date": "2026-12-12",
+  "opponent": "Hunter Heck",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
-  "playerId": "lsu-m-p1",
-  "name": "Olaf Pieczkowski",
-  "teamId": "lsu-m",
+  "playerId": "port-m-p4",
+  "name": "Nikola Keremedchiev",
+  "teamId": "port-m",
   "gender": "men",
-  "opponent": "Noah Zamora",
-  "event": "M15 San Diego",
-  "date": "2026-12-12",
+  "opponent": "Karl Lee",
+  "event": "M15 Singapore",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
-  "playerId": "sc-w-n3",
-  "name": "Pietra Rivoli",
-  "teamId": "sc-w",
-  "gender": "women",
-  "opponent": "Miriana Tona",
-  "event": "W15 Mogi das Cruzes",
-  "date": "2026-12-12",
-  "day": "today"
- },
- {
-  "playerId": "unc-m-h9",
-  "name": "Ryan Seggerman",
-  "teamId": "unc-m",
+  "playerId": "tamu-m-p4",
+  "name": "Theo Papamalamis",
+  "teamId": "tamu-m",
   "gender": "men",
-  "opponent": "Manvydas Balciunas",
-  "event": "M15 San Diego",
-  "date": "2026-12-12",
+  "opponent": "Arthur Bouquier",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-13",
   "day": "today"
  },
  {
-  "playerId": "aub-p1",
-  "name": "Yara Bartashevich",
-  "teamId": "aub-w",
-  "gender": "women",
-  "opponent": "Nuria Brancaccio",
-  "event": "W50 Punta Cana",
-  "date": "2026-12-12",
-  "day": "today"
+  "playerId": "uk-m-ita-p5",
+  "name": "Antoine Ghibaudo",
+  "teamId": "uk-m",
+  "gender": "men",
+  "opponent": "Vadym Ursu",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-14",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "tex-m-n1",
+  "name": "Gabriel Debru",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Francesco Forti",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-14",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "ill-m-fp217",
+  "name": "Kenta Miyoshi",
+  "teamId": "ill-m",
+  "gender": "men",
+  "opponent": "Stefano Travaglia",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-14",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "uk-m-h10",
+  "name": "Millen Hurrion",
+  "teamId": "uk-m",
+  "gender": "men",
+  "opponent": "Matisse Bobichon",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-14",
+  "day": "tomorrow"
  }
 ];
 
@@ -151,7 +181,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-12","2026-12-13"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-13","2026-12-14"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
