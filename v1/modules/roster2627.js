@@ -4,7 +4,7 @@
 const __r = globalThis.__BAGEL_REMOTE__?.["roster2627"];
 export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.refresh2627NewPlayers ?? __r?.refresh2627NewPlayers ?? [
   {"id":"ala-w-n1","teamId":"ala-w","name":"Korina Roso","classYear":"Junior","hometown":"Osijek, Croatia","nationality":"Croatia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333475/korina-roso"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ariz-m-n1","teamId":"ariz-m","name":"Tristan Berard","classYear":"Junior","hometown":null,"nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":1560,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/tristan-berard/b0v9/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ariz-m-n1","teamId":"ariz-m","name":"Tristan Berard","classYear":"Junior","hometown":null,"nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":1557,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/tristan-berard/b0v9/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ariz-m-n2","teamId":"ariz-m","name":"Sander Juuhl Sivertsen","classYear":null,"hometown":null,"nationality":"Norway","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ariz-w-n1","teamId":"ariz-w","name":"Sara Mlenska","classYear":null,"hometown":null,"nationality":"Czech Republic","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ariz-w-n2","teamId":"ariz-w","name":"Sophia Christodoulou","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -16,36 +16,36 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"ark-w-n3","teamId":"ark-w","name":"Daria Koreshkova","classYear":null,"hometown":null,"nationality":"Russia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"aub-m-n1","teamId":"aub-m","name":"Tyler Bowers","classYear":"Senior","hometown":"Alpharetta, Ga.","nationality":"USA","collegeRank":null,"atpCareerHigh":1489,"atpCareerHighDate":"2025-07-28","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"aub-m-n3","teamId":"aub-m","name":"Duje Markovina","classYear":null,"hometown":"Brisbane, Australia","nationality":"Australia","collegeRank":null,"atpCareerHigh":986,"atpCareerHighDate":"2026-10-19","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"aub-m-n4","teamId":"aub-m","name":"Patrik Munkhammar","classYear":null,"hometown":"Stockholm, Sweden","nationality":"Sweden","collegeRank":null,"atpRank":null,"atpCareerHigh":1547,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/patrik-munkhammar/m0x3/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"aub-m-n4","teamId":"aub-m","name":"Patrik Munkhammar","classYear":null,"hometown":"Stockholm, Sweden","nationality":"Sweden","collegeRank":null,"atpRank":null,"atpCareerHigh":1538,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/patrik-munkhammar/m0x3/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"aub-w-n1","teamId":"aub-w","name":"Maya Iyengar","classYear":null,"hometown":"Scottsdale, AZ","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":727},
-  {"id":"bay-w-n1","teamId":"bay-w","name":"Duanrui Gao","classYear":"Freshman","hometown":"Tianjin, China","nationality":"China","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1186},
+  {"id":"bay-w-n1","teamId":"bay-w","name":"Duanrui Gao","classYear":"Freshman","hometown":"Tianjin, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1186},
   {"id":"bc-w-n2","teamId":"bc-w","name":"Lucy King","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"bc-w-n1","teamId":"bc-w","name":"Jacqueline Soloveychik","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"byu-m-n1","teamId":"byu-m","name":"Leon Peranovic","classYear":"Sophomore","hometown":null,"nationality":"Germany","collegeRank":null,"atpCareerHigh":2148,"atpCareerHighDate":"2026-10-19","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"cal-w-n1","teamId":"cal-w","name":"Katelyn Smith","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"clem-w-n1","teamId":"clem-w","name":"Sara Suchankova","classYear":"Senior","hometown":null,"nationality":"Slovakia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330580/sara-suchankova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"clem-w-n2","teamId":"clem-w","name":"Celia Anson Sanchez","classYear":null,"hometown":null,"nationality":"Spain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333413/celia-anson-sanchez"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1339,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"clem-w-n2","teamId":"clem-w","name":"Celia Anson Sanchez","classYear":null,"hometown":null,"nationality":"Spain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333413/celia-anson-sanchez"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1324,"wtaCareerHighDate":"2026-11-30"},
   {"id":"clem-w-n3","teamId":"clem-w","name":"Harper Stone","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335212/harper-stone"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-m-n1","teamId":"colum-m","name":"Shaan Patel","classYear":"FY","hometown":"Frontenac, Missouri","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-m-n3","teamId":"colum-m","name":"Charlie Valentine","classYear":"Sophomore","hometown":"Amsterdam, Netherlands","nationality":"Netherlands","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-m-n4","teamId":"colum-m","name":"Damir Zhalgasbay","classYear":"FY","hometown":"Almaty, Kazakhstan","nationality":"Kazakhstan","collegeRank":null,"atpCareerHigh":1079,"atpCareerHighDate":"2026-10-19","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-m-n2","teamId":"colum-m","name":"Gray Kelley","classYear":"FY","hometown":"Los Angeles, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-m-n2","teamId":"colum-m","name":"Gray Kelley","classYear":"FY","hometown":"Los Angeles, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-m-n1","teamId":"colum-m","name":"Shaan Patel","classYear":"FY","hometown":"Frontenac, Missouri","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-m-n3","teamId":"colum-m","name":"Charlie Valentine","classYear":"Sophomore","hometown":"Amsterdam, Netherlands","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-m-n4","teamId":"colum-m","name":"Damir Zhalgasbay","classYear":"FY","hometown":"Almaty, Kazakhstan","nationality":null,"collegeRank":null,"atpCareerHigh":1079,"atpCareerHighDate":"2026-10-19","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-w-n4","teamId":"colum-w","name":"Amy Lee","classYear":"FY","hometown":"Los Angeles, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-w-n3","teamId":"colum-w","name":"Kenzie Nguyen","classYear":"FY","hometown":"Irvine, Calif.","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333640/kenzie-nguyen"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1318,"wtaCareerHighDate":"2026-11-30"},
+  {"id":"colum-w-n5","teamId":"colum-w","name":"Kylie Nguyen","classYear":"FY","hometown":"Irvine, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-w-n8","teamId":"colum-w","name":"Isabelle Oak","classYear":"FY","hometown":"New York, N.Y.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"colum-w-n2","teamId":"colum-w","name":"Margot Phanthala","classYear":"Sophomore","hometown":"Paris, France","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331886/margot-phanthala"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1259},
   {"id":"colum-w-n6","teamId":"colum-w","name":"Elena Zhao","classYear":"FY","hometown":"San Diego, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-w-n2","teamId":"colum-w","name":"Margot Phanthala","classYear":"Sophomore","hometown":"Paris, France","nationality":"France","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331886/margot-phanthala"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1259},
-  {"id":"colum-w-n3","teamId":"colum-w","name":"Kenzie Nguyen","classYear":"FY","hometown":"Irvine, Calif.","nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333640/kenzie-nguyen"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1303,"wtaCareerHighDate":"2026-11-16"},
-  {"id":"colum-w-n4","teamId":"colum-w","name":"Amy Lee","classYear":"FY","hometown":"Los Angeles, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-w-n5","teamId":"colum-w","name":"Kylie Nguyen","classYear":"FY","hometown":"Irvine, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"colum-w-n8","teamId":"colum-w","name":"Isabelle Sobee Oak","classYear":"FY","hometown":"New York, N.Y.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"corn-m-n1","teamId":"corn-m","name":"Gregory Bernadsky","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"corn-m-n2","teamId":"corn-m","name":"Cezar Gabriel Papoe","classYear":null,"hometown":null,"nationality":"Romania","collegeRank":null,"atpRank":null,"atpCareerHigh":1002,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/cezar-gabriel-papoe/p0mt/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"corn-m-n3","teamId":"corn-m","name":"David Cristian Carteputreda","classYear":null,"hometown":null,"nationality":"Romania","collegeRank":null,"atpRank":null,"atpCareerHigh":2101,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/david-cristian-carteputreda/c0pt/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"corn-m-n2","teamId":"corn-m","name":"Cezar Gabriel Papoe","classYear":null,"hometown":null,"nationality":"Romania","collegeRank":null,"atpRank":null,"atpCareerHigh":1005,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/cezar-gabriel-papoe/p0mt/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"corn-m-n3","teamId":"corn-m","name":"David Cristian Carteputreda","classYear":null,"hometown":null,"nationality":"Romania","collegeRank":null,"atpRank":null,"atpCareerHigh":2100,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/david-cristian-carteputreda/c0pt/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"corn-w-n1","teamId":"corn-w","name":"Athena Orzechowski","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"corn-w-n2","teamId":"corn-w","name":"Chloe Fouhety","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"corn-w-n4","teamId":"corn-w","name":"Tanika Saravanan","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"corn-w-n3","teamId":"corn-w","name":"Martha Sophia Thompson","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"cpoly-m-n1","teamId":"cpoly-m","name":"Ernst Gouws","classYear":"Fifth Year","hometown":"Stellenbosch, South Africa","nationality":"South Africa","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"cpoly-m-n2","teamId":"cpoly-m","name":"Evan Simon","classYear":"Freshman","hometown":"Mougins, France","nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"cpoly-m-n3","teamId":"cpoly-m","name":"Jack Lukic","classYear":"Freshman","hometown":"Redondo Beach, CA","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"cpoly-m-n1","teamId":"cpoly-m","name":"Ernst Gouws","classYear":"Fifth Year","hometown":"Stellenbosch, South Africa","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"cpoly-m-n3","teamId":"cpoly-m","name":"Jack Lukic","classYear":"Freshman","hometown":"Redondo Beach, CA","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"cpoly-m-n2","teamId":"cpoly-m","name":"Evan Simon","classYear":"Freshman","hometown":"Mougins, France","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"csuf-w-n1","teamId":"csuf-w","name":"Martina Puvill","classYear":"Junior","hometown":null,"nationality":"Spain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"csuf-w-n2","teamId":"csuf-w","name":"Stina Larsson","classYear":"Senior","hometown":null,"nationality":"Sweden","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"csuf-w-n3","teamId":"csuf-w","name":"Maria Paula Ramos Garcia","classYear":"Junior","hometown":null,"nationality":"Guatemala","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -59,24 +59,24 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"csun-w-n6","teamId":"csun-w","name":"Ran Todo","classYear":null,"hometown":null,"nationality":"Japan","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"cuse-w-n1","teamId":"cuse-w","name":"Emelia Beauchesne","classYear":"Sophomore","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"cuse-w-n2","teamId":"cuse-w","name":"Olivia Cela","classYear":null,"hometown":null,"nationality":"Poland","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333638/olivia-cela"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"dart-m-n1","teamId":"dart-m","name":"Kunanan Pantaratorn","classYear":"Fy.","hometown":"Bangkok, Thailand","nationality":"Thailand","collegeRank":null,"atpRank":null,"atpCareerHigh":1769,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/kunanan-pantaratorn/p0p2/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"dart-m-n2","teamId":"dart-m","name":"Dillon Beckles","classYear":"Fy.","hometown":"Austin, Texas ","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1486,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/dillon-beckles/b0x2/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"dart-m-n3","teamId":"dart-m","name":"Enrique Collar","classYear":"Fy.","hometown":"Madrid, Spain ","nationality":"Spain","collegeRank":null,"atpRank":null,"atpCareerHigh":2081,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/enrique-collar/c0u2/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"dart-m-n2","teamId":"dart-m","name":"Dillon Beckles","classYear":"Fy.","hometown":"Austin, Texas ","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":1473,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/dillon-beckles/b0x2/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"dart-m-n3","teamId":"dart-m","name":"Enrique Collar","classYear":"Fy.","hometown":"Madrid, Spain ","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":2081,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/enrique-collar/c0u2/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"dart-m-n4","teamId":"dart-m","name":"Puthi Pantaratorn","classYear":"Fy.","hometown":"Bangkok, Thailand","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"duke-w-n1","teamId":"duke-w","name":"Nina Vargova","classYear":null,"hometown":null,"nationality":"Slovakia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330636/nina-vargova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":404,"wtaCareerHigh":305,"wtaCareerHighDate":"2025-02-24"},
   {"id":"duke-w-n2","teamId":"duke-w","name":"Mimi Xu","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/74254/mingge-xu"},"itfRank":null,"itfCareerHigh":null,"wtaRank":333,"wtaCareerHigh":230,"wtaCareerHighDate":"2026-01-05"},
   {"id":"fla-m-n1","teamId":"fla-m","name":"Alaa Trifi","classYear":"Freshman","hometown":null,"nationality":"Tunisia","collegeRank":null,"atpRank":867,"atpCareerHigh":853,"atpCareerHighDate":"2026-08-03","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alaa-trifi/t0jo/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"fla-m-n2","teamId":"fla-m","name":"Ty Host","classYear":"Freshman","hometown":null,"nationality":"Australia","collegeRank":null,"atpRank":null,"atpCareerHigh":1365,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/ty-host/h0li/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"fla-m-n2","teamId":"fla-m","name":"Ty Host","classYear":"Freshman","hometown":null,"nationality":"Australia","collegeRank":null,"atpRank":null,"atpCareerHigh":1275,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/ty-host/h0li/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"fla-m-n3","teamId":"fla-m","name":"Chen Ye","classYear":"Freshman","hometown":null,"nationality":"China","collegeRank":null,"atpCareerHigh":1489,"atpCareerHighDate":"2026-08-31","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"fla-m-n4","teamId":"fla-m","name":"Sebastian Gima","classYear":"Senior","hometown":null,"nationality":"Romania","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"fla-w-n3","teamId":"fla-w","name":"Capucine Jauffret","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333572/capucine-jauffret"},"itfRank":null,"itfCareerHigh":null,"wtaRank":850,"wtaCareerHigh":722,"wtaCareerHighDate":"2026-11-16"},
-  {"id":"fla-w-n1","teamId":"fla-w","name":"Jana Hossam Salah","classYear":"Junior","hometown":null,"nationality":"Egypt","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334549/jana-hossam-salah"},"itfRank":null,"itfCareerHigh":null,"wtaRank":870,"wtaCareerHigh":865,"wtaCareerHighDate":"2026-07-20"},
-  {"id":"fla-w-n2","teamId":"fla-w","name":"Allegra Korpanec Davies","classYear":"Freshman","hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332915/allegra-korpanec-davies"},"itfRank":null,"itfCareerHigh":null,"wtaRank":727,"wtaCareerHigh":660,"wtaCareerHighDate":"2026-11-23"},
+  {"id":"fla-w-n3","teamId":"fla-w","name":"Capucine Jauffret","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333572/capucine-jauffret"},"itfRank":null,"itfCareerHigh":null,"wtaRank":850,"wtaCareerHigh":685,"wtaCareerHighDate":"2026-11-30"},
+  {"id":"fla-w-n1","wtaCareerHighDate":"2026-11-30","teamId":"fla-w","name":"Jana Hossam Salah","classYear":"Junior","hometown":null,"nationality":"Egypt","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334549/jana-hossam-salah"},"itfRank":null,"itfCareerHigh":null,"wtaRank":870,"wtaCareerHigh":568},
+  {"id":"fla-w-n2","teamId":"fla-w","name":"Allegra Korpanec Davies","classYear":"Freshman","hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332915/allegra-korpanec-davies"},"itfRank":null,"itfCareerHigh":null,"wtaRank":727,"wtaCareerHigh":665,"wtaCareerHighDate":"2026-11-30"},
   {"id":"fsu-m-n1","teamId":"fsu-m","name":"Benjamin Saltman","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/benjamin-saltman/s1co/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"fsu-m-n2","teamId":"fsu-m","name":"Seydina Andre","classYear":null,"hometown":null,"nationality":"Senegal","collegeRank":null,"atpCareerHigh":707,"atpCareerHighDate":"2026-06-29","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"fsu-m-n3","teamId":"fsu-m","name":"Mikail Alimli","classYear":null,"hometown":null,"nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":1570,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/mikail-alimli/a0hk/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"fsu-m-n3","teamId":"fsu-m","name":"Mikail Alimli","classYear":null,"hometown":null,"nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":2287,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/mikail-alimli/a0hk/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"fsu-w-n1","teamId":"fsu-w","name":"Amelia Bissett","classYear":"Senior","hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/328903/amelia-bissett"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1215},
   {"id":"gt-m-n1","teamId":"gt-m","name":"Mason Taube","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"gt-m-n2","teamId":"gt-m","name":"Lucas Yunez","classYear":"Freshman","hometown":null,"nationality":"Ecuador","collegeRank":null,"atpRank":null,"atpCareerHigh":1930,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/lucas-yunez/y0bt/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"gt-m-n2","teamId":"gt-m","name":"Lucas Yunez","classYear":"Freshman","hometown":null,"nationality":"Ecuador","collegeRank":null,"atpRank":null,"atpCareerHigh":1925,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/lucas-yunez/y0bt/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"gt-w-n2","teamId":"gt-w","name":"Taylor Goetz","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334082/taylor-goetz"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":966},
   {"id":"gt-w-n1","teamId":"gt-w","name":"Rishitha Reddy Basireddy","classYear":null,"hometown":null,"nationality":"India","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"harv-m-n1","teamId":"harv-m","name":"Zachary Cohen","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/zachary-cohen/c0tj/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -86,7 +86,7 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"harv-m-n5","teamId":"harv-m","name":"RJ Kuo","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"harv-w-n1","teamId":"harv-w","name":"Elizabeth Evans","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"harv-w-n2","teamId":"harv-w","name":"Amina Zeghlouli","classYear":null,"hometown":null,"nationality":"Morocco","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"harv-w-n3","teamId":"harv-w","name":"Anna Tabunshchyk","classYear":null,"hometown":null,"nationality":"Canada","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334526/anna-tabunshchyk"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1136,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"harv-w-n3","teamId":"harv-w","name":"Anna Tabunshchyk","classYear":null,"hometown":null,"nationality":"Canada","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334526/anna-tabunshchyk"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1141,"wtaCareerHighDate":"2026-11-30"},
   {"id":"haw-m-n1","teamId":"haw-m","name":"Ian Layton","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"haw-m-n2","teamId":"haw-m","name":"Soeren Grandke","classYear":"Senior","hometown":null,"nationality":"Germany","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"haw-m-n3","teamId":"haw-m","name":"Simon Knezevic","classYear":"Junior","hometown":null,"nationality":"Montenegro","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/simon-knezevic/k0mr/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -96,10 +96,9 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"haw-w-n1","teamId":"haw-w","name":"Malgorzata Bajorek","classYear":null,"hometown":null,"nationality":"Poland","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"haw-w-n2","teamId":"haw-w","name":"Tennielle Madis","classYear":null,"hometown":null,"nationality":"Philippines","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"haw-w-n3","teamId":"haw-w","name":"Stefi Marithe Aludo","classYear":null,"hometown":null,"nationality":"Philippines","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"hou-w-n1","teamId":"hou-w","name":"Vlada Razina","classYear":"Freshman","hometown":"Minsk, Belarus","nationality":"Belarus","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ku-w-n2","teamId":"ku-w","name":"Hyejeong Ahn","classYear":"Freshman","hometown":"Seoul, South Korea","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ku-w-n3","teamId":"ku-w","name":"Polina Koneva","classYear":"Freshman","hometown":"Vladikavkaz, Russia","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ku-w-n4","teamId":"ku-w","name":"Caroline Manzi","classYear":"Freshman","hometown":"Freehold, N.J.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ku-w-n2","teamId":"ku-w","name":"Hyejeong Ahn","classYear":"Freshman","hometown":"Seoul, South Korea","nationality":"South Korea","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ku-w-n3","teamId":"ku-w","name":"Polina Koneva","classYear":"Freshman","hometown":"Vladikavkaz, Russia","nationality":"Russia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lmu-m-n1","teamId":"lmu-m","name":"Denis Maijorov","classYear":"Junior","hometown":null,"nationality":"Estonia","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/denis-maijorov/m1a5/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lmu-m-n2","teamId":"lmu-m","name":"William Lokier","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lmu-m-n3","teamId":"lmu-m","name":"Ryan Reda","classYear":"Sophomore","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -107,34 +106,35 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"lou-w-n1","teamId":"lou-w","name":"Reagan Mulberry","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lou-w-n2","teamId":"lou-w","name":"Samaya Smith","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lou-w-n3","teamId":"lou-w","name":"Ahniya Vustsina","classYear":null,"hometown":null,"nationality":"Belarus","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"lsu-m-n1","teamId":"lsu-m","name":"Daniil Ostapenkov","classYear":"Freshman","hometown":null,"nationality":"Belarus","collegeRank":null,"atpRank":525,"atpCareerHigh":509,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/daniil-ostapenkov/o0br/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"lsu-m-n1","teamId":"lsu-m","name":"Daniil Ostapenkov","classYear":"Freshman","hometown":null,"nationality":"Belarus","collegeRank":null,"atpRank":525,"atpCareerHigh":512,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/daniil-ostapenkov/o0br/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lsu-m-n2","teamId":"lsu-m","name":"Michael Bassem Sobhy","classYear":"Senior","hometown":null,"nationality":"Egypt","collegeRank":null,"atpRank":542,"atpCareerHigh":527,"atpCareerHighDate":"2026-05-25","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/michael-bassem-sobhy/b0lv/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lsu-m-n3","teamId":"lsu-m","name":"Nikolas Stoot","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"atpCareerHigh":1297,"atpCareerHighDate":"2026-05-25","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lsu-w-n1","teamId":"lsu-w","name":"Ni Xi","classYear":"Junior","hometown":null,"nationality":"China","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"lsu-w-n2","teamId":"lsu-w","name":"Aya El Aouni","classYear":"Sophomore","hometown":null,"nationality":"Morocco","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330483/aya-el-aouni"},"itfRank":null,"itfCareerHigh":null,"wtaRank":849,"wtaCareerHigh":598,"wtaCareerHighDate":"2025-01-27"},
-  {"id":"lsu-w-n3","teamId":"lsu-w","name":"Dora Miskovic","classYear":null,"hometown":null,"nationality":"Croatia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333383/dora-miskovic"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1186,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"lsu-w-n3","teamId":"lsu-w","name":"Dora Miskovic","classYear":null,"hometown":null,"nationality":"Croatia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333383/dora-miskovic"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1189,"wtaCareerHighDate":"2026-11-30"},
   {"id":"lsu-w-n5","teamId":"lsu-w","name":"Nada Fouad","classYear":null,"hometown":null,"nationality":"Egypt","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/329481/nada-fouad"},"itfRank":null,"itfCareerHigh":null,"wtaRank":660,"wtaCareerHigh":649,"wtaCareerHighDate":"2026-07-20"},
-  {"id":"lsu-w-n4","teamId":"lsu-w","name":"Tegan Bush","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334395/tegan-bush"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1493,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"lsu-w-n4","teamId":"lsu-w","name":"Tegan Bush","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334395/tegan-bush"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1482,"wtaCareerHighDate":"2026-11-30"},
+  {"id":"mem-w-n1","teamId":"mem-w","name":"Meritxell Teixido Garcia","classYear":"Freshman","hometown":"Lleida, Spain","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miami-m-n1","teamId":"miami-m","name":"Ashton Adesoro","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/ashton-adesoro/a0mi/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miami-m-n2","teamId":"miami-m","name":"Felix Felsmann","classYear":"Sophomore","hometown":null,"nationality":"Germany","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miami-m-n3","atpCareerHigh":889,"teamId":"miami-m","name":"Salvador Price","classYear":"Senior","hometown":null,"nationality":"Colombia","collegeRank":null,"atpRank":900,"atpCareerHigh":889,"atpCareerHighDate":"2026-06-08","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/salvador-price/p0lg/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miami-m-n4","teamId":"miami-m","name":"Caleb Saltz","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"miami-m-n5","teamId":"miami-m","name":"Samuel Alejandro Linde Palacios","classYear":"Freshman","hometown":null,"nationality":"Colombia","collegeRank":null,"atpRank":866,"atpCareerHigh":866,"atpCareerHighDate":"2026-12-01","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/samuel-alejandro-linde-palacios/l0ld/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"miami-m-n5","teamId":"miami-m","name":"Samuel Alejandro Linde Palacios","classYear":"Freshman","hometown":null,"nationality":"Colombia","collegeRank":null,"atpRank":866,"atpCareerHigh":866,"atpCareerHighDate":"2026-12-14","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/samuel-alejandro-linde-palacios/l0ld/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miami-w-n1","teamId":"miami-w","name":"Michaela Laki","classYear":"Senior","hometown":null,"nationality":"Greece","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330443/michaela-laki"},"itfRank":null,"itfCareerHigh":null,"wtaRank":746,"wtaCareerHigh":466,"wtaCareerHighDate":"2023-11-13"},
   {"id":"miami-w-n2","wtaCareerHighDate":"2026-06-29","teamId":"miami-w","name":"Anna Perelman","classYear":"Senior","hometown":null,"nationality":"Russia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333529/anna-perelman"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":327},
   {"id":"miami-w-n3","teamId":"miami-w","name":"Berrak Kocak","classYear":null,"hometown":null,"nationality":"Turkey","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1310},
-  {"id":"mich-w-n1","teamId":"mich-w","name":"McKenna Schaefbauer","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330865/mckenna-schaefbauer"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1082,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"mich-w-n1","teamId":"mich-w","name":"McKenna Schaefbauer","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330865/mckenna-schaefbauer"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1082,"wtaCareerHighDate":"2026-11-30"},
   {"id":"mich-w-n2","teamId":"mich-w","name":"Olivia Traynor","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335206/olivia-traynor"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"mich-w-n3","teamId":"mich-w","name":"Calla McGill","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"mich-w-n4","teamId":"mich-w","name":"Reagan Levine","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"minn-w-n1","teamId":"minn-w","name":"Kamea Medora","classYear":"Junior","hometown":"Hauula, Hawaii","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"minn-w-n2","teamId":"minn-w","name":"Massiva Boukirat","classYear":"Freshman","hometown":"Paris, France","nationality":"France","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333291/massiva-boukirat"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1317},
-  {"id":"minn-w-n3","teamId":"minn-w","name":"Ksenia Hanke","classYear":"Freshman","hometown":"Hanover, Germany","nationality":"Germany","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"minn-w-n4","teamId":"minn-w","name":"Leina GAO","classYear":"Freshman","hometown":"Beijing, China","nationality":"China","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"minn-w-n2","teamId":"minn-w","name":"Massiva Boukirat","classYear":"Freshman","hometown":"Paris, France","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333291/massiva-boukirat"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1317},
+  {"id":"minn-w-n4","teamId":"minn-w","name":"Leina Gao","classYear":"Freshman","hometown":"Beijing, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"minn-w-n3","teamId":"minn-w","name":"Ksenia Hanke","classYear":"Freshman","hometown":"Hanover, Germany","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"minn-w-n1","teamId":"minn-w","name":"Kamea Medora","classYear":"Junior","hometown":"Hauula, Hawaii","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miss-m-n4","teamId":"miss-m","name":"Mason Landreth","classYear":"Senior","hometown":"Lafayette, Louisiana","nationality":"Louisiana","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"miss-m-n2","teamId":"miss-m","name":"Moritz Kudernatsch","classYear":"Senior","hometown":"Munich, Germany","nationality":"Germany","collegeRank":null,"atpRank":null,"atpCareerHigh":1380,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/moritz-kudernatsch/k0iv/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"miss-m-n2","teamId":"miss-m","name":"Moritz Kudernatsch","classYear":"Senior","hometown":"Munich, Germany","nationality":"Germany","collegeRank":null,"atpRank":null,"atpCareerHigh":1379,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/moritz-kudernatsch/k0iv/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miss-m-n5","teamId":"miss-m","name":"Stefan Vedovelli","classYear":"Senior","hometown":"Mezzolombardo, Italy,","nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/stefan-vedovelli/v0fq/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"miss-m-n1","atpCareerHigh":1252,"teamId":"miss-m","name":"Niccolo Baroni","classYear":"Junior","hometown":"Viareggio, Italy","nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":1252,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/niccolo-baroni/b0jl/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"miss-m-n1","atpCareerHigh":1244,"teamId":"miss-m","name":"Niccolo Baroni","classYear":"Junior","hometown":"Viareggio, Italy","nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":1244,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/niccolo-baroni/b0jl/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miss-m-n3","teamId":"miss-m","name":"Igor Kudriashov","classYear":"Sophomore","hometown":"Ufa, Russia","nationality":"Russia","collegeRank":null,"atpCareerHigh":625,"atpCareerHighDate":"2025-11-10","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miz-w-n7","teamId":"miz-w","name":"Millie Skelton","classYear":"Senior","hometown":"Hull, England","nationality":"England","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"miz-w-n3","teamId":"miz-w","name":"Daria Budko","classYear":"Freshman","hometown":"Frisco, Texas","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -144,47 +144,48 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"miz-w-n5","teamId":"miz-w","name":"Mariana Isabel Higuita Barraza","classYear":null,"hometown":null,"nationality":"Colombia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1050},
   {"id":"miz-w-n4","teamId":"miz-w","name":"Danielle Dai Chapman","classYear":null,"hometown":null,"nationality":"South Africa","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1154},
   {"id":"miz-w-n2","teamId":"miz-w","name":"Leticia Alessia Bazán Bazán","classYear":null,"hometown":null,"nationality":"Peru","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msst-m-n1","teamId":"msst-m","name":"Diego Duran","classYear":"Senior","hometown":null,"nationality":"El Salvador","collegeRank":null,"atpRank":null,"atpCareerHigh":1635,"atpCareerHighDate":"2025-08-04","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/diego-duran/d0fo/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msst-m-n2","teamId":"msst-m","name":"Segundo Goity Zapico","classYear":"Junior","hometown":null,"nationality":"Argentina","collegeRank":null,"atpRank":null,"atpCareerHigh":1194,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/segundo-goity-zapico/g0l1/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msst-m-n3","teamId":"msst-m","name":"Pepijn Bastiaansen","classYear":"Junior","hometown":null,"nationality":"Netherlands","collegeRank":null,"atpRank":null,"atpCareerHigh":1571,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/pepijn-bastiaansen/b0tk/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msst-m-n1","teamId":"msst-m","name":"Diego Duran","classYear":"Senior","hometown":null,"nationality":"El Salvador","collegeRank":null,"atpRank":null,"atpCareerHigh":1512,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/diego-duran/d0fo/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msst-m-n2","teamId":"msst-m","name":"Segundo Goity Zapico","classYear":"Junior","hometown":null,"nationality":"Argentina","collegeRank":null,"atpRank":null,"atpCareerHigh":1192,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/segundo-goity-zapico/g0l1/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msst-m-n3","teamId":"msst-m","name":"Pepijn Bastiaansen","classYear":"Junior","hometown":null,"nationality":"Netherlands","collegeRank":null,"atpRank":null,"atpCareerHigh":1580,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/pepijn-bastiaansen/b0tk/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"msst-m-n4","teamId":"msst-m","name":"Jacopo Borsoi","classYear":null,"hometown":null,"nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/jacopo-borsoi/b0x6/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msst-m-n5","teamId":"msst-m","name":"Luigi Valletta","classYear":null,"hometown":null,"nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":1930,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/luigi-valletta/v0k7/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msst-m-n5","teamId":"msst-m","name":"Luigi Valletta","classYear":null,"hometown":null,"nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":1925,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/luigi-valletta/v0k7/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"msst-w-n1","teamId":"msst-w","name":"Lauren Seye","classYear":"Sophomore","hometown":"Drongen, Belgium","nationality":"Belgium","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333939/lauren-seye"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"msst-w-n2","teamId":"msst-w","name":"Sarah Rokusek","classYear":null,"hometown":null,"nationality":"Australia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331634/sarah-rokusek"},"itfRank":null,"itfCareerHigh":null,"wtaRank":591,"wtaCareerHigh":574,"wtaCareerHighDate":"2026-04-06"},
-  {"id":"msu-m-n1","teamId":"msu-m","name":"Esunge Ndumbe","classYear":"Graduate","hometown":"Keller, Texas","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-m-n2","teamId":"msu-m","name":"Thomas Nelson","classYear":"Graduate","hometown":"Sleepy Hollow, Ill.","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-m-n3","teamId":"msu-m","name":"Noa Tcherniack","classYear":"Sophomore","hometown":"Perols, France","nationality":"France","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-m-n4","teamId":"msu-m","name":"Piotr Andrzejewski","classYear":"Sophomore","hometown":"Chicago, Illinois","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-m-n5","teamId":"msu-m","name":"Lincoln Battle Linc","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-w-n1","teamId":"msu-w","name":"Kinsey Crawford","classYear":"Junior","hometown":"Tampa, Florida","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-m-n4","teamId":"msu-m","name":"Piotr Andrzejewski","classYear":"Sophomore","hometown":"Chicago, Illinois","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-m-n5","teamId":"msu-m","name":"Lincoln Battle","classYear":"Senior","hometown":"Raleigh, N.C.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-m-n1","teamId":"msu-m","name":"Esunge Ndumbe","classYear":"Graduate","hometown":"Keller, Texas","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-m-n2","teamId":"msu-m","name":"Thomas Nelson","classYear":"Graduate","hometown":"Sleepy Hollow, Ill.","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-m-n3","teamId":"msu-m","name":"Noa Tcherniack","classYear":"Sophomore","hometown":"Perols, France","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-w-n3","teamId":"msu-w","name":"Amiya Bowles","classYear":"Freshman","hometown":"Columbus, Ohio","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334192/amiya-bowles"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-w-n1","teamId":"msu-w","name":"Kinsey Crawford","classYear":"Junior","hometown":"Tampa, Florida","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"msu-w-n7","teamId":"msu-w","name":"Ariane Lesterhuis","classYear":"Freshman","hometown":"Winnetka, Illinois","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-w-n3","teamId":"msu-w","name":"Amiya Bowles","classYear":"Freshman","hometown":"Columbus, Ohio","nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334192/amiya-bowles"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-w-n4","teamId":"msu-w","name":"Lu Mengqiao","classYear":"Freshman","hometown":"Beijing, China","nationality":"China","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-w-n5","teamId":"msu-w","name":"Fredrika Runstrom","classYear":"Freshman","hometown":"Hollviken, Sweden","nationality":"Sweden","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"msu-w-n6","teamId":"msu-w","name":"Nora Syrtveit","classYear":"Freshman","hometown":"Oslo, Norway","nationality":"Norway","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335142/nora-syrtveit"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-w-n4","teamId":"msu-w","name":"Mengqiao Lu","classYear":"Freshman","hometown":"Beijing, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-w-n5","teamId":"msu-w","name":"Fredrika Runström","classYear":"Freshman","hometown":"Hollviken, Sweden","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"msu-w-n6","teamId":"msu-w","name":"Nora Syrtveit","classYear":"Freshman","hometown":"Oslo, Norway","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335142/nora-syrtveit"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ncst-m-n1","teamId":"ncst-m","name":"Toby Kodat","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"atpRank":875,"atpCareerHigh":308,"atpCareerHighDate":"2024-06-24","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/toby-alex-kodat/k0eu/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ncst-m-n2","teamId":"ncst-m","name":"Lachlan McFadzean","classYear":null,"hometown":null,"nationality":"Australia","collegeRank":null,"atpRank":null,"atpCareerHigh":1120,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/lachlan-james-mcfadzean/m0zk/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ncst-m-n2","teamId":"ncst-m","name":"Lachlan McFadzean","classYear":null,"hometown":null,"nationality":"Australia","collegeRank":null,"atpRank":null,"atpCareerHigh":1097,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/lachlan-james-mcfadzean/m0zk/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"nd-m-n1","teamId":"nd-m","name":"Alexander Suhanitski","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"neb-w-n1","teamId":"neb-w","name":"Neda Rahimkhani","classYear":"Sophomore","hometown":null,"nationality":"Canada","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"nw-m-n1","teamId":"nw-m","name":"Douglas Yaffa","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"nw-m-n2","teamId":"nw-m","name":"Rajat Shirur","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":2101,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"nw-m-n2","teamId":"nw-m","name":"Rajat Shirur","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":2100,"atpCareerHighDate":"2026-11-30","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"nw-w-n1","teamId":"nw-w","name":"Aely Arai","classYear":"Junior","hometown":null,"nationality":"Japan","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333455/aely-arai"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1285},
   {"id":"nw-w-n2","teamId":"nw-w","name":"Philippa Färber","classYear":null,"hometown":null,"nationality":"Germany","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"okst-w-n1","teamId":"okst-w","name":"Natalija Senic","classYear":"Senior","hometown":"Kragujevac, Serbia","nationality":"Serbia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"okst-w-n2","teamId":"okst-w","name":"Lana Virc","classYear":"Freshman","hometown":"Subotica, Serbia","nationality":"Serbia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ore-m-n1","teamId":"ore-m","name":"Sibby Rodi","classYear":"Sophomore","hometown":"Honolulu, Hawaii","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ore-m-n2","teamId":"ore-m","name":"Rasmus Hembo Mathiasen","classYear":"Freshman","hometown":"Esbjerg, Denmark","nationality":"Denmark","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ore-m-n3","teamId":"ore-m","name":"Alexis Berquier","classYear":"Freshman","hometown":"Paris, France","nationality":"France","collegeRank":null,"atpCareerHigh":1912,"atpCareerHighDate":"2026-10-05","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ore-m-n4","teamId":"ore-m","name":"Kohshi Ishibashi","classYear":"Freshman","hometown":"Kashiwa, Japan","nationality":"Japan","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"okst-w-n1","teamId":"okst-w","name":"Natalija Senic","classYear":"Senior","hometown":"Kragujevac, Serbia","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":450},
+  {"id":"okst-w-n3","teamId":"okst-w","name":"Anja Stankovic","classYear":"Freshman","hometown":"Nis, Serbia","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"okst-w-n2","teamId":"okst-w","name":"Lana Virc","classYear":"Freshman","hometown":"Subotica, Serbia","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ore-m-n3","teamId":"ore-m","name":"Alexis Berquier","classYear":"Freshman","hometown":"Paris, France","nationality":null,"collegeRank":null,"atpCareerHigh":1912,"atpCareerHighDate":"2026-10-05","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ore-m-n2","teamId":"ore-m","name":"Rasmus Hembo Mathiasen","classYear":"Freshman","hometown":"Esbjerg, Denmark","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ore-m-n4","teamId":"ore-m","name":"Kohshi Ishibashi","classYear":"Freshman","hometown":"Kashiwa, Japan","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ore-m-n1","teamId":"ore-m","name":"Sibby Rodi","classYear":"Sophomore","hometown":"Honolulu, Hawaii","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ore-w-n1","teamId":"ore-w","name":"Montserrat Marron Baruqui","classYear":null,"hometown":null,"nationality":"Mexico","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1176},
-  {"id":"ou-m-n1","teamId":"ou-m","name":"Dragos Cazacu","classYear":"Senior","hometown":"Constanta, Romania","nationality":"Romania","collegeRank":null,"atpRank":714,"atpCareerHigh":603,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/dragos-nicolae-cazacu/c0mx/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ou-m-n2","teamId":"ou-m","name":"Tito Chavez","classYear":"Freshman","hometown":"Quito, Ecuador","nationality":"Spain","collegeRank":null,"atpRank":null,"atpCareerHigh":1113,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ou-m-n3","teamId":"ou-m","name":"Daniel Uta","classYear":"Freshman","hometown":"Iasi, Romania","nationality":"Romania","collegeRank":null,"atpRank":null,"atpCareerHigh":1229,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/daniel-uta/u0ac/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ou-m-n4","teamId":"ou-m","name":"Luciano Emanuel Ambrogi","classYear":"Freshman","hometown":"Rosario, Argentina","nationality":"Argentina","collegeRank":null,"atpRank":319,"atpCareerHigh":311,"atpCareerHighDate":"2026-07-27","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/luciano-emanuel-ambrogi/a0ik/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ou-w-n1","teamId":"ou-w","name":"Zoie Epps","classYear":"Senior","hometown":"Norman, Okla.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ou-w-n2","teamId":"ou-w","name":"Ekaterina Maklakova","classYear":"Freshman","hometown":"Yekaterinburg, Russia","nationality":"Russia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/329438/ekaterina-maklakova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":443,"wtaCareerHigh":366,"wtaCareerHighDate":"2023-05-29"},
-  {"id":"ou-w-n3","teamId":"ou-w","name":"Reina Goto","classYear":"Freshman","hometown":"Okayama, Japan","nationality":"Japan","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332711/reina-goto"},"itfRank":null,"itfCareerHigh":null,"wtaRank":401,"wtaCareerHigh":401,"wtaCareerHighDate":"2026-08-10"},
-  {"id":"ou-w-n4","teamId":"ou-w","name":"Sara Shumate","classYear":"Freshman","hometown":"Charlotte, N.C.","nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335921/sara-shumate"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ou-m-n4","teamId":"ou-m","name":"Luciano Ambrogi","classYear":"Freshman","hometown":"Rosario, Argentina","nationality":null,"collegeRank":null,"atpRank":319,"atpCareerHigh":311,"atpCareerHighDate":"2026-07-27","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/luciano-emanuel-ambrogi/a0ik/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ou-m-n1","teamId":"ou-m","name":"Dragos Cazacu","classYear":"Senior","hometown":"Constanta, Romania","nationality":null,"collegeRank":null,"atpRank":714,"atpCareerHigh":628,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/dragos-nicolae-cazacu/c0mx/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ou-m-n2","teamId":"ou-m","name":"Tito Chavez","classYear":"Freshman","hometown":"Quito, Ecuador","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":1112,"atpCareerHighDate":"2026-11-30","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ou-m-n3","teamId":"ou-m","name":"Daniel Uta","classYear":"Freshman","hometown":"Iasi, Romania","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":1222,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/daniel-uta/u0ac/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ou-w-n1","teamId":"ou-w","name":"Zoie Epps","classYear":"Senior","hometown":"Norman, Okla.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ou-w-n3","teamId":"ou-w","name":"Reina Goto","classYear":"Freshman","hometown":"Okayama, Japan","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332711/reina-goto"},"itfRank":null,"itfCareerHigh":null,"wtaRank":401,"wtaCareerHigh":401,"wtaCareerHighDate":"2026-08-10"},
+  {"id":"ou-w-n2","teamId":"ou-w","name":"Katya Maklakova","classYear":"Freshman","hometown":"Yekaterinburg, Russia","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/329438/ekaterina-maklakova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":443,"wtaCareerHigh":366,"wtaCareerHighDate":"2023-05-29"},
+  {"id":"ou-w-n4","teamId":"ou-w","name":"Sara Shumate","classYear":"Freshman","hometown":"Charlotte, N.C.","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335921/sara-shumate"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"penn-m-n1","atpCareerHighDate":"2026-07-20","atpCareerHigh":1099,"teamId":"penn-m","name":"Callum Markowitz","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"penn-m-n2","teamId":"penn-m","name":"Zaid Mashni","classYear":"Junior","hometown":null,"nationality":"Jordan","collegeRank":null,"atpRank":null,"atpCareerHigh":1547,"atpCareerHighDate":"2024-08-19","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/zaid-mashni/m0ya/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"penn-m-n3","teamId":"penn-m","name":"Sebastian Chodura","classYear":null,"hometown":null,"nationality":"Czech Republic","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -197,23 +198,24 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"port-w-n3","teamId":"port-w","name":"Gaja Djurickovic","classYear":null,"hometown":null,"nationality":"Serbia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"port-w-n4","teamId":"port-w","name":"Abi Anderson","classYear":null,"hometown":null,"nationality":"CYM","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"port-w-n5","teamId":"port-w","name":"Naomi Gracelyn Tio","classYear":null,"hometown":null,"nationality":"Indonesia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"prin-m-n4","teamId":"prin-m","name":"JunHao Luo","classYear":"Freshman","hometown":"Chengdu, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"prin-m-n2","teamId":"prin-m","name":"Simeon Stankovic","classYear":"Freshman","hometown":"Belgrade, Serbia","nationality":"Serbia","collegeRank":null,"atpRank":null,"atpCareerHigh":1108,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/simeon-stankovic/s1ar/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"prin-m-n3","teamId":"prin-m","name":"Ford McCollum","classYear":"Freshman","hometown":"Los Angeles, Calif. ","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"prin-m-n5","teamId":"prin-m","name":"Alex Luo","classYear":"Freshman","hometown":"Chengdu, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"prin-m-n3","teamId":"prin-m","name":"Ford McCollum","classYear":"Freshman","hometown":"Los Angeles, Calif. ","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"prin-m-n2","teamId":"prin-m","name":"Simeon Stankovic","classYear":"Freshman","hometown":"Belgrade, Serbia","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":1106,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/simeon-stankovic/s1ar/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"psu-m-n1","teamId":"psu-m","name":"Ludwig Hermann","classYear":null,"hometown":null,"nationality":"Norway","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"psu-m-n2","teamId":"psu-m","name":"Fredric Borch-Nielsen","classYear":null,"hometown":null,"nationality":"Norway","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"psu-w-n1","teamId":"psu-w","name":"Susana Souhrada","classYear":null,"hometown":null,"nationality":"El Salvador","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/336641/susana-maria-souhrada-argueta"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"psu-w-n2","teamId":"psu-w","name":"Charlotte Benedetti Ravon","classYear":null,"hometown":null,"nationality":"France","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"pur-m-n1","teamId":"pur-m","name":"Liam Channon","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"pur-m-n2","teamId":"pur-m","name":"Lorenzo Balducci","classYear":null,"hometown":null,"nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":1781,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/lorenzo-balducci/b0z4/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"pur-m-n2","teamId":"pur-m","name":"Lorenzo Balducci","classYear":null,"hometown":null,"nationality":"Italy","collegeRank":null,"atpRank":null,"atpCareerHigh":1781,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/lorenzo-balducci/b0z4/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"pur-m-n3","teamId":"pur-m","name":"Mateusz Miton","classYear":null,"hometown":null,"nationality":"Poland","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/mateusz-miton/m1a9/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"pur-w-n1","teamId":"pur-w","name":"Gabriella Davydov","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"sc-m-n1","teamId":"sc-m","name":"Charlie Robertson","classYear":"Junior","hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":891,"atpCareerHigh":891,"atpCareerHighDate":"2026-12-01","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/charlie-robertson/r0k9/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"rut-w-n1","teamId":"rut-w","name":"Tina Chen","classYear":"Freshman","hometown":"Beijing, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"sc-m-n1","teamId":"sc-m","name":"Charlie Robertson","classYear":"Junior","hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":891,"atpCareerHigh":891,"atpCareerHighDate":"2026-12-14","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/charlie-robertson/r0k9/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"sc-m-n2","teamId":"sc-m","name":"William Moxon","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"sc-m-n3","teamId":"sc-m","name":"Antonin Witz","classYear":null,"hometown":null,"nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":1464,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"sc-m-n3","teamId":"sc-m","name":"Antonin Witz","classYear":null,"hometown":null,"nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":1455,"atpCareerHighDate":"2026-11-30","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"sc-w-n1","teamId":"sc-w","name":"Francie Pate","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"sc-w-n2","teamId":"sc-w","name":"Mika Buchnik","classYear":"Senior","hometown":null,"nationality":"Israel","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330831/mika-buchnik"},"itfRank":null,"itfCareerHigh":null,"wtaRank":824,"wtaCareerHigh":778,"wtaCareerHighDate":"2026-11-16"},
-  {"id":"sc-w-n3","teamId":"sc-w","name":"Pietra Rivoli","classYear":null,"hometown":null,"nationality":"Brazil","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333580/pietra-rivoli"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1008,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"sc-w-n2","teamId":"sc-w","name":"Mika Buchnik","classYear":"Senior","hometown":null,"nationality":"Israel","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330831/mika-buchnik"},"itfRank":null,"itfCareerHigh":null,"wtaRank":824,"wtaCareerHigh":769,"wtaCareerHighDate":"2026-11-30"},
+  {"id":"sc-w-n3","teamId":"sc-w","name":"Pietra Rivoli","classYear":null,"hometown":null,"nationality":"Brazil","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333580/pietra-rivoli"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":988,"wtaCareerHighDate":"2026-11-30"},
   {"id":"scu-m-n1","teamId":"scu-m","name":"Anirudh Dhanwada","classYear":"Sophomore","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"scu-m-n2","teamId":"scu-m","name":"Alex Bergomi","classYear":null,"hometown":null,"nationality":"Switzerland","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"scu-m-n3","teamId":"scu-m","name":"Adam Farag-Cao","classYear":null,"hometown":null,"nationality":"Canada","collegeRank":null,"atpCareerHigh":1475,"atpCareerHighDate":"2025-09-15","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -223,41 +225,41 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"scu-w-n4","teamId":"scu-w","name":"Eliana Kook","classYear":"Sophomore","hometown":null,"nationality":"Canada","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1058},
   {"id":"scu-w-n5","teamId":"scu-w","name":"sonja hadjipavlou","classYear":"Freshman","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"scu-w-n6","teamId":"scu-w","name":"Sofia de Looze","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"smc-w-n1","teamId":"smc-w","name":"Kei Kato","classYear":"Redshirt Senior","hometown":"Aliso Viejo, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"smc-w-n2","teamId":"smc-w","name":"Mina Koloski","classYear":"Junior","hometown":"Walnut Creek, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"smc-w-n3","teamId":"smc-w","name":"Stella Remander","classYear":"Freshman","hometown":"Finland","nationality":"Finland","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"smc-w-n4","teamId":"smc-w","name":"Mahi Khore","classYear":"Freshman","hometown":"Victoria, Australia","nationality":"Australia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"smc-w-n1","teamId":"smc-w","name":"Kei Kato","classYear":"Redshirt Senior","hometown":"Aliso Viejo, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"smc-w-n4","teamId":"smc-w","name":"Mahi Khore","classYear":"Freshman","hometown":"Victoria, Australia","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"smc-w-n2","teamId":"smc-w","name":"Mina Koloski","classYear":"Junior","hometown":"Walnut Creek, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"smc-w-n3","teamId":"smc-w","name":"Stella Remander","classYear":"Freshman","hometown":"Finland","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"smu-m-n1","teamId":"smu-m","name":"Phoenix Weir","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":null,"atpCareerHigh":1441,"atpCareerHighDate":"2023-11-20","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/phoenix-weir/w0di/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"smu-w-n1","teamId":"smu-w","name":"Brooklyn Olson","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330474/brooklyn-olson"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"smu-w-n2","teamId":"smu-w","name":"Carrington Brown","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tamu-m-n7","teamId":"tamu-m","name":"Alexander Frusina","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1265,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alexander-frusina/f0g5/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tamu-m-n7","teamId":"tamu-m","name":"Alexander Frusina","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1265,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alexander-frusina/f0g5/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tamu-m-n2","teamId":"tamu-m","name":"James Quattro","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/james-quattro/q02r/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tamu-m-n8","teamId":"tamu-m","name":"Khololwam Montsi","classYear":"Senior","hometown":null,"nationality":"South Africa","collegeRank":null,"atpRank":711,"atpCareerHigh":706,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/khololwam-montsi/m0fn/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tamu-m-n8","teamId":"tamu-m","name":"Khololwam Montsi","classYear":"Senior","hometown":null,"nationality":"South Africa","collegeRank":null,"atpRank":711,"atpCareerHigh":703,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/khololwam-montsi/m0fn/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tamu-m-n4","teamId":"tamu-m","name":"Bor Artnak","classYear":"Senior","hometown":null,"nationality":"Slovenia","collegeRank":null,"atpRank":448,"atpCareerHigh":373,"atpCareerHighDate":"2024-09-09","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/bor-artnak/a0i1/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tamu-m-n5","teamId":"tamu-m","name":"ilia Snitari","classYear":"Senior","hometown":null,"nationality":"Moldova","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tamu-m-n6","teamId":"tamu-m","name":"Amirkhamza Nasridinov","classYear":"Junior","hometown":null,"nationality":"Russia","collegeRank":null,"atpRank":null,"atpCareerHigh":1249,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/amirkhamza-nasridinov/n0fb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tamu-m-n6","teamId":"tamu-m","name":"Amirkhamza Nasridinov","classYear":"Junior","hometown":null,"nationality":"Russia","collegeRank":null,"atpRank":null,"atpCareerHigh":1244,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/amirkhamza-nasridinov/n0fb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tamu-w-n1","teamId":"tamu-w","name":"Kristina Paskauskas","classYear":"Senior","hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331581/kristina-paskauskas"},"itfRank":null,"itfCareerHigh":null,"wtaRank":836,"wtaCareerHigh":818,"wtaCareerHighDate":"2025-08-04"},
   {"id":"tamu-w-n2","teamId":"tamu-w","name":"Olivia Lincer","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":405},
   {"id":"tamu-w-n3","teamId":"tamu-w","name":"Ruby Cooling","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331970/ruby-cooling"},"itfRank":null,"itfCareerHigh":null,"wtaRank":889,"wtaCareerHigh":886,"wtaCareerHighDate":"2026-05-18"},
   {"id":"tamu-w-n4","teamId":"tamu-w","name":"Yoana Konstantinova","classYear":null,"hometown":null,"nationality":"Bulgaria","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331832/yoana-konstantinova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1005},
-  {"id":"tamu-w-n5","teamId":"tamu-w","name":"Sydney Jara","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335405/sydney-jara"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1211,"wtaCareerHighDate":"2026-11-16"},
+  {"id":"tamu-w-n5","teamId":"tamu-w","name":"Sydney Jara","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335405/sydney-jara"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1210,"wtaCareerHighDate":"2026-11-30"},
   {"id":"tamu-w-n6","teamId":"tamu-w","name":"Rachael Smith","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1039},
   {"id":"tamu-w-n7","teamId":"tamu-w","name":"Kori Montoya","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tamu-w-n8","teamId":"tamu-w","name":"Arina Bulatova","classYear":null,"hometown":null,"nationality":"Russia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331487/arina-bulatova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":573,"wtaCareerHigh":457,"wtaCareerHighDate":"2025-08-25"},
-  {"id":"temple-m-n1","teamId":"temple-m","name":"Adrien Ducruet","classYear":"Junior","hometown":"Lyon, France","nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":605,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-m-n2","teamId":"temple-m","name":"Julian Forer","classYear":"Freshman","hometown":"Frankfurt, Germany","nationality":"Germany","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-m-n3","teamId":"temple-m","name":"Doruk Calikoglu","classYear":"Freshman","hometown":"Istanbul, Turkiye","nationality":"Turkey","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-m-n4","teamId":"temple-m","name":"João Bento Carqueija","classYear":"Freshman","hometown":"Salvador, Brazil","nationality":"Brazil","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-w-n1","teamId":"temple-w","name":"Lou Baudouin","classYear":"Redshirt Freshman","hometown":"Strasbourg, France","nationality":"France","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-w-n2","teamId":"temple-w","name":"Tesse Antonis","classYear":"Redshirt Freshman","hometown":"Amsterdam, The Netherlands","nationality":"Netherlands","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-w-n3","teamId":"temple-w","name":"Sofia Becerra Morin","classYear":"Redshirt Freshman","hometown":"Veracruz, Mexico","nationality":"Mexico","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"temple-w-n4","teamId":"temple-w","name":"Beatrice Giorgetti","classYear":"Redshirt Freshman","hometown":"Florence, Italy","nationality":"Italy","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-m-n4","teamId":"temple-m","name":"Joao Bento Carqueija","classYear":"Freshman","hometown":"Salvador, Brazil","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-m-n3","teamId":"temple-m","name":"Doruk Calikoglu","classYear":"Freshman","hometown":"Istanbul, Turkiye","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-m-n1","teamId":"temple-m","name":"Adrien Ducruet","classYear":"Junior","hometown":"Lyon, France","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":610,"atpCareerHighDate":"2026-11-30","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-m-n2","teamId":"temple-m","name":"Julian Forer","classYear":"Freshman","hometown":"Frankfurt, Germany","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-w-n2","teamId":"temple-w","name":"Tesse Antonis","classYear":"Redshirt Freshman","hometown":"Amsterdam, The Netherlands","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-w-n3","teamId":"temple-w","name":"Sofia Becerra Morin","classYear":"Redshirt Freshman","hometown":"Veracruz, Mexico","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-w-n1","teamId":"temple-w","name":"Lou Carla Baudouin","classYear":"Redshirt Freshman","hometown":"Strasbourg, France","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"temple-w-n4","teamId":"temple-w","name":"Beatrice Giorgetti","classYear":"Redshirt Freshman","hometown":"Florence, Italy","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tenn-m-n1","teamId":"tenn-m","name":"Adrien Abarca","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tenn-m-n6","atpCareerHigh":1630,"teamId":"tenn-m","name":"Oscar Lacides","classYear":"Junior","hometown":"Paris, France","nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":"2025-07-21","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/oscar-lacides/l0je/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tenn-m-n5","atpCareerHigh":438,"teamId":"tenn-m","name":"Orel Kimhi","classYear":"Junior","hometown":"Jerusalem, Israel","nationality":"Israel","collegeRank":null,"atpRank":705,"atpCareerHigh":438,"atpCareerHighDate":"2024-03-18","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/orel-kimhi/k0ho/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tenn-m-n2","teamId":"tenn-m","name":"Alan Bojarski","classYear":"Sophomore","hometown":"Warsaw, Poland","nationality":"Poland","collegeRank":null,"atpRank":null,"atpCareerHigh":2176,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alan-bojarski/b0jf/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tenn-m-n4","teamId":"tenn-m","name":"Daniel Jovanovski","classYear":"Freshman","hometown":"Melbourne, Australia","nationality":"Australia","collegeRank":null,"atpRank":null,"atpCareerHigh":1396,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/daniel-jovanovski/j0fy/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tenn-m-n3","teamId":"tenn-m","name":"Martin Doskocil","classYear":"Freshman","hometown":"Czechia","nationality":"Czechia","collegeRank":null,"atpRank":null,"atpCareerHigh":1930,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/martin-doskocil/d0no/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tenn-m-n2","teamId":"tenn-m","name":"Alan Bojarski","classYear":"Sophomore","hometown":"Warsaw, Poland","nationality":"Poland","collegeRank":null,"atpRank":null,"atpCareerHigh":2176,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alan-bojarski/b0jf/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tenn-m-n4","teamId":"tenn-m","name":"Daniel Jovanovski","classYear":"Freshman","hometown":"Melbourne, Australia","nationality":"Australia","collegeRank":null,"atpRank":null,"atpCareerHigh":1400,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/daniel-jovanovski/j0fy/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tenn-m-n3","teamId":"tenn-m","name":"Martin Doskocil","classYear":"Freshman","hometown":"Czechia","nationality":"Czechia","collegeRank":null,"atpRank":null,"atpCareerHigh":1925,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/martin-doskocil/d0no/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tenn-w-n5","wtaCareerHighDate":"2026-11-02","teamId":"tenn-w","name":"Stefani Webb","classYear":"Senior","hometown":"Reservoir, Australia","nationality":"Australia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331645/stefani-webb"},"itfRank":null,"itfCareerHigh":null,"wtaRank":739,"wtaCareerHigh":316},
   {"id":"tenn-w-n4","teamId":"tenn-w","name":"Alyson Shannon","classYear":"Freshman","hometown":"Plano, Texas","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tenn-w-n3","teamId":"tenn-w","name":"Rinon Okuwaki","classYear":"Sophomore","hometown":"Saitama, Japan","nationality":"Japan","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330990/rinon-okuwaki"},"itfRank":null,"itfCareerHigh":null,"wtaRank":878,"wtaCareerHigh":532,"wtaCareerHighDate":"2025-03-03"},
@@ -265,33 +267,30 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"tenn-w-n2","teamId":"tenn-w","name":"Sarah Mildren","classYear":"Freshman","hometown":"Adelaide, Australia","nationality":"Australia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":994},
   {"id":"tex-m-n1","teamId":"tex-m","name":"Gabriel Debru","classYear":"Sophomore","hometown":null,"nationality":"France","collegeRank":null,"atpRank":690,"atpCareerHigh":233,"atpCareerHighDate":"2025-03-17","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/gabriel-debru/d0hd/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tex-m-n2","teamId":"tex-m","name":"Tomasz Berkieta","classYear":null,"hometown":null,"nationality":"Poland","collegeRank":null,"atpRank":541,"atpCareerHigh":479,"atpCareerHighDate":"2026-04-20","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/tomasz-berkieta/b0p4/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tex-m-n3","teamId":"tex-m","name":"Matej Dodig","classYear":null,"hometown":null,"nationality":"Croatia","collegeRank":null,"atpRank":251,"atpCareerHigh":144,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/matej-dodig/d0l3/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tex-m-n3","teamId":"tex-m","name":"Matej Dodig","classYear":null,"hometown":null,"nationality":"Croatia","collegeRank":null,"atpRank":251,"atpCareerHigh":144,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/matej-dodig/d0l3/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"tex-w-n1","teamId":"tex-w","name":"Rose Marie Nijkamp","classYear":"Senior","hometown":null,"nationality":"Netherlands","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332202/rose-marie-nijkamp"},"itfRank":null,"itfCareerHigh":null,"wtaRank":733,"wtaCareerHigh":682,"wtaCareerHighDate":"2025-12-22"},
   {"id":"tex-w-n2","teamId":"tex-w","name":"Arianna Zucchini","classYear":null,"hometown":null,"nationality":"Italy","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/328701/arianna-zucchini"},"itfRank":null,"itfCareerHigh":null,"wtaRank":621,"wtaCareerHigh":496,"wtaCareerHighDate":"2026-04-06"},
-  {"id":"ttu-w-n2","teamId":"ttu-w","name":"Jennifer Jackson","classYear":"Sophomore","hometown":"Spicewood, Texas","nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332862/jennifer-jackson"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1353},
-  {"id":"tulsa-m-n1","teamId":"tulsa-m","name":"Brett Gloria","classYear":"Fifth Year","hometown":"Orange, Conn.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-m-n2","teamId":"tulsa-m","name":"Alejandro Lopez Escribano","classYear":null,"hometown":null,"nationality":"Spain","collegeRank":null,"atpRank":null,"atpCareerHigh":1882,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alejandro-lopez-escribano/l0gb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-m-n3","teamId":"tulsa-m","name":"Alex Santino Nuñez vera","classYear":null,"hometown":null,"nationality":"Paraguay","collegeRank":null,"atpCareerHigh":1508,"atpCareerHighDate":"2025-07-14","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-m-n4","teamId":"tulsa-m","name":"Alvaro Ariel Frutos Alonso","classYear":null,"hometown":null,"nationality":"Paraguay","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-m-n5","teamId":"tulsa-m","name":"Otso Martikainen","classYear":"Freshman","hometown":"Helsinki, Finland","nationality":"Finland","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/otso-martikainen/m0r1/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-m-n6","teamId":"tulsa-m","name":"Dani Szabo","classYear":"Freshman","hometown":"Vaughan, Canada","nationality":"Canada","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ttu-w-n2","teamId":"ttu-w","name":"Jennifer Jackson","classYear":"Sophomore","hometown":"Spicewood, Texas","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332862/jennifer-jackson"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1353},
+  {"id":"tulsa-m-n4","teamId":"tulsa-m","name":"Alvaro Frutos","classYear":"Freshman","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-m-n1","teamId":"tulsa-m","name":"Brett Gloria","classYear":"Fifth Year","hometown":"Orange, Conn.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-m-n5","teamId":"tulsa-m","name":"Otso Martikainen","classYear":"Freshman","hometown":"Helsinki, Finland","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/otso-martikainen/m0r1/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-m-n3","teamId":"tulsa-m","name":"Alex Nunez","classYear":"Freshman","hometown":"Asuncion, Paraguay","nationality":null,"collegeRank":null,"atpCareerHigh":1508,"atpCareerHighDate":"2025-07-14","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-m-n6","teamId":"tulsa-m","name":"Dani Szabo","classYear":"Freshman","hometown":"Vaughan, Canada","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-w-n3","teamId":"tulsa-w","name":"Prisca Abbas","classYear":"Junior","hometown":"Paris, France","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-w-n5","teamId":"tulsa-w","name":"Melisa Ercan","classYear":"Junior","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":316},
+  {"id":"tulsa-w-n4","teamId":"tulsa-w","name":"Iulia Ionescu","classYear":"Sophomore","hometown":"Bucharest, Romania","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331495/iulia-andreea-ionescu"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1367},
   {"id":"tulsa-w-n6","teamId":"tulsa-w","name":"Lucy Latham","classYear":"Junior","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-w-n2","teamId":"tulsa-w","name":"Alyssa Novoa","classYear":"Junior","hometown":"Apopka, Fla.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-w-n3","teamId":"tulsa-w","name":"Prisca Abbas","classYear":"Junior","hometown":"Paris, France","nationality":"France","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"tulsa-w-n4","teamId":"tulsa-w","name":"Iulia Andreea Ionescu","classYear":"Sophomore","hometown":"Bucharest, Romania","nationality":"Romania","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331495/iulia-andreea-ionescu"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1367},
-  {"id":"tulsa-w-n5","teamId":"tulsa-w","name":"Melisa Ercan","classYear":"Junior","hometown":null,"nationality":"Australia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":316},
-  {"id":"uab-m-n1","teamId":"uab-m","name":"Juan Pablo Valdez Guzon","classYear":"Senior","hometown":null,"nationality":"Mexico","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/juan-pablo-valdez-guzon/v0ir/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uab-m-n2","teamId":"uab-m","name":"Ruben Lebron Puerta","classYear":"Sophomore","hometown":"Mallorca, Spain","nationality":"Spain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uab-m-n3","teamId":"uab-m","name":"Everette Minshew","classYear":"Freshman","hometown":"Russellville, Ala.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"tulsa-w-n2","teamId":"tulsa-w","name":"Alyssa Novoa","classYear":"Junior","hometown":"Apopka, Fla.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uab-m-n2","teamId":"uab-m","name":"Ruben Lebron Puerta","classYear":"Sophomore","hometown":"Mallorca, Spain","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uab-m-n3","teamId":"uab-m","name":"Everette Minshew","classYear":"Freshman","hometown":"Russellville, Ala.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucd-m-n1","teamId":"ucd-m","name":"Cyrus Ahmad","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucd-m-n2","teamId":"ucd-m","name":"Aiden Mueller","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucd-m-n3","teamId":"ucd-m","name":"Yahan Zhang","classYear":null,"hometown":null,"nationality":"China","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucd-w-n1","teamId":"ucd-w","name":"Eva Wang","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uci-m-n2","teamId":"uci-m","name":"Holland Snell","classYear":"Junior","hometown":"El Paso, Texas","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uci-m-n1","teamId":"uci-m","name":"Dev Mangat","classYear":"Freshman","hometown":"Aliso Viejo, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uci-m-n4","teamId":"uci-m","name":"Yashwin Krishnakumar","classYear":"Freshman","hometown":"Dublin, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uci-w-n1","teamId":"uci-w","name":"Montana Parkinson-Lubold","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ucla-m-n4","teamId":"ucla-m","name":"Nav Dayal","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpCareerHigh":1689,"atpCareerHighDate":"2026-10-05","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uci-m-n4","teamId":"uci-m","name":"Yashwin Krishnakumar","classYear":"Freshman","hometown":"Dublin, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uci-m-n1","teamId":"uci-m","name":"Dev Mangat","classYear":"Freshman","hometown":"Aliso Viejo, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uci-m-n2","teamId":"uci-m","name":"Holland Snell","classYear":"Junior","hometown":"El Paso, Texas","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ucla-m-n4","teamId":"ucla-m","name":"Nav Dayal","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpCareerHigh":1688,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucla-m-n3","teamId":"ucla-m","name":"Alessio Vasquez Gehrke","classYear":"Senior","hometown":null,"nationality":"Germany","collegeRank":null,"atpCareerHigh":1213,"atpCareerHighDate":"2025-08-04","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucla-m-n5","teamId":"ucla-m","name":"Lev Seidman","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpCareerHigh":1289,"atpCareerHighDate":"2026-08-03","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucla-w-n1","teamId":"ucla-w","name":"Jessica Bernales","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331275/jessica-bernales"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -299,9 +298,9 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"ucr-m-n1","teamId":"ucr-m","name":"Michael Herring","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucr-m-n2","teamId":"ucr-m","name":"Matteo Ceradelli","classYear":"Senior","hometown":null,"nationality":"Italy","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucr-m-n3","teamId":"ucr-m","name":"Christopher Hong","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ucr-w-n1","teamId":"ucr-w","name":"Kaylin Kielty","classYear":"RS So.","hometown":"Canyon Lake, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ucr-w-n1","teamId":"ucr-w","name":"Kaylin Kielty","classYear":"RS So.","hometown":"Canyon Lake, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucr-w-n2","teamId":"ucr-w","name":"Ava Min","classYear":"Freshman","hometown":"Palos Verdes, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"ucr-w-n3","teamId":"ucr-w","name":"Gabriela Pimentel","classYear":"Sophomore","hometown":"Lima, Peru","nationality":"Peru","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"ucr-w-n4","teamId":"ucr-w","name":"Gaby Pimentel","classYear":"Sophomore","hometown":"Lima, Peru","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucsd-m-n6","teamId":"ucsd-m","name":"Oskar Rouse","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucsd-m-n7","teamId":"ucsd-m","name":"Nicholas Lilov","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucsd-m-n8","teamId":"ucsd-m","name":"Cayden Wang","classYear":"Sophomore","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -312,51 +311,51 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"ucsd-w-n3","teamId":"ucsd-w","name":"Emma Pell","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucsd-w-n4","teamId":"ucsd-w","name":"Sonya Goldberg","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"ucsd-w-n5","teamId":"ucsd-w","name":"Kannchaya Chungwatana","classYear":"Freshman","hometown":null,"nationality":"Thailand","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uga-m-n8","atpCareerHighDate":"2026-11-23","atpCareerHigh":983,"teamId":"uga-m","name":"William Jansen","classYear":"Senior","hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":null,"atpCareerHigh":983,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/william-jansen/j0ct/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uga-m-n8","atpCareerHighDate":"2026-11-30","atpCareerHigh":886,"teamId":"uga-m","name":"William Jansen","classYear":"Senior","hometown":null,"nationality":"Great Britain","collegeRank":null,"atpRank":null,"atpCareerHigh":886,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/william-jansen/j0ct/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"uga-m-n5","teamId":"uga-m","name":"Noble Renfrow","classYear":"Freshman","hometown":"Winter Park, Florida","nationality":"Florida","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"uga-m-n3","teamId":"uga-m","name":"Maxime Dubouch","classYear":"Senior","hometown":"Reims, France","nationality":"France","collegeRank":null,"atpRank":null,"atpCareerHigh":1560,"atpCareerHighDate":"2022-08-29","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/maxime-dubouch/d0hq/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"uga-m-n2","teamId":"uga-m","name":"Andrew Delgado","classYear":"Junior","hometown":"High Point, S.C.","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1592,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/andrew-delgado/d0mb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"uga-m-n1","teamId":"uga-m","name":"Julian Alonso","classYear":"Senior","hometown":"Bradenton, Fla.","nationality":"USA","collegeRank":null,"atpCareerHigh":1121,"atpCareerHighDate":"2026-06-08","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"uga-m-n4","teamId":"uga-m","name":"Eudald Gonzalez","classYear":null,"hometown":null,"nationality":"Spain","collegeRank":null,"atpCareerHigh":1686,"atpCareerHighDate":"2026-04-06","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uga-m-n6","teamId":"uga-m","name":"Oliver Sanders","classYear":"Freshman","hometown":"Prague, Czech Republic","nationality":"Czech Republic","collegeRank":null,"atpRank":null,"atpCareerHigh":1636,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uga-m-n7","teamId":"uga-m","name":"James Weber","classYear":"Freshman","hometown":"Marietta, Ga.","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1664,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uga-w-n1","teamId":"uga-w","name":"Bella Payne","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335920/bella-payne"},"itfRank":null,"itfCareerHigh":null,"wtaRank":560,"wtaCareerHigh":560,"wtaCareerHighDate":"2026-12-01"},
+  {"id":"uga-m-n6","teamId":"uga-m","name":"Oliver Sanders","classYear":"Freshman","hometown":"Prague, Czech Republic","nationality":"Czech Republic","collegeRank":null,"atpRank":null,"atpCareerHigh":1644,"atpCareerHighDate":"2026-11-30","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uga-m-n7","teamId":"uga-m","name":"James Weber","classYear":"Freshman","hometown":"Marietta, Ga.","nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1686,"atpCareerHighDate":"2026-11-30","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uga-w-n1","teamId":"uga-w","name":"Bella Payne","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335920/bella-payne"},"itfRank":null,"itfCareerHigh":null,"wtaRank":560,"wtaCareerHigh":560,"wtaCareerHighDate":"2026-12-14"},
   {"id":"uga-w-n2","teamId":"uga-w","name":"Nadia Lagaev","classYear":"Freshman","hometown":null,"nationality":"Canada","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333262/nadia-lagaev"},"itfRank":null,"itfCareerHigh":null,"wtaRank":897,"wtaCareerHigh":850,"wtaCareerHighDate":"2025-07-21"},
-  {"id":"uga-w-n3","teamId":"uga-w","name":"Linea Bajraliu","classYear":"Freshman","hometown":null,"nationality":"Sweden","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331958/linea-bajraliu"},"itfRank":null,"itfCareerHigh":null,"wtaRank":567,"wtaCareerHigh":526,"wtaCareerHighDate":"2026-11-23"},
+  {"id":"uga-w-n3","teamId":"uga-w","name":"Linea Bajraliu","classYear":"Freshman","hometown":null,"nationality":"Sweden","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331958/linea-bajraliu"},"itfRank":null,"itfCareerHigh":null,"wtaRank":567,"wtaCareerHigh":567,"wtaCareerHighDate":"2026-08-10"},
   {"id":"uga-w-n4","teamId":"uga-w","name":"Ava Rodriguez","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":872},
   {"id":"uga-w-n5","teamId":"uga-w","name":"Ranah Akua Stoiber","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/330953/ranah-stoiber"},"itfRank":null,"itfCareerHigh":null,"wtaRank":553,"wtaCareerHigh":421,"wtaCareerHighDate":"2025-11-03"},
-  {"id":"uk-m-n1","teamId":"uk-m","name":"Rafael Ymer","classYear":"Junior","hometown":null,"nationality":"Sweden","collegeRank":null,"atpRank":null,"atpCareerHigh":1438,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/rafael-ymer/y0be/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uk-m-n2","teamId":"uk-m","name":"Tom Sickenberger","classYear":null,"hometown":null,"nationality":"Germany","collegeRank":null,"atpRank":null,"atpCareerHigh":1269,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/tom-sickenberger/s0zh/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uk-m-n1","teamId":"uk-m","name":"Rafael Ymer","classYear":"Junior","hometown":null,"nationality":"Sweden","collegeRank":null,"atpRank":null,"atpCareerHigh":1434,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/rafael-ymer/y0be/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uk-m-n2","teamId":"uk-m","name":"Tom Sickenberger","classYear":null,"hometown":null,"nationality":"Germany","collegeRank":null,"atpRank":null,"atpCareerHigh":1270,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/tom-sickenberger/s0zh/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"uk-m-n3","teamId":"uk-m","name":"Isaac Forde","classYear":null,"hometown":null,"nationality":"Great Britain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uk-m-n4","teamId":"uk-m","name":"Johan Oscar Lien","classYear":null,"hometown":null,"nationality":"Norway","collegeRank":null,"atpRank":null,"atpCareerHigh":843,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/johan-oscar-lien/l0mu/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"uk-m-n6","teamId":"uk-m","name":"Rihards Neimanis","classYear":null,"hometown":null,"nationality":"Latvia","collegeRank":null,"atpCareerHigh":1409,"atpCareerHighDate":"2026-11-16","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"unc-m-n1","teamId":"unc-m","name":"Sebastian Sec","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1734,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/sebastian-sec/s0tw/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uk-m-n4","teamId":"uk-m","name":"Johan Oscar Lien","classYear":null,"hometown":null,"nationality":"Norway","collegeRank":null,"atpRank":null,"atpCareerHigh":842,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/johan-oscar-lien/l0mu/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"uk-m-n6","teamId":"uk-m","name":"Rihards Neimanis","classYear":null,"hometown":null,"nationality":"Latvia","collegeRank":null,"atpCareerHigh":1401,"atpCareerHighDate":"2026-11-23","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"unc-m-n1","teamId":"unc-m","name":"Sebastian Sec","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":1739,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/sebastian-sec/s0tw/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"unc-w-n1","teamId":"unc-w","name":"Alexis Nguyen","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332741/alexis-nguyen"},"itfRank":null,"itfCareerHigh":null,"wtaRank":685,"wtaCareerHigh":618,"wtaCareerHighDate":"2026-02-02"},
   {"id":"unc-w-n2","teamId":"unc-w","name":"Avery Nguyen","classYear":"Freshman","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"unc-w-n3","wtaCareerHighDate":"2022-08-01","teamId":"unc-w","name":"Nicole Khirin","classYear":"Senior","hometown":null,"nationality":"Israel","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/325487/nicole-khirin"},"itfRank":null,"itfCareerHigh":null,"wtaRank":823,"wtaCareerHigh":419},
   {"id":"unc-w-n4","teamId":"unc-w","name":"Aya Manning","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"unc-w-n5","teamId":"unc-w","name":"Ishika Ashar","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/335455/ishika-ashar"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usc-m-n1","teamId":"usc-m","name":"Aleksa Krivokapic","classYear":"Graduate","hometown":"Podgorica, Montenegro","nationality":"Montenegro","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/aleksa-krivokapic/k0ji/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usc-w-n1","teamId":"usc-w","name":"Grace Levelston","classYear":"Senior","hometown":"Vero Beach, FL","nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331654/grace-levelston"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1090},
-  {"id":"usc-w-n3","teamId":"usc-w","name":"Kiara Zabkova","classYear":"Freshman","hometown":"Trnava, Slovakia","nationality":"Slovakia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332767/kiara-zabkova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1068},
-  {"id":"usc-w-n4","teamId":"usc-w","name":"Alexandra Wolf","classYear":"Freshman","hometown":"Pacific Palisades, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usc-m-n1","teamId":"usc-m","name":"Aleksa Krivokapic","classYear":"Graduate","hometown":"Podgorica, Montenegro","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/aleksa-krivokapic/k0ji/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usc-w-n1","teamId":"usc-w","name":"Gracie Levelston","classYear":"Senior","hometown":"Vero Beach, FL","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331654/grace-levelston"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1090},
+  {"id":"usc-w-n2","teamId":"usc-w","name":"Lexi Wolf","classYear":"Freshman","hometown":"Pacific Palisades, Calif.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usc-w-n3","teamId":"usc-w","name":"Kiara Zabkova","classYear":"Freshman","hometown":"Trnava, Slovakia","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332767/kiara-zabkova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1068},
   {"id":"usd-m-n3","teamId":"usd-m","name":"Tiger Semler","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usd-m-n1","teamId":"usd-m","name":"Nicolas Baena","classYear":null,"hometown":null,"nationality":"Peru","collegeRank":null,"atpRank":null,"atpCareerHigh":2101,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/nicolas-baena/b0yb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usd-m-n2","teamId":"usd-m","name":"Botond Nagy","classYear":null,"hometown":null,"nationality":"Hungary","collegeRank":null,"atpRank":null,"atpCareerHigh":2093,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/botond-nagy/n0fo/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usd-m-n1","teamId":"usd-m","name":"Nicolas Baena","classYear":null,"hometown":null,"nationality":"Peru","collegeRank":null,"atpRank":null,"atpCareerHigh":2100,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/nicolas-baena/b0yb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usd-m-n2","teamId":"usd-m","name":"Botond Nagy","classYear":null,"hometown":null,"nationality":"Hungary","collegeRank":null,"atpRank":null,"atpCareerHigh":2093,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/botond-nagy/n0fo/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"usd-w-n1","wtaCareerHighDate":"2026-11-02","teamId":"usd-w","name":"Emily Deming","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332183/emily-deming"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":537},
   {"id":"usd-w-n5","teamId":"usd-w","name":"Akira Roy","classYear":null,"hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"usd-w-n4","teamId":"usd-w","name":"Lila Grace Bachour","classYear":null,"hometown":null,"nationality":"France","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/336685/lila-grace-bachour"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usf-m-n1","teamId":"usf-m","name":"Walid Ahouda","classYear":"Senior","hometown":"Casablanca, Morocco","nationality":"Morocco","collegeRank":null,"atpRank":null,"atpCareerHigh":693,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/walid-ahouda/a0ey/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usf-m-n2","teamId":"usf-m","name":"Leo Galliano","classYear":"Junior","hometown":"Chalais, Switzerland ","nationality":"Switzerland","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usf-m-n3","teamId":"usf-m","name":"Ashton McLeod","classYear":"Freshman","hometown":null,"nationality":"Australia","collegeRank":null,"atpCareerHigh":1311,"atpCareerHighDate":"2026-10-19","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usf-m-n4","teamId":"usf-m","name":"Artem Lyapshin","classYear":"Rs.","hometown":null,"nationality":"Germany","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usf-w-n1","teamId":"usf-w","name":"Zoe Lazar","classYear":"Junior","hometown":"Pinamar, Buenos Aires ","nationality":"Argentina","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333043/zoe-lazar"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"usf-w-n2","teamId":"usf-w","name":"Paulina Montiel","classYear":"Junior","hometown":"Apizaco, Tlaxcala","nationality":"Mexico","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334453/paulina-montiel"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1316},
+  {"id":"usf-m-n1","teamId":"usf-m","name":"Walid Ahouda","classYear":"Senior","hometown":"Casablanca, Morocco","nationality":null,"collegeRank":null,"atpRank":null,"atpCareerHigh":690,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/walid-ahouda/a0ey/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usf-m-n2","teamId":"usf-m","name":"Leo Galliano","classYear":"Junior","hometown":"Chalais, Switzerland ","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usf-m-n4","teamId":"usf-m","name":"Artem Lyapshin","classYear":"Rs.","hometown":null,"nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usf-m-n3","teamId":"usf-m","name":"Ashton McLeod","classYear":"Freshman","hometown":null,"nationality":null,"collegeRank":null,"atpCareerHigh":1311,"atpCareerHighDate":"2026-10-19","proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usf-w-n1","teamId":"usf-w","name":"Zoe Lazar","classYear":"Junior","hometown":"Pinamar, Buenos Aires ","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333043/zoe-lazar"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"usf-w-n2","teamId":"usf-w","name":"Paulina Montiel","classYear":"Junior","hometown":"Apizaco, Tlaxcala","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334453/paulina-montiel"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1316},
   {"id":"utsa-m-n1","teamId":"utsa-m","name":"Dmitri Goubin","classYear":"Senior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"utsa-w-n1","teamId":"utsa-w","name":"Diana Khaydarshina","classYear":"Senior","hometown":null,"nationality":"Russia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"utsa-w-n2","teamId":"utsa-w","name":"Gabriela Felix da Silva","classYear":"Junior","hometown":null,"nationality":"Brazil","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331551/gabriela-felix-da-silva"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1290},
   {"id":"utsa-w-n3","teamId":"utsa-w","name":"Katsiaryna Dubik","classYear":"Freshman","hometown":null,"nationality":"Belarus","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"van-m-n1","teamId":"van-m","name":"Roshan Santhosh","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":2176,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/roshan-santhosh/s1dn/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"van-m-n1","teamId":"van-m","name":"Roshan Santhosh","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"atpRank":null,"atpCareerHigh":2177,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/roshan-santhosh/s1dn/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"van-m-n2","teamId":"van-m","name":"Leonardo Ljubicic","classYear":null,"hometown":null,"nationality":"Monaco","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"van-w-n1","teamId":"van-w","name":"Artemis Aslanisvili","classYear":"Junior","hometown":null,"nationality":"Greece","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/332879/artemis-aslanisvili"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"van-w-n2","teamId":"van-w","name":"Julie Jirakova","classYear":null,"hometown":null,"nationality":"Czech Republic","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
@@ -366,24 +365,31 @@ export const refresh2627NewPlayers = globalThis.__BAGEL_REMOTE__?.["roster2627"]
   {"id":"wake-w-n2","teamId":"wake-w","name":"Catherine Rennard","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"wake-w-n3","teamId":"wake-w","name":"Lillian Santos","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"wake-w-n4","teamId":"wake-w","name":"Bella Jacutin-Mariona","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wash-m-n1","teamId":"wash-m","name":"Luis Felipe Ferraz Sandoval Carvalho","classYear":"3rd","hometown":"São Paulo, Brazil","nationality":"Brazil","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wash-m-n1","teamId":"wash-m","name":"Luis Carvalho","classYear":"3rd","hometown":"São Paulo, Brazil","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"wich-w-n1","teamId":"wich-w","name":"Judy Tawila","classYear":null,"hometown":null,"nationality":"Egypt","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wisc-m-n1","teamId":"wisc-m","name":"Jens Holger Nissen","classYear":"Freshman","hometown":"Ellicott City, Maryland","nationality":"Denmark","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wisc-w-n1","teamId":"wisc-w","name":"Thea Latak","classYear":"Freshman","hometown":"Darien, IL","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wisc-w-n2","teamId":"wisc-w","name":"Gabriela Skrabalova","classYear":"Freshman","hometown":"Prerov, Czechia","nationality":"Czech Republic","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331119/gabriela-skrabalova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wisc-m-n1","teamId":"wisc-m","name":"Holger Nissen","classYear":"Freshman","hometown":"Ellicott City, Maryland","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wisc-w-n1","teamId":"wisc-w","name":"Thea Latak","classYear":"Freshman","hometown":"Darien, IL","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wisc-w-n2","teamId":"wisc-w","name":"Gabriela Skrabalova","classYear":"Freshman","hometown":"Prerov, Czechia","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/331119/gabriela-skrabalova"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"wsu-w-n1","teamId":"wsu-w","name":"Katiana Gonzalez","classYear":"Freshman","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"wsu-w-n2","teamId":"wsu-w","name":"Gabriella Harper","classYear":null,"hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"wsu-w-n3","teamId":"wsu-w","name":"Clara Schoen","classYear":null,"hometown":null,"nationality":"Germany","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333904/clara-schoen"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wvu-w-n1","teamId":"wvu-w","name":"Rio Maeda","classYear":"Junior","hometown":"Tokyo, Japan","nationality":"Japan","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334667/rio-maeda"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wvu-w-n2","teamId":"wvu-w","name":"Ela Plosnik","classYear":"Sophomore","hometown":"Maribor, Slovenia","nationality":"Slovenia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333335/ela-plosnik"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1062,"wtaCareerHighDate":"2026-11-16"},
-  {"id":"wvu-w-n3","teamId":"wvu-w","name":"Sorana Matis","classYear":"Freshman","hometown":"Mallorca, Spain","nationality":"Spain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wvu-w-n4","teamId":"wvu-w","name":"Daniela Gonzales","classYear":"Freshman","hometown":"Trujillo, Peru","nationality":"Peru","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
-  {"id":"wvu-w-n5","teamId":"wvu-w","name":"Sela Byers","classYear":"Freshman","hometown":"Morgantown, W.Va.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wvu-w-n5","teamId":"wvu-w","name":"Sela Byers","classYear":"Freshman","hometown":"Morgantown, W.Va.","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wvu-w-n4","teamId":"wvu-w","name":"Daniela Gonzales","classYear":"Freshman","hometown":"Trujillo, Peru","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wvu-w-n1","teamId":"wvu-w","name":"Rio Maeda","classYear":"Junior","hometown":"Tokyo, Japan","nationality":null,"collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/334667/rio-maeda"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"wvu-w-n3","teamId":"wvu-w","name":"Sorana Matis","classYear":"Freshman","hometown":"Mallorca, Spain","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
   {"id":"yale-w-n1","teamId":"yale-w","name":"Ziye Liu","classYear":null,"hometown":null,"nationality":"Canada","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null},
+  {"id":"dart-m-n1","teamId":"dart-m","name":"Kunanan Pantaratorn","classYear":"Fy.","hometown":"Bangkok, Thailand","nationality":"Thailand","collegeRank":null,"atpRank":null,"atpCareerHigh":1769,"atpCareerHighDate":"2026-11-23","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/kunanan-pantaratorn/p0p2/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"hou-w-n1","teamId":"hou-w","name":"Vlada Razina","classYear":"Freshman","hometown":"Minsk, Belarus","nationality":"Belarus","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"prin-m-n4","teamId":"prin-m","name":"JunHao Luo","classYear":"Freshman","hometown":"Chengdu, China","nationality":null,"collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"tulsa-m-n2","teamId":"tulsa-m","name":"Alejandro Lopez Escribano","classYear":null,"hometown":null,"nationality":"Spain","collegeRank":null,"atpRank":null,"atpCareerHigh":1878,"atpCareerHighDate":"2026-11-30","proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/alejandro-lopez-escribano/l0gb/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"uab-m-n1","teamId":"uab-m","name":"Juan Pablo Valdez Guzon","classYear":"Senior","hometown":null,"nationality":"Mexico","collegeRank":null,"atpRank":null,"atpCareerHigh":null,"atpCareerHighDate":null,"proLink":{"orgProfileUrl":"https://www.atptour.com/en/players/juan-pablo-valdez-guzon/v0ir/overview"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"uci-w-n1","teamId":"uci-w","name":"Montana Parkinson-Lubold","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"ucr-w-n3","teamId":"ucr-w","name":"Gabriela Pimentel","classYear":"Sophomore","hometown":"Lima, Peru","nationality":"Peru","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"usc-w-n4","teamId":"usc-w","name":"Alexandra Wolf","classYear":"Freshman","hometown":"Pacific Palisades, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
+  {"id":"wvu-w-n2","teamId":"wvu-w","name":"Ela Plosnik","classYear":"Sophomore","hometown":"Maribor, Slovenia","nationality":"Slovenia","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333335/ela-plosnik"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":1062,"wtaCareerHighDate":"2026-11-16","former":true},
   {"id":"aub-m-n5","teamId":"aub-m","name":"Alvaro Jimenez Roman","classYear":null,"hometown":null,"nationality":"Spain","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
   {"id":"rice-w-n1","teamId":"rice-w","name":"Valentina Ponce Serrano","classYear":"Junior","hometown":null,"nationality":"Ecuador","collegeRank":null,"proLink":{"orgProfileUrl":"https://www.wtatennis.com/players/333047/valentina-ponce-serrano"},"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
   {"id":"uci-m-n3","teamId":"uci-m","name":"Yashwin Krishnakur","classYear":"Freshman","hometown":"Dublin, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
-  {"id":"usc-w-n2","teamId":"usc-w","name":"Lexi Wolf","classYear":"Freshman","hometown":"Pacific Palisades, Calif.","nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
   {"id":"cpoly-w-n2","teamId":"cpoly-w","name":"Anushree Shekhera","classYear":"Junior","hometown":null,"nationality":"USA","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
   {"id":"fla-w-n5","teamId":"fla-w","name":"Nikki Daubnerova","classYear":"Junior","hometown":null,"nationality":"Slovakia","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
   {"id":"sc-w-n4","teamId":"sc-w","name":"Anna Bella Bianca Larsson","classYear":"Junior","hometown":null,"nationality":"Sweden","collegeRank":null,"proLink":null,"itfRank":null,"itfCareerHigh":null,"wtaRank":null,"wtaCareerHigh":null,"former":true},
@@ -556,8 +562,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": null,
   "nationality": "Canada",
   "former": false,
-  "atpCareerHigh": 973,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 941,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ariz-m-fp224": {
   "classYear": "Junior",
@@ -1137,20 +1143,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "aub-w-h7": {
   "former": true
  },
- "bay-m-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Fayetteville, N.C.",
-  "nationality": "USA",
-  "former": false
- },
- "bay-m-fp67": {
-  "classYear": "Senior",
-  "hometown": "Windhoek, Namibia",
-  "nationality": "Namibia",
-  "former": false,
-  "atpCareerHigh": 1117,
-  "atpCareerHighDate": "2024-07-15"
- },
  "bay-m-p1": {
   "classYear": "Senior",
   "hometown": "Pretoria, South Africa",
@@ -1158,6 +1150,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 1037,
   "atpCareerHighDate": "2026-08-31"
+ },
+ "bay-m-p2": {
+  "classYear": "Sophomore",
+  "hometown": "Naples, Fla.",
+  "nationality": "USA",
+  "former": false
  },
  "bay-m-p3": {
   "classYear": "Senior",
@@ -1167,24 +1165,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1512,
   "atpCareerHighDate": "2024-02-05"
  },
- "bay-m-p9": {
-  "classYear": "Senior",
-  "hometown": "Nuremberg, Germany",
-  "nationality": "Germany",
-  "former": false,
-  "atpCareerHigh": 1237,
-  "atpCareerHighDate": "2026-10-19"
- },
- "bay-m-p2": {
-  "classYear": "Sophomore",
-  "hometown": "Naples, Fla.",
-  "nationality": "USA",
-  "former": false
- },
- "bay-m-p7": {
+ "bay-m-p4": {
   "classYear": "Freshman",
-  "hometown": "New Canaan, Conn.",
-  "nationality": "USA",
+  "hometown": "Copenhagen, Denmark",
+  "nationality": "Denmark",
   "former": false
  },
  "bay-m-p5": {
@@ -1193,18 +1177,30 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Czech Republic",
   "former": false
  },
- "bay-m-p6": {
+ "bay-m-p7": {
   "classYear": "Freshman",
-  "hometown": "Durban, South Africa",
-  "nationality": "South Africa",
-  "former": true,
-  "atpCareerHigh": 1489,
-  "atpCareerHighDate": "2025-07-28"
+  "hometown": "New Canaan, Conn.",
+  "nationality": "USA",
+  "former": false
  },
- "bay-m-p4": {
-  "classYear": "Freshman",
-  "hometown": "Copenhagen, Denmark",
-  "nationality": "Denmark",
+ "bay-m-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Fayetteville, N.C.",
+  "nationality": "USA",
+  "former": false
+ },
+ "bay-m-p9": {
+  "classYear": "Senior",
+  "hometown": "Nuremberg, Germany",
+  "nationality": "Germany",
+  "former": false,
+  "atpCareerHigh": 1213,
+  "atpCareerHighDate": "2026-11-23"
+ },
+ "bay-m-p10": {
+  "classYear": "Senior",
+  "hometown": "Windhoek, Namibia",
+  "nationality": "Namibia",
   "former": false
  },
  "bay-m-fp63": {
@@ -1219,11 +1215,18 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "bay-m-fp66": {
   "former": true
  },
+ "bay-m-fp67": {
+  "former": true,
+  "atpCareerHigh": 1107,
+  "atpCareerHighDate": "2026-11-23"
+ },
  "bay-m-fp221": {
   "former": true
  },
- "bay-m-p10": {
-  "former": true
+ "bay-m-p6": {
+  "former": true,
+  "atpCareerHigh": 1489,
+  "atpCareerHighDate": "2025-07-28"
  },
  "bay-m-h10": {
   "former": true
@@ -1255,16 +1258,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "bay-m-h9": {
   "former": true
  },
- "bay-w-p5": {
-  "classYear": "Freshman",
-  "hometown": "Yonkers, N.Y.",
-  "nationality": "USA",
+ "bay-w-p1": {
+  "classYear": "Junior",
+  "hometown": "Pretoria, South Africa",
+  "nationality": "South Africa",
   "former": false
  },
- "bay-w-p4": {
-  "classYear": "Senior",
-  "hometown": "Piechanin, Poland",
-  "nationality": "Poland",
+ "bay-w-fp231": {
+  "classYear": "Fifth Year",
+  "hometown": "Tianshui, China",
+  "nationality": "China",
   "former": false
  },
  "bay-w-p2": {
@@ -1273,10 +1276,34 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "bay-w-fp231": {
-  "classYear": "Fifth Year",
-  "hometown": "Tianshui, China",
-  "nationality": "China",
+ "bay-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Zagreb, Croatia",
+  "nationality": "Croatia",
+  "former": false
+ },
+ "bay-w-p4": {
+  "classYear": "Senior",
+  "hometown": "Piechanin, Poland",
+  "nationality": "Poland",
+  "former": false
+ },
+ "bay-w-p5": {
+  "classYear": "Freshman",
+  "hometown": "Yonkers, N.Y.",
+  "nationality": "USA",
+  "former": false
+ },
+ "bay-w-p6": {
+  "classYear": "Freshman",
+  "hometown": "Oxford, England",
+  "nationality": "Great Britain",
+  "former": false
+ },
+ "bay-w-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Melbourne, Australia",
+  "nationality": "Australia",
   "former": false
  },
  "bay-w-p8": {
@@ -1287,24 +1314,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1358,
   "wtaCareerHighDate": "2024-05-27"
  },
- "bay-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Zagreb, Croatia",
-  "nationality": "Croatia",
-  "former": false
- },
- "bay-w-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Melbourne, Australia",
-  "nationality": "Australia",
-  "former": false
- },
- "bay-w-p6": {
-  "classYear": "Freshman",
-  "hometown": "Oxford, England",
-  "nationality": "Great Britain",
-  "former": false
- },
  "bay-w-fp232": {
   "former": true
  },
@@ -1312,9 +1321,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "bay-w-fp234": {
-  "former": true
- },
- "bay-w-p1": {
   "former": true
  },
  "bay-w-h12": {
@@ -1473,24 +1479,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "bc-w-h2": {
   "former": true
  },
- "brown-m-p5": {
-  "classYear": "Junior",
-  "hometown": "Los Angeles, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-m-p3": {
-  "classYear": "Senior",
-  "hometown": "Parsippany, N.J.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-m-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Weston, Mass.",
-  "nationality": "USA",
-  "former": false
- },
  "brown-m-p1": {
   "classYear": "Freshman",
   "hometown": "Rochester, Minn.",
@@ -1503,33 +1491,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Canada",
   "former": false
  },
- "brown-m-p9": {
-  "classYear": "Junior",
-  "hometown": "Brela, Croatia",
-  "nationality": "Croatia",
-  "former": false
- },
- "brown-m-p8": {
-  "classYear": "Junior",
-  "hometown": "Enfield, Conn.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-m-p12": {
-  "classYear": "Sophomore",
-  "hometown": "San Diego, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-m-p6": {
-  "classYear": "Sophomore",
-  "hometown": "New York, N.Y.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-m-p11": {
-  "classYear": "Sophomore",
-  "hometown": "West Lake Hills, Texas",
+ "brown-m-p3": {
+  "classYear": "Senior",
+  "hometown": "Parsippany, N.J.",
   "nationality": "USA",
   "former": false
  },
@@ -1539,10 +1503,52 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "brown-m-p5": {
+  "classYear": "Junior",
+  "hometown": "Los Angeles, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-m-p6": {
+  "classYear": "Sophomore",
+  "hometown": "New York, N.Y.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-m-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Weston, Mass.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-m-p8": {
+  "classYear": "Junior",
+  "hometown": "Enfield, Conn.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-m-p9": {
+  "classYear": "Junior",
+  "hometown": "Brela, Croatia",
+  "nationality": "Croatia",
+  "former": false
+ },
  "brown-m-p10": {
   "classYear": "Freshman",
   "hometown": "Singapore",
   "nationality": "India",
+  "former": false
+ },
+ "brown-m-p11": {
+  "classYear": "Sophomore",
+  "hometown": "West Lake Hills, Texas",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-m-p12": {
+  "classYear": "Sophomore",
+  "hometown": "San Diego, Calif.",
+  "nationality": "USA",
   "former": false
  },
  "brown-m-fp177": {
@@ -1557,17 +1563,47 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "brown-m-h11": {
   "former": true
  },
- "brown-w-p12": {
-  "classYear": "Junior",
-  "hometown": "Ann Arbor, Mich.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-w-fp398": {
+ "brown-w-p1": {
   "classYear": "Senior",
   "hometown": "New York, N.Y.",
   "nationality": "USA",
-  "former": true
+  "former": false
+ },
+ "brown-w-p2": {
+  "classYear": "Freshman",
+  "hometown": "Menlo Park, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-w-p3": {
+  "classYear": "Freshman",
+  "hometown": "Springfield, Va.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-w-p4": {
+  "classYear": "Junior",
+  "hometown": "West Chester, Pa.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-w-p5": {
+  "classYear": "Freshman",
+  "hometown": "London, England",
+  "nationality": "Great Britain",
+  "former": false
+ },
+ "brown-w-p6": {
+  "classYear": "Sophomore",
+  "hometown": "Deerfield, Ill.",
+  "nationality": "USA",
+  "former": false
+ },
+ "brown-w-p7": {
+  "classYear": "Freshman",
+  "hometown": "San Juan, Puerto Rico",
+  "nationality": "Puerto Rico",
+  "former": false
  },
  "brown-w-p8": {
   "classYear": "Junior",
@@ -1581,16 +1617,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "brown-w-p13": {
-  "classYear": "Senior",
-  "hometown": "Lake Forest, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-w-fp422": {
-  "classYear": "Junior",
-  "hometown": "West Chester, Pa.",
-  "nationality": "USA",
+ "brown-w-p10": {
+  "classYear": "Sophomore",
+  "hometown": "Key Biscayne, Fla.",
+  "nationality": "Switzerland",
   "former": false
  },
  "brown-w-p11": {
@@ -1599,49 +1629,25 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Hong Kong",
   "former": false
  },
- "brown-w-p10": {
-  "classYear": "Sophomore",
-  "hometown": "Key Biscayne, Fla.",
-  "nationality": "Switzerland",
-  "former": false
- },
- "brown-w-p6": {
-  "classYear": "Sophomore",
-  "hometown": "Deerfield, Ill.",
+ "brown-w-p12": {
+  "classYear": "Junior",
+  "hometown": "Ann Arbor, Mich.",
   "nationality": "USA",
   "former": false
  },
- "brown-w-p3": {
-  "classYear": "Freshman",
-  "hometown": "Springfield, Va.",
+ "brown-w-p13": {
+  "classYear": "Senior",
+  "hometown": "Lake Forest, Calif.",
   "nationality": "USA",
   "former": false
  },
- "brown-w-p7": {
-  "classYear": "Freshman",
-  "hometown": "San Juan, Puerto Rico",
-  "nationality": "Puerto Rico",
-  "former": false
- },
- "brown-w-p2": {
-  "classYear": "Freshman",
-  "hometown": "Menlo Park, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "brown-w-p5": {
-  "classYear": "Freshman",
-  "hometown": "London, England",
-  "nationality": "Great Britain",
-  "former": false
+ "brown-w-fp398": {
+  "former": true
  },
  "brown-w-fp399": {
   "former": true
  },
- "brown-w-p1": {
-  "former": true
- },
- "brown-w-p4": {
+ "brown-w-fp422": {
   "former": true
  },
  "byu-m-p9": {
@@ -1692,8 +1698,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "byu-m-p1": {
-  "former": true,
-  "classYear": "Senior"
+  "former": true
  },
  "byu-m-p2": {
   "former": true
@@ -1702,8 +1707,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "byu-m-p8": {
-  "former": true,
-  "classYear": "Senior"
+  "former": true
  },
  "byu-w-p5": {
   "classYear": null,
@@ -2179,22 +2183,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "clem-w-h5": {
   "former": true
  },
+ "clt-m-p1": {
+  "classYear": "Freshman",
+  "hometown": "Lexington, S.C.",
+  "nationality": "USA",
+  "former": false
+ },
  "clt-m-p2": {
   "classYear": "Sophomore",
   "hometown": "Charlotte, N.C.",
   "nationality": "USA",
   "former": false
  },
- "clt-m-fp98": {
-  "classYear": "Senior",
-  "hometown": null,
+ "clt-m-p3": {
+  "classYear": "Freshman",
+  "hometown": "Naples, Fla.",
   "nationality": "USA",
-  "former": false
- },
- "clt-m-p10": {
-  "classYear": "Junior",
-  "hometown": "Vancouver, Canada",
-  "nationality": "Canada",
   "former": false
  },
  "clt-m-p4": {
@@ -2203,10 +2207,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Argentina",
   "former": false
  },
+ "clt-m-p5": {
+  "classYear": "Sophomore",
+  "hometown": "Stuttgart, Germany",
+  "nationality": "Germany",
+  "former": false
+ },
+ "clt-m-p6": {
+  "classYear": "Freshman",
+  "hometown": "Aschaffenburg, Germany",
+  "nationality": "Germany",
+  "former": false
+ },
  "clt-m-p7": {
   "classYear": "Junior",
   "hometown": "Kumamoto, Japan",
   "nationality": "Japan",
+  "former": false
+ },
+ "clt-m-p8": {
+  "classYear": "Redshirt Senior",
+  "hometown": "Barcelona, Spain",
+  "nationality": "Spain",
   "former": false
  },
  "clt-m-p9": {
@@ -2217,28 +2239,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1905,
   "atpCareerHighDate": "2026-07-27"
  },
- "clt-m-p1": {
-  "classYear": "Freshman",
-  "hometown": "Lexington, S.C.",
-  "nationality": "USA",
-  "former": false
- },
- "clt-m-p5": {
-  "classYear": "Sophomore",
-  "hometown": "Stuttgart, Germany",
-  "nationality": "Germany",
-  "former": false
- },
- "clt-m-p3": {
-  "classYear": "Freshman",
-  "hometown": "Naples, Fla.",
-  "nationality": "USA",
-  "former": false
- },
- "clt-m-p6": {
-  "classYear": "Freshman",
-  "hometown": "Aschaffenburg, Germany",
-  "nationality": "Germany",
+ "clt-m-p10": {
+  "classYear": "Junior",
+  "hometown": "Vancouver, Canada",
+  "nationality": "Canada",
   "former": false
  },
  "clt-m-fp95": {
@@ -2250,31 +2254,19 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "clt-m-fp97": {
   "former": true
  },
- "clt-m-fp99": {
+ "clt-m-fp98": {
   "former": true
  },
- "clt-m-p8": {
+ "clt-m-fp99": {
   "former": true
  },
  "clt-m-h13": {
   "former": true
  },
- "clt-w-p6": {
-  "classYear": "Redshirt Senior",
-  "hometown": "Auckland, New Zealand",
-  "nationality": "New Zealand",
-  "former": false
- },
  "clt-w-p1": {
   "classYear": "Sophomore",
   "hometown": "Greensboro, N.C. / Maracay, Venezuela",
   "nationality": "Venezuela",
-  "former": false
- },
- "clt-w-p4": {
-  "classYear": "Sophomore",
-  "hometown": "Alexandria, Egypt",
-  "nationality": "Egypt",
   "former": false
  },
  "clt-w-p2": {
@@ -2291,10 +2283,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1312,
   "wtaCareerHighDate": "2026-05-25"
  },
+ "clt-w-p4": {
+  "classYear": "Sophomore",
+  "hometown": "Alexandria, Egypt",
+  "nationality": "Egypt",
+  "former": false
+ },
  "clt-w-p5": {
   "classYear": "Freshman",
   "hometown": "Xemxija, Malta",
   "nationality": "Malta",
+  "former": false
+ },
+ "clt-w-p6": {
+  "classYear": "Redshirt Senior",
+  "hometown": "Auckland, New Zealand",
+  "nationality": "New Zealand",
   "former": false
  },
  "clt-w-p7": {
@@ -2336,16 +2340,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "colo-w-p7": {
-  "classYear": "4th",
-  "hometown": "Ljubljana, Slovenia",
-  "nationality": "Slovenia",
-  "former": false
- },
  "colo-w-p3": {
   "classYear": "4th",
   "hometown": "Podstrana, Croatia",
   "nationality": "Croatia",
+  "former": false
+ },
+ "colo-w-p4": {
+  "classYear": "2nd",
+  "hometown": "Wolverhampton, England",
+  "nationality": "Great Britain",
   "former": false
  },
  "colo-w-p5": {
@@ -2360,14 +2364,14 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Japan",
   "former": false
  },
- "colo-w-p4": {
-  "classYear": "2nd",
-  "hometown": "Wolverhampton, England",
-  "nationality": "Great Britain",
+ "colo-w-p7": {
+  "classYear": "4th",
+  "hometown": "Ljubljana, Slovenia",
+  "nationality": "Slovenia",
   "former": false
  },
  "colo-w-p8": {
-  "classYear": "Freshman",
+  "classYear": "1st",
   "hometown": "Taby, Sweden",
   "nationality": "Sweden",
   "former": false
@@ -2387,20 +2391,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "colo-w-h5": {
   "former": true
  },
- "colum-m-p5": {
-  "classYear": "Junior",
-  "hometown": "Kosice, Slovakia",
-  "nationality": "Slovakia",
-  "former": false,
-  "atpCareerHigh": 1394,
-  "atpCareerHighDate": "2024-02-05"
- },
- "colum-m-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Rego Park, N.Y.",
-  "nationality": "USA",
-  "former": false
- },
  "colum-m-p1": {
   "classYear": "Junior",
   "hometown": "Bangkok, Thailand",
@@ -2415,23 +2405,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "colum-m-fp113": {
-  "classYear": "Junior",
-  "hometown": "Montreal, Canada",
-  "nationality": "Canada",
-  "former": false,
-  "atpCareerHigh": 1292,
-  "atpCareerHighDate": "2023-12-04"
- },
- "colum-m-p6": {
-  "classYear": "Junior",
-  "hometown": "Short Hills, N.J.",
-  "nationality": "USA",
-  "former": false
- },
- "colum-m-p8": {
+ "colum-m-p3": {
   "classYear": "Sophomore",
-  "hometown": "Wesley Chapel, Fla.",
+  "hometown": "Rego Park, N.Y.",
   "nationality": "USA",
   "former": false
  },
@@ -2441,10 +2417,36 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "India",
   "former": false
  },
+ "colum-m-p5": {
+  "classYear": "Junior",
+  "hometown": "Kosice, Slovakia",
+  "nationality": "Slovakia",
+  "former": false,
+  "atpCareerHigh": 1394,
+  "atpCareerHighDate": "2024-02-05"
+ },
+ "colum-m-p6": {
+  "classYear": "Junior",
+  "hometown": "Short Hills, N.J.",
+  "nationality": "USA",
+  "former": false
+ },
  "colum-m-p7": {
   "classYear": "Senior",
   "hometown": "Hong Kong",
   "nationality": "USA",
+  "former": false
+ },
+ "colum-m-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Wesley Chapel, Fla.",
+  "nationality": "USA",
+  "former": false
+ },
+ "colum-m-p9": {
+  "classYear": "Junior",
+  "hometown": "Montreal, Canada",
+  "nationality": "Canada",
   "former": false
  },
  "colum-m-fp111": {
@@ -2453,10 +2455,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "colum-m-fp112": {
   "former": true
  },
- "colum-m-fp413": {
-  "former": true
+ "colum-m-fp113": {
+  "former": true,
+  "atpCareerHigh": 1292,
+  "atpCareerHighDate": "2023-12-04"
  },
- "colum-m-p9": {
+ "colum-m-fp413": {
   "former": true
  },
  "colum-m-h5": {
@@ -2468,30 +2472,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "colum-w-p8": {
-  "classYear": "Junior",
-  "hometown": "St. Louis, Mo.",
-  "nationality": "USA",
-  "former": false
- },
- "colum-w-p3": {
-  "classYear": "Senior",
-  "hometown": "Bellevue, Wash.",
-  "nationality": "USA",
-  "former": false
- },
- "colum-w-fp315": {
-  "classYear": "Senior",
-  "hometown": null,
-  "nationality": "USA",
-  "former": true
- },
- "colum-w-p5": {
-  "classYear": "Senior",
-  "hometown": "Cupertino, Calif.",
-  "nationality": "USA",
-  "former": false
- },
  "colum-w-p2": {
   "classYear": "Junior",
   "hometown": "Casablanca, Morocco",
@@ -2500,9 +2480,21 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 976,
   "wtaCareerHighDate": "2024-08-12"
  },
+ "colum-w-p3": {
+  "classYear": "Senior",
+  "hometown": "Bellevue, Wash.",
+  "nationality": "USA",
+  "former": false
+ },
  "colum-w-p4": {
   "classYear": "Sophomore",
   "hometown": "San Diego, Calif",
+  "nationality": "USA",
+  "former": false
+ },
+ "colum-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Cupertino, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -2518,6 +2510,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "colum-w-p8": {
+  "classYear": "Junior",
+  "hometown": "St. Louis, Mo.",
+  "nationality": "USA",
+  "former": false
+ },
+ "colum-w-fp315": {
+  "former": true
+ },
  "colum-w-h2": {
   "former": true
  },
@@ -2531,15 +2532,17 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "Senior",
   "hometown": "Zalau, Romania",
   "nationality": "Romania",
-  "former": false
+  "former": false,
+  "atpCareerHigh": 1534,
+  "atpCareerHighDate": "2026-11-23"
  },
  "corn-m-p3": {
   "classYear": "Junior",
   "hometown": "Braga, Portugal",
   "nationality": "Portugal",
   "former": false,
-  "atpCareerHigh": 877,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 861,
+  "atpCareerHighDate": "2026-11-23"
  },
  "corn-m-p5": {
   "classYear": "Junior",
@@ -2560,8 +2563,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Tamil Nadu, India",
   "nationality": "India",
   "former": false,
-  "atpCareerHigh": 998,
-  "atpCareerHighDate": "2026-11-02"
+  "atpCareerHigh": 995,
+  "atpCareerHighDate": "2026-11-23"
  },
  "corn-m-p4": {
   "classYear": "Sophomore",
@@ -2638,13 +2641,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "corn-w-h13": {
   "former": true
  },
- "cpoly-m-p2": {
-  "classYear": "Senior",
-  "hometown": "Oro Valley, AZ",
-  "nationality": "USA",
-  "former": false
- },
- "cpoly-m-fp156": {
+ "cpoly-m-p1": {
   "classYear": "Junior",
   "hometown": "Newport Beach, CA",
   "nationality": "USA",
@@ -2670,12 +2667,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "South Africa",
   "former": false
  },
- "cpoly-m-p10": {
-  "classYear": "Sophomore",
-  "hometown": "Gaborone, Botswana",
-  "nationality": "Botswana",
-  "former": false
- },
  "cpoly-m-p9": {
   "classYear": "Sophomore",
   "hometown": "Cape Town, South Africa",
@@ -2684,7 +2675,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1342,
   "atpCareerHighDate": "2024-07-15"
  },
- "cpoly-m-p1": {
+ "cpoly-m-p10": {
+  "classYear": "Sophomore",
+  "hometown": "Gaborone, Botswana",
+  "nationality": "Botswana",
+  "former": false
+ },
+ "cpoly-m-fp156": {
+  "former": true
+ },
+ "cpoly-m-p2": {
   "former": true
  },
  "cpoly-m-p3": {
@@ -2699,11 +2699,23 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "cpoly-m-h11": {
   "former": true
  },
- "cpoly-w-p7": {
-  "classYear": "Junior",
-  "hometown": "Laguna Beach, CA",
-  "nationality": "USA",
+ "cpoly-w-p1": {
+  "classYear": "Senior",
+  "hometown": "Valencia, Spain",
+  "nationality": "Spain",
   "former": false
+ },
+ "cpoly-w-p2": {
+  "classYear": "Sophomore",
+  "hometown": "London, England",
+  "nationality": "Great Britain",
+  "former": false
+ },
+ "cpoly-w-p3": {
+  "classYear": "Freshman",
+  "hometown": "Oslo, Norway",
+  "nationality": "Norway",
+  "former": true
  },
  "cpoly-w-p4": {
   "classYear": "Sophomore",
@@ -2717,15 +2729,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "cpoly-w-p1": {
-  "classYear": "Senior",
-  "hometown": "Valencia, Spain",
-  "nationality": "Spain",
-  "former": false
- },
  "cpoly-w-p6": {
   "classYear": "Senior",
   "hometown": "Corona, CA",
+  "nationality": "USA",
+  "former": false
+ },
+ "cpoly-w-p7": {
+  "classYear": "Junior",
+  "hometown": "Laguna Beach, CA",
   "nationality": "USA",
   "former": false
  },
@@ -2733,18 +2745,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "Sophomore",
   "hometown": "Long Beach, CA",
   "nationality": "USA",
-  "former": false
- },
- "cpoly-w-p2": {
-  "classYear": "Sophomore",
-  "hometown": "London, England",
-  "nationality": "Great Britain",
-  "former": false
- },
- "cpoly-w-p3": {
-  "classYear": "Freshman",
-  "hometown": "Oslo, Norway",
-  "nationality": "Norway",
   "former": false
  },
  "cpoly-w-fp395": {
@@ -2905,42 +2905,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "cuse-w-h8": {
   "former": true
  },
- "dart-m-p10": {
-  "classYear": "Junior",
-  "hometown": "Laguna Beach, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "dart-m-p6": {
-  "classYear": "Sophomore",
-  "hometown": "Memphis, Tenn.",
-  "nationality": "USA",
-  "former": false
- },
- "dart-m-p4": {
-  "classYear": "Senior",
-  "hometown": "Cambridge, England",
-  "nationality": "Great Britain",
-  "former": false,
-  "atpCareerHigh": 1748,
-  "atpCareerHighDate": "2023-11-27"
- },
  "dart-m-p1": {
   "classYear": "Junior",
   "hometown": "Vancouver, British Columbia",
   "nationality": "Canada",
-  "former": false
- },
- "dart-m-p5": {
-  "classYear": "Junior",
-  "hometown": "Muenchen, Germany",
-  "nationality": "Germany",
-  "former": false
- },
- "dart-m-p9": {
-  "classYear": "Sophomore",
-  "hometown": "South Orange, N.J.",
-  "nationality": "USA",
   "former": false
  },
  "dart-m-p3": {
@@ -2951,8 +2919,37 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1802,
   "atpCareerHighDate": "2025-11-10"
  },
+ "dart-m-p5": {
+  "classYear": "Junior",
+  "hometown": "Muenchen, Germany",
+  "nationality": "Germany",
+  "former": false
+ },
+ "dart-m-p6": {
+  "classYear": "Sophomore",
+  "hometown": "Memphis, Tenn.",
+  "nationality": "USA",
+  "former": false
+ },
+ "dart-m-p9": {
+  "classYear": "Sophomore",
+  "hometown": "South Orange, N.J.",
+  "nationality": "USA",
+  "former": false
+ },
+ "dart-m-p10": {
+  "classYear": "Junior",
+  "hometown": "Laguna Beach, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
  "dart-m-p2": {
   "former": true
+ },
+ "dart-m-p4": {
+  "former": true,
+  "atpCareerHigh": 1748,
+  "atpCareerHighDate": "2023-11-27"
  },
  "dart-m-p7": {
   "former": true
@@ -2960,15 +2957,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "dart-m-p8": {
   "former": true
  },
- "dart-w-p5": {
+ "dart-w-p1": {
   "classYear": "Senior",
-  "hometown": "Las Vegas, Nev.",
+  "hometown": "Herndon, Va.",
   "nationality": "USA",
   "former": false
  },
- "dart-w-p9": {
-  "classYear": "Senior",
-  "hometown": "Monte Sereno, Calif.",
+ "dart-w-p2": {
+  "classYear": "Sophomore",
+  "hometown": "Los Altos, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -2978,39 +2975,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "dart-w-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Houston, Texas",
-  "nationality": "USA",
-  "former": false
- },
- "dart-w-p1": {
-  "classYear": "Senior",
-  "hometown": "Herndon, Va.",
-  "nationality": "USA",
-  "former": false
- },
  "dart-w-p4": {
   "classYear": "Junior",
   "hometown": "Happy Valley, Ore.",
   "nationality": "USA",
   "former": false
  },
- "dart-w-p11": {
-  "classYear": "Junior",
-  "hometown": "Honolulu, Hawaii",
-  "nationality": "USA",
-  "former": false
- },
- "dart-w-p10": {
-  "classYear": "Sophomore",
-  "hometown": "Cheshire, Conn.",
-  "nationality": "USA",
-  "former": false
- },
- "dart-w-p2": {
-  "classYear": "Sophomore",
-  "hometown": "Los Altos, Calif.",
+ "dart-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Las Vegas, Nev.",
   "nationality": "USA",
   "former": false
  },
@@ -3023,6 +2996,30 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "dart-w-p7": {
   "classYear": "Fy.",
   "hometown": "San Diego, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "dart-w-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Houston, Texas",
+  "nationality": "USA",
+  "former": false
+ },
+ "dart-w-p9": {
+  "classYear": "Senior",
+  "hometown": "Monte Sereno, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "dart-w-p10": {
+  "classYear": "Sophomore",
+  "hometown": "Cheshire, Conn.",
+  "nationality": "USA",
+  "former": false
+ },
+ "dart-w-p11": {
+  "classYear": "Junior",
+  "hometown": "Honolulu, Hawaii",
   "nationality": "USA",
   "former": false
  },
@@ -3190,15 +3187,33 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "duke-w-h9": {
   "former": true
  },
- "ecu-w-p7": {
-  "classYear": "4th YR",
-  "hometown": "McKinney, Texas",
-  "nationality": "USA",
-  "former": false
- },
  "ecu-w-p1": {
   "classYear": "5th YR",
   "hometown": "Marne, Germany",
+  "nationality": "Germany",
+  "former": false
+ },
+ "ecu-w-p2": {
+  "classYear": "1st YR",
+  "hometown": "Albi, France",
+  "nationality": "France",
+  "former": false
+ },
+ "ecu-w-p3": {
+  "classYear": "2nd YR",
+  "hometown": "Hallandale Beach, Fla.",
+  "nationality": "USA",
+  "former": false
+ },
+ "ecu-w-p4": {
+  "classYear": "1st YR",
+  "hometown": "Rome, Italy",
+  "nationality": "Italy",
+  "former": false
+ },
+ "ecu-w-p5": {
+  "classYear": "3rd YR",
+  "hometown": "Aurich, Germany",
   "nationality": "Germany",
   "former": false
  },
@@ -3208,15 +3223,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "ecu-w-p5": {
-  "classYear": "3rd YR",
-  "hometown": "Aurich, Germany",
-  "nationality": "Germany",
-  "former": false
- },
- "ecu-w-p3": {
-  "classYear": "2nd YR",
-  "hometown": "Hallandale Beach, Fla.",
+ "ecu-w-p7": {
+  "classYear": "4th YR",
+  "hometown": "McKinney, Texas",
   "nationality": "USA",
   "former": false
  },
@@ -3224,18 +3233,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "2nd YR",
   "hometown": "Kyiv, Ukraine",
   "nationality": "Ukraine",
-  "former": false
- },
- "ecu-w-p2": {
-  "classYear": "1st YR",
-  "hometown": "Albi, France",
-  "nationality": "France",
-  "former": false
- },
- "ecu-w-p4": {
-  "classYear": "1st YR",
-  "hometown": "Rome, Italy",
-  "nationality": "Italy",
   "former": false
  },
  "ecu-w-fp440": {
@@ -3250,6 +3247,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "fau-m-p2": {
+  "classYear": "Junior",
+  "hometown": "Nandrin, Abbaye de Flone, Belgium",
+  "nationality": "Belgium",
+  "former": false
+ },
  "fau-m-p3": {
   "classYear": "Senior",
   "hometown": "Czech Republic",
@@ -3258,33 +3261,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1324,
   "atpCareerHighDate": "2022-08-15"
  },
- "fau-m-p5": {
-  "classYear": "Senior",
-  "hometown": "Czech Republic",
-  "nationality": "Czech Republic",
-  "former": false
- },
- "fau-m-p10": {
-  "classYear": "Junior",
-  "hometown": "Lviv, Ukraine",
-  "nationality": "Ukraine",
-  "former": false
- },
- "fau-m-p8": {
-  "classYear": "Junior",
-  "hometown": "Valencia, Venezuela",
-  "nationality": "Venezuela",
-  "former": false
- },
- "fau-m-fp102": {
-  "classYear": "Junior",
-  "hometown": "Brazil",
-  "nationality": "Brazil",
-  "former": false
- },
  "fau-m-p4": {
   "classYear": "Junior",
   "hometown": "Prague, Czech Republic",
+  "nationality": "Czech Republic",
+  "former": false
+ },
+ "fau-m-p5": {
+  "classYear": "Senior",
+  "hometown": "Czech Republic",
   "nationality": "Czech Republic",
   "former": false
  },
@@ -3294,10 +3279,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Czech Republic",
   "former": false
  },
- "fau-m-p2": {
+ "fau-m-p7": {
   "classYear": "Junior",
-  "hometown": "Nandrin, Abbaye de Flone, Belgium",
-  "nationality": "Belgium",
+  "hometown": "Brazil",
+  "nationality": "Brazil",
+  "former": false
+ },
+ "fau-m-p8": {
+  "classYear": "Junior",
+  "hometown": "Valencia, Venezuela",
+  "nationality": "Venezuela",
   "former": false
  },
  "fau-m-p9": {
@@ -3306,16 +3297,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "fau-m-p10": {
+  "classYear": "Junior",
+  "hometown": "Lviv, Ukraine",
+  "nationality": "Ukraine",
+  "former": false
+ },
  "fau-m-fp101": {
+  "former": true
+ },
+ "fau-m-fp102": {
   "former": true
  },
  "fau-m-fp103": {
   "former": true
  },
  "fau-m-fp283": {
-  "former": true
- },
- "fau-m-p7": {
   "former": true
  },
  "fau-m-h10": {
@@ -3339,6 +3336,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "fau-m-h9": {
   "former": true
  },
+ "fau-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Ust-Kamenogorsk, Kazakhstan",
+  "nationality": "Kazakhstan",
+  "former": false
+ },
  "fau-w-p2": {
   "classYear": "Senior",
   "hometown": "Pecs, Hungary",
@@ -3346,6 +3349,24 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "wtaCareerHigh": 849,
   "wtaCareerHighDate": "2024-01-15"
+ },
+ "fau-w-p3": {
+  "classYear": "Freshman",
+  "hometown": "Ukraine",
+  "nationality": "Ukraine",
+  "former": false
+ },
+ "fau-w-p4": {
+  "classYear": "Sophomore",
+  "hometown": "Romania",
+  "nationality": "Romania",
+  "former": false
+ },
+ "fau-w-p5": {
+  "classYear": "Junior",
+  "hometown": "Vestec, Czech Republic",
+  "nationality": "Czech Republic",
+  "former": false
  },
  "fau-w-p6": {
   "classYear": "Senior",
@@ -3355,34 +3376,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1102,
   "wtaCareerHighDate": "2026-11-09"
  },
- "fau-w-p5": {
-  "classYear": "Junior",
-  "hometown": "Vestec, Czech Republic",
-  "nationality": "Czech Republic",
-  "former": false
- },
  "fau-w-p7": {
   "classYear": "Sophomore",
   "hometown": "Sibiu, Romania",
   "nationality": "Romania",
-  "former": false
- },
- "fau-w-fp161": {
-  "classYear": "Sophomore",
-  "hometown": null,
-  "nationality": "Kazakhstan",
-  "former": true
- },
- "fau-w-p4": {
-  "classYear": "Sophomore",
-  "hometown": "Romania",
-  "nationality": "Romania",
-  "former": false
- },
- "fau-w-p3": {
-  "classYear": "Freshman",
-  "hometown": "Ukraine",
-  "nationality": "Ukraine",
   "former": false
  },
  "fau-w-p8": {
@@ -3394,13 +3391,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "fau-w-fp160": {
   "former": true
  },
+ "fau-w-fp161": {
+  "former": true
+ },
  "fau-w-fp449": {
   "former": true
  },
  "fau-w-fp451": {
-  "former": true
- },
- "fau-w-p1": {
   "former": true
  },
  "fau-w-h5": {
@@ -3726,27 +3723,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "gonz-m-p8": {
-  "classYear": "Junior",
-  "hometown": "Vesenaz, Geneva, Switzerland",
-  "nationality": "Switzerland",
-  "former": false
- },
- "gonz-m-p7": {
-  "classYear": "Junior",
-  "hometown": "The Hague, Netherlands",
-  "nationality": "Netherlands",
-  "former": false
- },
  "gonz-m-p2": {
   "classYear": "Junior",
   "hometown": "Perth, Australia",
   "nationality": "Australia",
   "former": false
  },
- "gonz-m-p9": {
-  "classYear": "Sophomore",
-  "hometown": "Woodway, WA",
+ "gonz-m-p3": {
+  "classYear": "Freshman",
+  "hometown": "Portland, OR",
   "nationality": "USA",
   "former": false
  },
@@ -3768,9 +3753,21 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "gonz-m-p3": {
-  "classYear": "Freshman",
-  "hometown": "Portland, OR",
+ "gonz-m-p7": {
+  "classYear": "Junior",
+  "hometown": "The Hague, Netherlands",
+  "nationality": "Netherlands",
+  "former": false
+ },
+ "gonz-m-p8": {
+  "classYear": "Junior",
+  "hometown": "Vesenaz, Geneva, Switzerland",
+  "nationality": "Switzerland",
+  "former": false
+ },
+ "gonz-m-p9": {
+  "classYear": "Sophomore",
+  "hometown": "Woodway, WA",
   "nationality": "USA",
   "former": false
  },
@@ -3780,9 +3777,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "gonz-m-fp6": {
   "former": true
  },
- "gonz-w-p8": {
-  "classYear": "Senior",
-  "hometown": "Redondo Beach, CA",
+ "gonz-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Plano, TX",
   "nationality": "USA",
   "former": false
  },
@@ -3792,28 +3789,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "gonz-w-p9": {
-  "classYear": "Fifth Year",
-  "hometown": "Fort Wayne, IN",
-  "nationality": "USA",
-  "former": false
- },
  "gonz-w-p3": {
   "classYear": "Fifth Year",
   "hometown": "Patos de Minas, Brazil",
   "nationality": "Brazil",
-  "former": false
- },
- "gonz-w-p6": {
-  "classYear": "Senior",
-  "hometown": "Port Moody, B.C.",
-  "nationality": "Canada",
-  "former": false
- },
- "gonz-w-fp446": {
-  "classYear": "Senior",
-  "hometown": "Delray Beach, FL",
-  "nationality": "USA",
   "former": false
  },
  "gonz-w-p4": {
@@ -3822,28 +3801,46 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Switzerland",
   "former": false
  },
+ "gonz-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Delray Beach, FL",
+  "nationality": "USA",
+  "former": false
+ },
+ "gonz-w-p6": {
+  "classYear": "Senior",
+  "hometown": "Port Moody, B.C.",
+  "nationality": "Canada",
+  "former": false
+ },
  "gonz-w-p7": {
   "classYear": "Senior",
   "hometown": "Excelsior, MN",
   "nationality": "USA",
   "former": false
  },
- "gonz-w-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Plano, TX",
+ "gonz-w-p8": {
+  "classYear": "Senior",
+  "hometown": "Redondo Beach, CA",
   "nationality": "USA",
   "former": false
  },
- "gonz-w-p11": {
-  "classYear": "Junior",
-  "hometown": "Aktobe, Kazakhstan",
-  "nationality": "Kazakhstan",
+ "gonz-w-p9": {
+  "classYear": "Fifth Year",
+  "hometown": "Fort Wayne, IN",
+  "nationality": "USA",
   "former": false
  },
  "gonz-w-p10": {
   "classYear": "Sophomore",
   "hometown": "Verona, Italy",
   "nationality": "Italy",
+  "former": false
+ },
+ "gonz-w-p11": {
+  "classYear": "Junior",
+  "hometown": "Aktobe, Kazakhstan",
+  "nationality": "Kazakhstan",
   "former": false
  },
  "gonz-w-fp247": {
@@ -3855,7 +3852,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "gonz-w-fp249": {
   "former": true
  },
- "gonz-w-p5": {
+ "gonz-w-fp446": {
   "former": true
  },
  "gt-m-fp303": {
@@ -4206,6 +4203,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "haw-w-h6": {
   "former": true
  },
+ "hou-w-p1": {
+  "classYear": "Junior",
+  "hometown": "Nový Jicín, Czech Rebuplic ",
+  "nationality": "Czech Republic",
+  "former": false
+ },
  "hou-w-p2": {
   "classYear": "Senior",
   "hometown": "Maribor, Slovenia",
@@ -4213,6 +4216,30 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "wtaCareerHigh": 1127,
   "wtaCareerHighDate": "2023-11-27"
+ },
+ "hou-w-p3": {
+  "classYear": "Senior",
+  "hometown": "St. Petersburg, Russia",
+  "nationality": "Russia",
+  "former": false
+ },
+ "hou-w-p4": {
+  "classYear": "Sophomore",
+  "hometown": "Cluj-Napoca, Romania",
+  "nationality": "Romania",
+  "former": false
+ },
+ "hou-w-p5": {
+  "classYear": "Freshman",
+  "hometown": "Reunion Island, France",
+  "nationality": "France",
+  "former": false
+ },
+ "hou-w-p6": {
+  "classYear": "Freshman",
+  "hometown": "Minsk, Belarus",
+  "nationality": "Belarus",
+  "former": false
  },
  "hou-w-p7": {
   "classYear": "Senior",
@@ -4222,37 +4249,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1339,
   "wtaCareerHighDate": "2023-06-19"
  },
- "hou-w-p3": {
-  "classYear": "Senior",
-  "hometown": "St. Petersburg, Russia",
-  "nationality": "Russia",
-  "former": false
- },
- "hou-w-p1": {
-  "classYear": "Junior",
-  "hometown": "Nový Jicín, Czech Rebuplic ",
-  "nationality": "Czech Republic",
-  "former": false
- },
  "hou-w-p8": {
   "classYear": "Freshman",
   "hometown": "Perth, Australia ",
   "nationality": "Australia",
   "former": false
- },
- "hou-w-p5": {
-  "classYear": "Freshman",
-  "hometown": "Reunion Island, France",
-  "nationality": "France",
-  "former": false
- },
- "hou-w-fp130": {
-  "classYear": "Sophomore",
-  "hometown": "Cluj-Napoca, Romania",
-  "nationality": "Romania",
-  "former": false,
-  "wtaCareerHigh": 1309,
-  "wtaCareerHighDate": "2025-10-13"
  },
  "hou-w-fp128": {
   "former": true
@@ -4260,23 +4261,24 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "hou-w-fp129": {
   "former": true
  },
+ "hou-w-fp130": {
+  "former": true,
+  "wtaCareerHigh": 1309,
+  "wtaCareerHighDate": "2025-10-13"
+ },
  "hou-w-fp131": {
   "former": true
  },
  "hou-w-fp464": {
   "former": true
  },
- "hou-w-p4": {
-  "former": true
- },
- "hou-w-p6": {
-  "former": true
- },
  "ill-m-p7": {
   "classYear": "Junior",
   "hometown": "Okemos, Mich.",
   "nationality": "USA",
-  "former": false
+  "former": false,
+  "atpCareerHigh": 2012,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ill-m-p8": {
   "classYear": "Senior",
@@ -4290,7 +4292,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "Junior",
   "hometown": null,
   "nationality": "Australia",
-  "former": false
+  "former": false,
+  "atpCareerHigh": 1156,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ill-m-p3": {
   "classYear": "Freshman",
@@ -4423,45 +4427,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ill-w-p4": {
   "former": true
  },
- "ind-m-p8": {
-  "classYear": "Junior",
-  "hometown": "Dublin, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "ind-m-fp10": {
-  "classYear": "Senior",
-  "hometown": "Cleveland, Ohio",
-  "nationality": "USA",
-  "former": false
- },
- "ind-m-p10": {
-  "classYear": "Junior",
-  "hometown": "Great Neck, N.Y.",
-  "nationality": "USA",
-  "former": false
- },
- "ind-m-p6": {
-  "classYear": "Redshirt Senior",
-  "hometown": "Los Angeles, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "ind-m-p9": {
-  "classYear": "Redshirt Senior",
-  "hometown": "Bradenton, Fla.",
-  "nationality": "USA",
-  "former": false
- },
  "ind-m-p1": {
   "classYear": "Junior",
   "hometown": "Mountain View, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "ind-m-p5": {
-  "classYear": "Junior",
-  "hometown": "Goshen, N.Y.",
   "nationality": "USA",
   "former": false
  },
@@ -4471,15 +4439,51 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "ind-m-p3": {
+  "classYear": "Freshman",
+  "hometown": "Malverne, N.Y.",
+  "nationality": "USA",
+  "former": false
+ },
  "ind-m-p4": {
   "classYear": "Sophomore",
   "hometown": "Roslyn Heights, N.Y.",
   "nationality": "USA",
   "former": false
  },
- "ind-m-p3": {
-  "classYear": "Freshman",
-  "hometown": "Malverne, N.Y.",
+ "ind-m-p5": {
+  "classYear": "Junior",
+  "hometown": "Goshen, N.Y.",
+  "nationality": "USA",
+  "former": false
+ },
+ "ind-m-p6": {
+  "classYear": "Redshirt Senior",
+  "hometown": "Los Angeles, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "ind-m-p7": {
+  "classYear": "Senior",
+  "hometown": "Cleveland, Ohio",
+  "nationality": "USA",
+  "former": false
+ },
+ "ind-m-p8": {
+  "classYear": "Junior",
+  "hometown": "Dublin, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "ind-m-p9": {
+  "classYear": "Redshirt Senior",
+  "hometown": "Bradenton, Fla.",
+  "nationality": "USA",
+  "former": false
+ },
+ "ind-m-p10": {
+  "classYear": "Junior",
+  "hometown": "Great Neck, N.Y.",
   "nationality": "USA",
   "former": false
  },
@@ -4492,39 +4496,19 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ind-m-fp9": {
   "former": true
  },
- "ind-m-fp11": {
+ "ind-m-fp10": {
   "former": true
  },
- "ind-m-p7": {
+ "ind-m-fp11": {
   "former": true
  },
  "ind-m-h1": {
   "former": true
  },
- "ind-w-p9": {
-  "classYear": "Sophomore",
-  "hometown": "Dallas, Texas",
-  "nationality": "USA",
-  "former": false,
-  "wtaCareerHigh": 1053,
-  "wtaCareerHighDate": "2023-04-24"
- },
  "ind-w-p1": {
   "classYear": "Senior",
   "hometown": "Evansville, Ind.",
   "nationality": "USA",
-  "former": false
- },
- "ind-w-p10": {
-  "classYear": "Sophomore",
-  "hometown": "Oro Valley, AZ",
-  "nationality": "USA",
-  "former": false
- },
- "ind-w-p5": {
-  "classYear": "Senior",
-  "hometown": "Hsinchu, Taiwan",
-  "nationality": "Taiwan",
   "former": false
  },
  "ind-w-p2": {
@@ -4533,16 +4517,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "ind-w-p6": {
-  "classYear": "Junior",
-  "hometown": "Monterrey, Mexico",
-  "nationality": "Mexico",
-  "former": false
- },
  "ind-w-p3": {
   "classYear": "Junior",
   "hometown": "Sydney, Australia",
   "nationality": "Australia",
+  "former": false
+ },
+ "ind-w-p4": {
+  "classYear": "Freshman",
+  "hometown": "Chiba, Japan",
+  "nationality": "Japan",
+  "former": false
+ },
+ "ind-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Hsinchu, Taiwan",
+  "nationality": "Taiwan",
+  "former": false
+ },
+ "ind-w-p6": {
+  "classYear": "Junior",
+  "hometown": "Monterrey, Mexico",
+  "nationality": "Mexico",
   "former": false
  },
  "ind-w-p7": {
@@ -4557,10 +4553,18 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Italy",
   "former": false
  },
- "ind-w-p4": {
-  "classYear": "Freshman",
-  "hometown": "Chiba, Japan",
-  "nationality": "Japan",
+ "ind-w-p9": {
+  "classYear": "Sophomore",
+  "hometown": "Dallas, Texas",
+  "nationality": "USA",
+  "former": false,
+  "wtaCareerHigh": 1053,
+  "wtaCareerHighDate": "2023-04-24"
+ },
+ "ind-w-p10": {
+  "classYear": "Sophomore",
+  "hometown": "Oro Valley, AZ",
+  "nationality": "USA",
   "former": false
  },
  "ind-w-fp340": {
@@ -4644,33 +4648,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "iowa-w-p1": {
   "former": true
  },
- "isu-w-p9": {
-  "classYear": "Sophomore",
-  "hometown": "Ankeny, Iowa",
-  "nationality": "USA",
-  "former": false
- },
- "isu-w-p5": {
-  "classYear": "Sophomore",
-  "hometown": "New Hope, Pa.",
-  "nationality": "USA",
-  "former": false
- },
- "isu-w-p8": {
-  "classYear": "Senior",
-  "hometown": "Kharkiv, Ukraine",
-  "nationality": "Ukraine",
-  "former": false
- },
- "isu-w-fp360": {
-  "classYear": "Senior",
-  "hometown": "Machala, Ecuador",
-  "nationality": "Ecuador",
-  "former": false
- },
- "isu-w-fp358": {
+ "isu-w-p1": {
   "classYear": "Junior",
-  "hometown": null,
+  "hometown": "Alcala De Henares, Spain",
   "nationality": "Spain",
   "former": false
  },
@@ -4682,6 +4662,24 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1299,
   "wtaCareerHighDate": "2023-06-19"
  },
+ "isu-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Tasmania, Australia",
+  "nationality": "Australia",
+  "former": false
+ },
+ "isu-w-p4": {
+  "classYear": "Junior",
+  "hometown": "Buckinghamshire, England",
+  "nationality": "Great Britain",
+  "former": false
+ },
+ "isu-w-p5": {
+  "classYear": "Sophomore",
+  "hometown": "New Hope, Pa.",
+  "nationality": "USA",
+  "former": false
+ },
  "isu-w-p6": {
   "classYear": "Junior",
   "hometown": "Potchefstroom, South Africa",
@@ -4690,16 +4688,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1335,
   "wtaCareerHighDate": "2023-06-12"
  },
- "isu-w-p4": {
-  "classYear": "Junior",
-  "hometown": "Buckinghamshire, England",
-  "nationality": "Great Britain",
+ "isu-w-p7": {
+  "classYear": "Senior",
+  "hometown": "Machala, Ecuador",
+  "nationality": "Ecuador",
   "former": false
  },
- "isu-w-p3": {
+ "isu-w-p8": {
+  "classYear": "Senior",
+  "hometown": "Kharkiv, Ukraine",
+  "nationality": "Ukraine",
+  "former": false
+ },
+ "isu-w-p9": {
   "classYear": "Sophomore",
-  "hometown": "Tasmania, Australia",
-  "nationality": "Australia",
+  "hometown": "Ankeny, Iowa",
+  "nationality": "USA",
   "former": false
  },
  "isu-w-p10": {
@@ -4710,13 +4714,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1325,
   "wtaCareerHighDate": "2023-05-22"
  },
+ "isu-w-fp358": {
+  "former": true
+ },
  "isu-w-fp359": {
   "former": true
  },
- "isu-w-p1": {
-  "former": true
- },
- "isu-w-p7": {
+ "isu-w-fp360": {
   "former": true
  },
  "isu-w-h3": {
@@ -4791,24 +4795,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ksu-w-fp411": {
   "former": true
  },
- "ku-w-p7": {
-  "classYear": "Senior",
-  "hometown": "Bozeman, Mt.",
-  "nationality": "USA",
-  "former": false
- },
- "ku-w-p5": {
-  "classYear": "Senior",
-  "hometown": "George, South Africa",
-  "nationality": "South Africa",
-  "former": false,
-  "wtaCareerHigh": 1352,
-  "wtaCareerHighDate": "2025-08-04"
- },
  "ku-w-p1": {
   "classYear": "Senior",
   "hometown": "Almaty, Kazakhstan",
   "nationality": "Kazakhstan",
+  "former": false
+ },
+ "ku-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Osan, South Korea",
+  "nationality": "South Korea",
+  "former": false
+ },
+ "ku-w-p4": {
+  "classYear": "Junior",
+  "hometown": "Austin, Texas",
+  "nationality": "USA",
   "former": false
  },
  "ku-w-p6": {
@@ -4819,9 +4821,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1122,
   "wtaCareerHighDate": "2023-02-06"
  },
- "ku-w-p4": {
-  "classYear": "Junior",
-  "hometown": "Austin, Texas",
+ "ku-w-p7": {
+  "classYear": "Senior",
+  "hometown": "Bozeman, Mt.",
   "nationality": "USA",
   "former": false
  },
@@ -4831,14 +4833,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Russia",
   "former": false
  },
- "ku-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Osan, South Korea",
-  "nationality": "South Korea",
-  "former": false
- },
  "ku-w-p2": {
   "former": true
+ },
+ "ku-w-p5": {
+  "former": true,
+  "wtaCareerHigh": 1352,
+  "wtaCareerHighDate": "2025-08-04"
  },
  "ku-w-p9": {
   "former": true
@@ -4849,16 +4850,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ku-w-h9": {
   "former": true
  },
+ "lbsu-w-p1": {
+  "classYear": "Junior",
+  "hometown": "Puebla, Mexico",
+  "nationality": "Mexico",
+  "former": false
+ },
  "lbsu-w-p2": {
   "classYear": "Junior",
   "hometown": "Arcadia, Calif.",
   "nationality": "USA",
-  "former": false
- },
- "lbsu-w-p4": {
-  "classYear": "Junior",
-  "hometown": "Rome Italy",
-  "nationality": "Italy",
   "former": false
  },
  "lbsu-w-p3": {
@@ -4867,10 +4868,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Brazil",
   "former": false
  },
- "lbsu-w-p7": {
+ "lbsu-w-p4": {
   "classYear": "Junior",
-  "hometown": "Bucharest, Romania",
-  "nationality": "Romania",
+  "hometown": "Rome Italy",
+  "nationality": "Italy",
   "former": false
  },
  "lbsu-w-p5": {
@@ -4879,16 +4880,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Sweden",
   "former": false
  },
- "lbsu-w-fp345": {
-  "classYear": "Junior",
-  "hometown": null,
-  "nationality": "Mexico",
-  "former": false
- },
  "lbsu-w-p6": {
   "classYear": "Junior",
   "hometown": "Brno, Czechia",
   "nationality": "Czech Republic",
+  "former": false
+ },
+ "lbsu-w-p7": {
+  "classYear": "Junior",
+  "hometown": "Bucharest, Romania",
+  "nationality": "Romania",
   "former": false
  },
  "lbsu-w-p8": {
@@ -4897,6 +4898,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Belgium",
   "former": false
  },
+ "lbsu-w-fp345": {
+  "former": true
+ },
  "lbsu-w-fp346": {
   "former": true
  },
@@ -4904,9 +4908,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "lbsu-w-fp414": {
-  "former": true
- },
- "lbsu-w-p1": {
   "former": true
  },
  "lmu-m-p5": {
@@ -5317,9 +5318,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "lsu-w-h3": {
   "former": true
  },
- "mem-m-p9": {
-  "classYear": "Fifth Year",
-  "hometown": "Camberley, England",
+ "mem-m-p1": {
+  "classYear": "Freshman",
+  "hometown": "Bucharest, Romania",
+  "nationality": "Romania",
+  "former": false
+ },
+ "mem-m-p2": {
+  "classYear": "Freshman",
+  "hometown": "Bolton, England",
   "nationality": "Great Britain",
   "former": false
  },
@@ -5339,12 +5346,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1890,
   "atpCareerHighDate": "2025-08-18"
  },
- "mem-m-p8": {
-  "classYear": "Junior",
-  "hometown": "Dublin, Ireland",
-  "nationality": "Ireland",
-  "former": false
- },
  "mem-m-p6": {
   "classYear": "Junior",
   "hometown": "Belgrade, Serbia",
@@ -5361,22 +5362,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1611,
   "atpCareerHighDate": "2026-08-24"
  },
+ "mem-m-p8": {
+  "classYear": "Junior",
+  "hometown": "Dublin, Ireland",
+  "nationality": "Ireland",
+  "former": false
+ },
+ "mem-m-p9": {
+  "classYear": "Fifth Year",
+  "hometown": "Camberley, England",
+  "nationality": "Great Britain",
+  "former": false
+ },
  "mem-m-p10": {
   "classYear": "Sophomore",
   "hometown": "Paderborn, Germany",
   "nationality": "Germany",
-  "former": false
- },
- "mem-m-p2": {
-  "classYear": "Freshman",
-  "hometown": "Bolton, England",
-  "nationality": "Great Britain",
-  "former": false
- },
- "mem-m-p1": {
-  "classYear": "Freshman",
-  "hometown": "Bucharest, Romania",
-  "nationality": "Romania",
   "former": false
  },
  "mem-m-fp31": {
@@ -5415,33 +5416,27 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Czech Republic",
   "former": false
  },
- "mem-w-p7": {
-  "classYear": "Fifth Year",
-  "hometown": "Cortegaca, Portugal",
-  "nationality": "Portugal",
-  "former": false
- },
- "mem-w-p5": {
-  "classYear": "Senior",
-  "hometown": "Nordhorn, Germany",
-  "nationality": "Germany",
-  "former": false
- },
- "mem-w-p8": {
-  "classYear": "Redshirt Junior",
-  "hometown": "Paris, France",
-  "nationality": "France",
-  "former": false
- },
  "mem-w-p2": {
   "classYear": "Sophomore",
   "hometown": "Banská Bystrica, Slovakia",
   "nationality": "Slovakia",
   "former": false
  },
+ "mem-w-p3": {
+  "classYear": "Freshman",
+  "hometown": "Podebrady, Czech Republic",
+  "nationality": "Czech Republic",
+  "former": false
+ },
  "mem-w-p4": {
   "classYear": "Sophomore",
   "hometown": "Rheinzabern, Germany",
+  "nationality": "Germany",
+  "former": false
+ },
+ "mem-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Nordhorn, Germany",
   "nationality": "Germany",
   "former": false
  },
@@ -5451,10 +5446,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Germany",
   "former": false
  },
- "mem-w-p3": {
-  "classYear": "Freshman",
-  "hometown": "Podebrady, Czech Republic",
-  "nationality": "Czech Republic",
+ "mem-w-p7": {
+  "classYear": "Fifth Year",
+  "hometown": "Cortegaca, Portugal",
+  "nationality": "Portugal",
+  "former": false
+ },
+ "mem-w-p8": {
+  "classYear": "Redshirt Junior",
+  "hometown": "Paris, France",
+  "nationality": "France",
   "former": false
  },
  "mem-w-fp329": {
@@ -5565,6 +5566,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "miami-w-h9": {
   "former": true
  },
+ "mich-m-p1": {
+  "classYear": "Freshman",
+  "hometown": "Campinas, Brazil",
+  "nationality": "Brazil",
+  "former": false,
+  "atpCareerHigh": 1437,
+  "atpCareerHighDate": "2025-11-03"
+ },
+ "mich-m-p2": {
+  "classYear": "Freshman",
+  "hometown": "Toronto, Ont.",
+  "nationality": "Canada",
+  "former": false,
+  "atpCareerHigh": 2078,
+  "atpCareerHighDate": "2026-10-19"
+ },
+ "mich-m-p3": {
+  "classYear": "Sophomore",
+  "hometown": "San Ramon, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
  "mich-m-p4": {
   "classYear": "Junior",
   "hometown": "Menlo Park, Calif.",
@@ -5572,20 +5595,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 1370,
   "atpCareerHighDate": "2025-06-09"
- },
- "mich-m-p7": {
-  "classYear": "Graduate",
-  "hometown": "Madison, Ala.",
-  "nationality": "USA",
-  "former": false,
-  "atpCareerHigh": 1375,
-  "atpCareerHighDate": "2023-12-04"
- },
- "mich-m-p3": {
-  "classYear": "Sophomore",
-  "hometown": "San Ramon, Calif.",
-  "nationality": "USA",
-  "former": false
  },
  "mich-m-p5": {
   "classYear": "Senior",
@@ -5603,6 +5612,14 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 772,
   "atpCareerHighDate": "2026-11-02"
  },
+ "mich-m-p7": {
+  "classYear": "Graduate",
+  "hometown": "Madison, Ala.",
+  "nationality": "USA",
+  "former": false,
+  "atpCareerHigh": 1375,
+  "atpCareerHighDate": "2023-12-04"
+ },
  "mich-m-p8": {
   "classYear": "Sophomore",
   "hometown": "Bloomfield Hills, Mich.",
@@ -5615,28 +5632,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Norway",
   "former": false
  },
- "mich-m-p1": {
-  "classYear": "Freshman",
-  "hometown": "Campinas, Brazil",
-  "nationality": "Brazil",
-  "former": false,
-  "atpCareerHigh": 1437,
-  "atpCareerHighDate": "2025-11-03"
- },
  "mich-m-p10": {
   "classYear": "Freshman",
   "hometown": "Tokyo, Japan",
   "nationality": "Japan",
   "former": false,
   "atpCareerHigh": 1514,
-  "atpCareerHighDate": "2026-10-19"
- },
- "mich-m-p2": {
-  "classYear": "Freshman",
-  "hometown": "Toronto, Ont.",
-  "nationality": "Canada",
-  "former": false,
-  "atpCareerHigh": 2078,
   "atpCareerHighDate": "2026-10-19"
  },
  "mich-m-fp309": {
@@ -5729,16 +5730,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "mich-w-h9": {
   "former": true
  },
- "minn-w-p3": {
-  "classYear": "Fifth Year",
-  "hometown": "Prebold, Slovenia",
-  "nationality": "Slovenia",
-  "former": false
- },
  "minn-w-p1": {
   "classYear": "Senior",
   "hometown": "Riverside, Calif.",
   "nationality": "USA",
+  "former": false
+ },
+ "minn-w-p2": {
+  "classYear": "Junior",
+  "hometown": "Zagreb, Croatia",
+  "nationality": "Croatia",
+  "former": false
+ },
+ "minn-w-p3": {
+  "classYear": "Fifth Year",
+  "hometown": "Prebold, Slovenia",
+  "nationality": "Slovenia",
   "former": false
  },
  "minn-w-p4": {
@@ -5751,12 +5758,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "Senior",
   "hometown": "Markham, Canada",
   "nationality": "Canada",
-  "former": false
- },
- "minn-w-p2": {
-  "classYear": "Junior",
-  "hometown": "Zagreb, Croatia",
-  "nationality": "Croatia",
   "former": false
  },
  "minn-w-p5": {
@@ -6058,14 +6059,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "msst-w-h6": {
   "former": true
  },
- "msu-m-p3": {
-  "classYear": "Junior",
-  "hometown": "Arlington Heights, Ill.",
-  "nationality": "USA",
-  "former": false,
-  "atpCareerHigh": 1320,
-  "atpCareerHighDate": "2026-08-03"
- },
  "msu-m-p1": {
   "classYear": "Senior",
   "hometown": "Damascus, Syria",
@@ -6080,6 +6073,20 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 2011,
   "atpCareerHighDate": "2026-08-10"
  },
+ "msu-m-p3": {
+  "classYear": "Junior",
+  "hometown": "Arlington Heights, Ill.",
+  "nationality": "USA",
+  "former": false,
+  "atpCareerHigh": 1320,
+  "atpCareerHighDate": "2026-08-03"
+ },
+ "msu-m-p4": {
+  "classYear": "Sophomore",
+  "hometown": "Lansing, Mich.",
+  "nationality": "USA",
+  "former": false
+ },
  "msu-m-fp274": {
   "former": true
  },
@@ -6092,20 +6099,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "msu-m-fp445": {
   "former": true
  },
- "msu-m-p4": {
-  "former": true
- },
  "msu-m-h10": {
   "former": true
  },
  "msu-m-h11": {
   "former": true
- },
- "msu-w-p2": {
-  "classYear": "Junior",
-  "hometown": "Cleveland, Ohio",
-  "nationality": "USA",
-  "former": false
  },
  "msu-w-p1": {
   "classYear": "Junior",
@@ -6113,16 +6111,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "msu-w-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Tallinn, Estonia",
-  "nationality": "Estonia",
+ "msu-w-p2": {
+  "classYear": "Junior",
+  "hometown": "Cleveland, Ohio",
+  "nationality": "USA",
   "former": false
  },
  "msu-w-p6": {
   "classYear": "Junior",
   "hometown": "Klagenfurt am Wörthersee, Austria",
   "nationality": "Austria",
+  "former": false
+ },
+ "msu-w-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Tallinn, Estonia",
+  "nationality": "Estonia",
   "former": false
  },
  "msu-w-fp428": {
@@ -6157,8 +6161,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Raleigh N.C.",
   "nationality": "USA",
   "former": false,
-  "atpCareerHigh": 1097,
-  "atpCareerHighDate": "2026-08-24"
+  "atpCareerHigh": 1091,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ncst-m-fp370": {
   "classYear": "Senior",
@@ -6762,65 +6766,17 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "okst-m-p9": {
-  "classYear": "Senior",
-  "hometown": "Nashville, Tenn.",
-  "nationality": "USA",
-  "former": false
- },
- "okst-m-p6": {
-  "classYear": "Senior",
-  "hometown": "Perth, Australia",
-  "nationality": "Australia",
-  "former": false,
-  "atpCareerHigh": 1811,
-  "atpCareerHighDate": "2026-08-31"
- },
- "okst-m-p5": {
-  "classYear": "Senior",
-  "hometown": "Olten, Switzerland",
-  "nationality": "Switzerland",
-  "former": false,
-  "atpCareerHigh": 2003,
-  "atpCareerHighDate": "2026-08-31"
- },
- "okst-m-fp203": {
+ "okst-m-p2": {
   "classYear": "Junior",
   "hometown": "Gold Coast, Australia",
   "nationality": "Australia",
-  "former": false,
-  "atpCareerHigh": 1778,
-  "atpCareerHighDate": "2026-06-22"
- },
- "okst-m-p7": {
-  "classYear": "Junior",
-  "hometown": "Cologne, Germany",
-  "nationality": "Germany",
   "former": false
  },
- "okst-m-fp206": {
+ "okst-m-p3": {
   "classYear": "Sophomore",
   "hometown": "Hatay, Turkey",
   "nationality": "Turkey",
-  "former": false,
-  "atpCareerHigh": 1436,
-  "atpCareerHighDate": "2026-07-13"
- },
- "okst-m-p10": {
-  "classYear": "Freshman",
-  "hometown": "Neu-Ulm, Germany",
-  "nationality": "Germany",
-  "former": false,
-  "atpCareerHigh": 966,
-  "atpCareerHighDate": "2026-04-06"
- },
- "okst-m-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Cologne, Germany",
-  "nationality": "Germany",
-  "former": false,
-  "atpCareerHigh": 1817,
-  "atpCareerHighDate": "2026-11-02"
+  "former": false
  },
  "okst-m-p4": {
   "classYear": "Freshman",
@@ -6830,19 +6786,67 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1994,
   "atpCareerHighDate": "2026-10-19"
  },
+ "okst-m-p5": {
+  "classYear": "Senior",
+  "hometown": "Olten, Switzerland",
+  "nationality": "Switzerland",
+  "former": false,
+  "atpCareerHigh": 2003,
+  "atpCareerHighDate": "2026-08-31"
+ },
+ "okst-m-p6": {
+  "classYear": "Senior",
+  "hometown": "Perth, Australia",
+  "nationality": "Australia",
+  "former": false,
+  "atpCareerHigh": 1811,
+  "atpCareerHighDate": "2026-08-31"
+ },
+ "okst-m-p7": {
+  "classYear": "Junior",
+  "hometown": "Cologne, Germany",
+  "nationality": "Germany",
+  "former": false
+ },
+ "okst-m-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Cologne, Germany",
+  "nationality": "Germany",
+  "former": false,
+  "atpCareerHigh": 1817,
+  "atpCareerHighDate": "2026-11-02"
+ },
+ "okst-m-p9": {
+  "classYear": "Senior",
+  "hometown": "Nashville, Tenn.",
+  "nationality": "USA",
+  "former": false
+ },
+ "okst-m-p10": {
+  "classYear": "Freshman",
+  "hometown": "Neu-Ulm, Germany",
+  "nationality": "Germany",
+  "former": false,
+  "atpCareerHigh": 966,
+  "atpCareerHighDate": "2026-04-06"
+ },
+ "okst-m-fp203": {
+  "former": true,
+  "atpCareerHigh": 1778,
+  "atpCareerHighDate": "2026-06-22"
+ },
  "okst-m-fp204": {
   "former": true
  },
  "okst-m-fp205": {
   "former": true
  },
+ "okst-m-fp206": {
+  "former": true,
+  "atpCareerHigh": 1436,
+  "atpCareerHighDate": "2026-07-13"
+ },
  "okst-m-fp312": {
-  "former": true
- },
- "okst-m-p2": {
-  "former": true
- },
- "okst-m-p3": {
   "former": true
  },
  "okst-m-h1": {
@@ -6860,25 +6864,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "okst-m-h6": {
   "former": true
  },
- "okst-w-p6": {
+ "okst-w-p1": {
   "classYear": "Senior",
-  "hometown": "Las Flores, Argentina",
-  "nationality": "Argentina",
+  "hometown": "Bumbesti-Jiu, Romania",
+  "nationality": "Romania",
   "former": false,
-  "wtaCareerHigh": 579,
-  "wtaCareerHighDate": "2023-11-20"
- },
- "okst-w-p4": {
-  "classYear": "Junior",
-  "hometown": "Lviv, Ukraine",
-  "nationality": "Ukraine",
-  "former": false
- },
- "okst-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Pozarevac, Serbia",
-  "nationality": "Serbia",
-  "former": false
+  "wtaCareerHigh": 549,
+  "wtaCareerHighDate": "2025-10-13"
  },
  "okst-w-p2": {
   "classYear": "Freshman",
@@ -6888,19 +6880,31 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 973,
   "wtaCareerHighDate": "2025-05-05"
  },
+ "okst-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Pozarevac, Serbia",
+  "nationality": "Serbia",
+  "former": false
+ },
+ "okst-w-p4": {
+  "classYear": "Junior",
+  "hometown": "Lviv, Ukraine",
+  "nationality": "Ukraine",
+  "former": false
+ },
  "okst-w-p5": {
   "classYear": "Freshman",
   "hometown": "Kursk, Russia",
   "nationality": "Russia",
   "former": false
  },
- "okst-w-p1": {
+ "okst-w-p6": {
   "classYear": "Senior",
-  "hometown": "Bumbesti-Jiu, Romania",
-  "nationality": "Romania",
+  "hometown": "Las Flores, Argentina",
+  "nationality": "Argentina",
   "former": false,
-  "wtaCareerHigh": 549,
-  "wtaCareerHighDate": "2025-10-13"
+  "wtaCareerHigh": 579,
+  "wtaCareerHighDate": "2023-11-20"
  },
  "okst-w-fp349": {
   "former": true
@@ -6947,13 +6951,37 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "okst-w-h9": {
   "former": true
  },
+ "ore-m-p2": {
+  "classYear": "Sophomore",
+  "hometown": "Attadale, Australia",
+  "nationality": "Australia",
+  "former": false
+ },
+ "ore-m-p3": {
+  "classYear": "Fifth Year",
+  "hometown": "Attadale, Australia",
+  "nationality": "Australia",
+  "former": false
+ },
  "ore-m-p4": {
   "classYear": "Junior",
   "hometown": "West Des Moines, Iowa",
   "nationality": "USA",
   "former": false
  },
- "ore-m-fp47": {
+ "ore-m-p5": {
+  "classYear": "Sophomore",
+  "hometown": "Middlesex, United Kingdom",
+  "nationality": "United Kingdom",
+  "former": false
+ },
+ "ore-m-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Metz, France",
+  "nationality": "France",
+  "former": false
+ },
+ "ore-m-p9": {
   "classYear": "Junior",
   "hometown": "Portland, Ore.",
   "nationality": "USA",
@@ -6965,45 +6993,21 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "ore-m-p3": {
-  "classYear": "Fifth Year",
-  "hometown": "Attadale, Australia",
-  "nationality": "Australia",
-  "former": false
- },
- "ore-m-p2": {
-  "classYear": "Sophomore",
-  "hometown": "Attadale, Australia",
-  "nationality": "Australia",
-  "former": false
- },
- "ore-m-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Metz, France",
-  "nationality": "France",
-  "former": false
- },
  "ore-m-fp46": {
-  "classYear": "Sophomore",
-  "hometown": "Middlesex, United Kingdom",
-  "nationality": "Great Britain",
-  "former": false
+  "former": true
+ },
+ "ore-m-fp47": {
+  "former": true
  },
  "ore-m-p1": {
   "former": true,
   "atpCareerHigh": 1052,
   "atpCareerHighDate": "2026-08-31"
  },
- "ore-m-p5": {
-  "former": true
- },
  "ore-m-p6": {
   "former": true
  },
  "ore-m-p8": {
-  "former": true
- },
- "ore-m-p9": {
   "former": true
  },
  "ore-m-h2": {
@@ -7079,19 +7083,19 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ore-w-h7": {
   "former": true
  },
- "osu-m-p4": {
+ "osu-m-p1": {
   "classYear": "Senior",
-  "hometown": "Los Altos, California",
+  "hometown": "Gahanna, Ohio",
   "nationality": "USA",
   "former": false
  },
- "osu-m-p11": {
-  "classYear": "Senior",
-  "hometown": "Cincinnati, Ohio",
+ "osu-m-p2": {
+  "classYear": "Junior",
+  "hometown": "Glenview, Illinois",
   "nationality": "USA",
   "former": false,
-  "atpCareerHigh": 1216,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 1026,
+  "atpCareerHighDate": "2026-11-23"
  },
  "osu-m-p3": {
   "classYear": "Junior",
@@ -7101,13 +7105,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 741,
   "atpCareerHighDate": "2026-07-20"
  },
- "osu-m-p2": {
-  "classYear": "Junior",
-  "hometown": "Glenview, Illinois",
+ "osu-m-p4": {
+  "classYear": "Senior",
+  "hometown": "Los Altos, California",
   "nationality": "USA",
-  "former": false,
-  "atpCareerHigh": 1042,
-  "atpCareerHighDate": "2026-11-16"
+  "former": false
  },
  "osu-m-p5": {
   "classYear": "Senior",
@@ -7117,28 +7119,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 575,
   "atpCareerHighDate": "2026-08-31"
  },
- "osu-m-p7": {
-  "classYear": "Senior",
-  "hometown": "San Diego, California",
-  "nationality": "USA",
-  "former": false,
-  "atpCareerHigh": 566,
-  "atpCareerHighDate": "2026-11-16"
- },
- "osu-m-p1": {
-  "classYear": "Senior",
-  "hometown": "Gahanna, Ohio",
-  "nationality": "USA",
-  "former": false
- },
- "osu-m-p8": {
-  "classYear": "Senior",
-  "hometown": "Maidenhead, England",
-  "nationality": "Great Britain",
-  "former": false,
-  "atpCareerHigh": 1587,
-  "atpCareerHighDate": "2026-08-24"
- },
  "osu-m-p6": {
   "classYear": "Sophomore",
   "hometown": "Miramar, Florida",
@@ -7146,6 +7126,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 1214,
   "atpCareerHighDate": "2026-08-31"
+ },
+ "osu-m-p7": {
+  "classYear": "Senior",
+  "hometown": "San Diego, California",
+  "nationality": "USA",
+  "former": false,
+  "atpCareerHigh": 556,
+  "atpCareerHighDate": "2026-11-23"
+ },
+ "osu-m-p8": {
+  "classYear": "Senior",
+  "hometown": "Maidenhead, England",
+  "nationality": "Great Britain",
+  "former": false,
+  "atpCareerHigh": 1537,
+  "atpCareerHighDate": "2026-11-23"
  },
  "osu-m-p9": {
   "classYear": "Sophomore",
@@ -7162,6 +7158,14 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 1082,
   "atpCareerHighDate": "2026-07-13"
+ },
+ "osu-m-p11": {
+  "classYear": "Senior",
+  "hometown": "Cincinnati, Ohio",
+  "nationality": "USA",
+  "former": false,
+  "atpCareerHigh": 1216,
+  "atpCareerHighDate": "2026-11-16"
  },
  "osu-m-fp277": {
   "former": true
@@ -7190,18 +7194,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "osu-m-h9": {
   "former": true
  },
- "osu-w-p9": {
-  "classYear": "Senior",
-  "hometown": "Export, Pa.",
+ "osu-w-p1": {
+  "classYear": "Freshman",
+  "hometown": "Bay Village, Ohio",
   "nationality": "USA",
-  "former": false,
-  "wtaCareerHigh": 985,
-  "wtaCareerHighDate": "2026-11-16"
+  "former": false
  },
- "osu-w-p10": {
+ "osu-w-p2": {
   "classYear": "Senior",
-  "hometown": "Olathe, Kansas",
-  "nationality": "USA",
+  "hometown": "Vancouver, British Columbia",
+  "nationality": "Canada",
   "former": false
  },
  "osu-w-p3": {
@@ -7211,20 +7213,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "wtaCareerHigh": 683,
   "wtaCareerHighDate": "2026-08-03"
- },
- "osu-w-p2": {
-  "classYear": "Senior",
-  "hometown": "Vancouver, British Columbia",
-  "nationality": "Canada",
-  "former": false
- },
- "osu-w-p6": {
-  "classYear": "Junior",
-  "hometown": "Tokyo, Japan",
-  "nationality": "Japan",
-  "former": false,
-  "wtaCareerHigh": 987,
-  "wtaCareerHighDate": "2026-11-16"
  },
  "osu-w-p4": {
   "classYear": "Junior",
@@ -7238,21 +7226,37 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
+ "osu-w-p6": {
+  "classYear": "Junior",
+  "hometown": "Tokyo, Japan",
+  "nationality": "Japan",
+  "former": false,
+  "wtaCareerHigh": 987,
+  "wtaCareerHighDate": "2026-11-16"
+ },
  "osu-w-p7": {
   "classYear": "Sophomore",
   "hometown": "Stirling, Scotland",
   "nationality": "Great Britain",
   "former": false
  },
- "osu-w-p1": {
-  "classYear": "Freshman",
-  "hometown": "Bay Village, Ohio",
-  "nationality": "USA",
-  "former": false
- },
  "osu-w-p8": {
   "classYear": "Freshman",
   "hometown": "Bridgeport, Conn.",
+  "nationality": "USA",
+  "former": false
+ },
+ "osu-w-p9": {
+  "classYear": "Senior",
+  "hometown": "Export, Pa.",
+  "nationality": "USA",
+  "former": false,
+  "wtaCareerHigh": 985,
+  "wtaCareerHighDate": "2026-11-16"
+ },
+ "osu-w-p10": {
+  "classYear": "Senior",
+  "hometown": "Olathe, Kansas",
   "nationality": "USA",
   "former": false
  },
@@ -7272,12 +7276,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "osu-w-h8": {
-  "former": true
- },
- "ou-m-p1": {
-  "classYear": "Senior",
-  "hometown": "Mexico City, Mexico",
-  "nationality": "Mexico",
   "former": true
  },
  "ou-m-p2": {
@@ -7303,6 +7301,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 546,
   "atpCareerHighDate": null
+ },
+ "ou-m-p1": {
+  "former": true
  },
  "ou-m-p4": {
   "former": true
@@ -7337,32 +7338,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ou-m-h9": {
   "former": true
  },
- "ou-p2": {
-  "classYear": "Senior",
-  "hometown": "Morelia, Mexico",
-  "nationality": "Mexico",
-  "former": true
- },
- "ou-p7": {
-  "classYear": "Senior",
-  "hometown": "Strasbourg, France",
-  "nationality": "France",
-  "former": false,
-  "wtaCareerHigh": 704,
-  "wtaCareerHighDate": "2025-08-11"
- },
- "ou-p6": {
-  "classYear": "Junior",
-  "hometown": "Cotonou, Benin",
-  "nationality": "Benin",
-  "former": false
- },
- "ou-p8": {
-  "classYear": "Junior",
-  "hometown": "Bangkok, Thailand",
-  "nationality": "Thailand",
-  "former": false
- },
  "ou-p1": {
   "classYear": "Sophomore",
   "hometown": "Copenhagen, Denmark",
@@ -7386,6 +7361,29 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "wtaCareerHigh": 710,
   "wtaCareerHighDate": "2026-08-10"
+ },
+ "ou-p6": {
+  "classYear": "Junior",
+  "hometown": "Cotonou, Benin",
+  "nationality": "Benin",
+  "former": false
+ },
+ "ou-p7": {
+  "classYear": "Senior",
+  "hometown": "Strasbourg, France",
+  "nationality": "France",
+  "former": false,
+  "wtaCareerHigh": 704,
+  "wtaCareerHighDate": "2025-08-11"
+ },
+ "ou-p8": {
+  "classYear": "Junior",
+  "hometown": "Bangkok, Thailand",
+  "nationality": "Thailand",
+  "former": false
+ },
+ "ou-p2": {
+  "former": true
  },
  "ou-p3": {
   "former": true
@@ -7709,22 +7707,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "penn-w-h12": {
   "former": true
  },
- "pepp-m-p2": {
-  "classYear": "Redshirt Junior",
-  "hometown": "Dali, Cyprus",
-  "nationality": "Cyprus",
-  "former": false,
-  "atpCareerHigh": 1488,
-  "atpCareerHighDate": "2024-12-09"
- },
- "pepp-m-p6": {
-  "classYear": "Senior",
-  "hometown": "Adelaide, Australia",
-  "nationality": "Australia",
-  "former": false,
-  "atpCareerHigh": 344,
-  "atpCareerHighDate": "2026-08-31"
- },
  "pepp-m-p1": {
   "classYear": "Junior",
   "hometown": "Birkenfeld, Germany",
@@ -7733,13 +7715,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 959,
   "atpCareerHighDate": "2024-08-19"
  },
- "pepp-m-p4": {
-  "classYear": "Junior",
-  "hometown": "Kirchheim unter Teck, Germany",
-  "nationality": "Germany",
+ "pepp-m-p2": {
+  "classYear": "Redshirt Junior",
+  "hometown": "Dali, Cyprus",
+  "nationality": "Cyprus",
   "former": false,
-  "atpCareerHigh": 1412,
-  "atpCareerHighDate": "2026-08-31"
+  "atpCareerHigh": 1488,
+  "atpCareerHighDate": "2024-12-09"
  },
  "pepp-m-p3": {
   "classYear": "Junior",
@@ -7749,11 +7731,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 962,
   "atpCareerHighDate": "2024-11-18"
  },
- "pepp-m-p7": {
+ "pepp-m-p4": {
   "classYear": "Junior",
-  "hometown": "Adelaide, Australia",
-  "nationality": "Australia",
-  "former": false
+  "hometown": "Kirchheim unter Teck, Germany",
+  "nationality": "Germany",
+  "former": false,
+  "atpCareerHigh": 1412,
+  "atpCareerHighDate": "2026-08-31"
  },
  "pepp-m-p5": {
   "classYear": "Sophomore",
@@ -7762,6 +7746,20 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 816,
   "atpCareerHighDate": "2026-08-31"
+ },
+ "pepp-m-p6": {
+  "classYear": "Senior",
+  "hometown": "Adelaide, Australia",
+  "nationality": "Australia",
+  "former": false,
+  "atpCareerHigh": 344,
+  "atpCareerHighDate": "2026-08-31"
+ },
+ "pepp-m-p7": {
+  "classYear": "Junior",
+  "hometown": "Adelaide, Australia",
+  "nationality": "Australia",
+  "former": false
  },
  "pepp-m-fp282": {
   "former": true
@@ -7781,6 +7779,20 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "pepp-m-h6": {
   "former": true
  },
+ "pepp-w-p1": {
+  "classYear": "Tr.",
+  "hometown": "Novo Mesto, Slovenia",
+  "nationality": "Slovenia",
+  "former": false,
+  "wtaCareerHigh": 397,
+  "wtaCareerHighDate": "2023-09-11"
+ },
+ "pepp-w-p2": {
+  "classYear": "Junior",
+  "hometown": "Yerevan, Armenia",
+  "nationality": "Russia",
+  "former": false
+ },
  "pepp-w-p3": {
   "classYear": "Junior",
   "hometown": "Las Vegas, Nev.",
@@ -7788,6 +7800,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "wtaCareerHigh": 1040,
   "wtaCareerHighDate": "2024-08-19"
+ },
+ "pepp-w-p4": {
+  "classYear": "Sophomore",
+  "hometown": "Ipoh, Malaysia",
+  "nationality": "Malaysia",
+  "former": false
  },
  "pepp-w-p5": {
   "classYear": "Junior",
@@ -7797,20 +7815,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 711,
   "wtaCareerHighDate": "2026-10-26"
  },
- "pepp-w-p2": {
-  "classYear": "Junior",
-  "hometown": "Yerevan, Armenia",
-  "nationality": "Russia",
-  "former": false
- },
- "pepp-w-p1": {
-  "classYear": "Tr.",
-  "hometown": "Novo Mesto, Slovenia",
-  "nationality": "Slovenia",
-  "former": false,
-  "wtaCareerHigh": 397,
-  "wtaCareerHighDate": "2023-09-11"
- },
  "pepp-w-p6": {
   "classYear": "Graduate",
   "hometown": "Heidelberg, Germany",
@@ -7818,17 +7822,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false
  },
  "pepp-w-fp121": {
-  "classYear": "Sophomore",
-  "hometown": "Ipoh, Malaysia",
-  "nationality": "Malaysia",
-  "former": false,
+  "former": true,
   "wtaCareerHigh": 895,
   "wtaCareerHighDate": "2026-08-24"
  },
  "pepp-w-fp455": {
-  "former": true
- },
- "pepp-w-p4": {
   "former": true
  },
  "pepp-w-p7": {
@@ -7955,6 +7953,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1221,
   "atpCareerHighDate": "2026-07-20"
  },
+ "prin-m-p2": {
+  "classYear": "Junior",
+  "hometown": "West Hollywood, Fla.",
+  "nationality": "USA",
+  "former": false
+ },
  "prin-m-p3": {
   "classYear": "Senior",
   "hometown": "Biarritz, France",
@@ -7962,18 +7966,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false,
   "atpCareerHigh": 591,
   "atpCareerHighDate": "2026-08-31"
- },
- "prin-m-p11": {
-  "classYear": "Senior",
-  "hometown": "Morristown, N.J.",
-  "nationality": "USA",
-  "former": false
- },
- "prin-m-p5": {
-  "classYear": "Senior",
-  "hometown": "Toronto, Canada",
-  "nationality": "Canada",
-  "former": false
  },
  "prin-m-p4": {
   "classYear": "Junior",
@@ -7983,9 +7975,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1601,
   "atpCareerHighDate": "2024-06-10"
  },
- "prin-m-p2": {
-  "classYear": "Junior",
-  "hometown": "West Hollywood, Fla.",
+ "prin-m-p5": {
+  "classYear": "Senior",
+  "hometown": "Toronto, Canada",
+  "nationality": "Canada",
+  "former": false
+ },
+ "prin-m-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Great Neck, N.Y.",
   "nationality": "USA",
   "former": false
  },
@@ -7995,9 +7993,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "prin-m-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Great Neck, N.Y.",
+ "prin-m-p11": {
+  "classYear": "Senior",
+  "hometown": "Morristown, N.J.",
   "nationality": "USA",
   "former": false
  },
@@ -8019,9 +8017,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "prin-m-h7": {
   "former": true
  },
- "prin-w-p9": {
-  "classYear": "Junior",
-  "hometown": "La Canada Flintridge, Calif.",
+ "prin-w-p1": {
+  "classYear": "Senior",
+  "hometown": "Irvine, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -8031,30 +8029,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "prin-w-fp364": {
-  "classYear": "Senior",
-  "hometown": "Irvine, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "prin-w-p10": {
-  "classYear": "Junior",
-  "hometown": "Plainsboro, N.J.",
-  "nationality": "USA",
-  "former": false
- },
- "prin-w-p5": {
-  "classYear": "Junior",
-  "hometown": "Palos Verdes, Calif.",
-  "nationality": "USA",
-  "former": false,
-  "wtaCareerHigh": 1162,
-  "wtaCareerHighDate": "2023-02-06"
- },
- "prin-w-p7": {
-  "classYear": "Junior",
-  "hometown": "Reading, Mass.",
-  "nationality": "USA",
+ "prin-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Boca Raton, Fla.",
+  "nationality": "Dominican Republic",
   "former": false
  },
  "prin-w-p4": {
@@ -8065,10 +8043,24 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1084,
   "wtaCareerHighDate": "2025-09-08"
  },
- "prin-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Boca Raton, Fla.",
-  "nationality": "Dominican Republic",
+ "prin-w-p5": {
+  "classYear": "Junior",
+  "hometown": "Palos Verdes, Calif.",
+  "nationality": "USA",
+  "former": false,
+  "wtaCareerHigh": 1162,
+  "wtaCareerHighDate": "2023-02-06"
+ },
+ "prin-w-p6": {
+  "classYear": "Freshman",
+  "hometown": "Richmond, B.C.",
+  "nationality": "Canada",
+  "former": false
+ },
+ "prin-w-p7": {
+  "classYear": "Junior",
+  "hometown": "Reading, Mass.",
+  "nationality": "USA",
   "former": false
  },
  "prin-w-p8": {
@@ -8077,22 +8069,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "prin-w-p6": {
-  "classYear": "Freshman",
-  "hometown": "Richmond, B.C.",
-  "nationality": "Canada",
+ "prin-w-p9": {
+  "classYear": "Junior",
+  "hometown": "La Canada Flintridge, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "prin-w-p10": {
+  "classYear": "Junior",
+  "hometown": "Plainsboro, N.J.",
+  "nationality": "USA",
   "former": false
  },
  "prin-w-fp363": {
+  "former": true
+ },
+ "prin-w-fp364": {
   "former": true
  },
  "prin-w-fp365": {
   "former": true
  },
  "prin-w-fp366": {
-  "former": true
- },
- "prin-w-p1": {
   "former": true
  },
  "psu-m-p2": {
@@ -8146,7 +8144,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false
  },
  "psu-m-p9": {
-  "former": true
+  "former": true,
+  "classYear": "Senior"
  },
  "psu-m-h16": {
   "former": true
@@ -8356,27 +8355,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "pur-w-h7": {
   "former": true
  },
- "rice-m-p9": {
-  "classYear": "Freshman",
-  "hometown": "Houston, Texas",
-  "nationality": null,
-  "former": false
- },
- "rice-m-p3": {
+ "rice-m-p1": {
   "classYear": "Sophomore",
-  "hometown": "Houston, Texas",
-  "nationality": "Vietnam",
-  "former": false
- },
- "rice-m-p5": {
-  "classYear": "Freshman",
-  "hometown": "San Diego, California",
-  "nationality": "USA",
-  "former": false
- },
- "rice-m-p4": {
-  "classYear": "Senior",
-  "hometown": "Fairfield, Connecticut",
+  "hometown": "Guatemala City, Guatemala",
   "nationality": "USA",
   "former": false
  },
@@ -8388,9 +8369,33 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1612,
   "atpCareerHighDate": "2022-08-01"
  },
+ "rice-m-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Houston, Texas",
+  "nationality": "Vietnam",
+  "former": false
+ },
+ "rice-m-p4": {
+  "classYear": "Senior",
+  "hometown": "Fairfield, Connecticut",
+  "nationality": "USA",
+  "former": false
+ },
+ "rice-m-p5": {
+  "classYear": "Freshman",
+  "hometown": "San Diego, California",
+  "nationality": "USA",
+  "former": false
+ },
  "rice-m-p6": {
   "classYear": "Junior",
   "hometown": "Livingston, New Jersey",
+  "nationality": "USA",
+  "former": false
+ },
+ "rice-m-p7": {
+  "classYear": "Freshman",
+  "hometown": "Granite Bay, California",
   "nationality": "USA",
   "former": false
  },
@@ -8400,16 +8405,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Guatemala",
   "former": false
  },
- "rice-m-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Guatemala City, Guatemala",
-  "nationality": "USA",
-  "former": false
- },
- "rice-m-p7": {
+ "rice-m-p9": {
   "classYear": "Freshman",
-  "hometown": "Granite Bay, California",
-  "nationality": "USA",
+  "hometown": "Houston, Texas",
+  "nationality": null,
   "former": false
  },
  "rice-m-fp15": {
@@ -8436,10 +8435,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "rice-m-h7": {
   "former": true
  },
- "rice-w-fp305": {
-  "classYear": "Graduate",
-  "hometown": "Modi'in-Maccabim-Re'ut, Israel",
-  "nationality": "Israel",
+ "rice-w-p1": {
+  "classYear": "Senior",
+  "hometown": "Boca Raton, Florida",
+  "nationality": "USA",
   "former": false
  },
  "rice-w-p2": {
@@ -8448,46 +8447,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Lithuania",
   "former": false
  },
- "rice-w-p1": {
-  "classYear": "Senior",
-  "hometown": "Boca Raton, Florida",
-  "nationality": "USA",
-  "former": false
- },
- "rice-w-p8": {
-  "classYear": "Senior",
-  "hometown": "Bar, Montenegro",
-  "nationality": "Montenegro",
-  "former": false
- },
- "rice-w-p9": {
-  "classYear": "Senior",
-  "hometown": "Brisbane, Queensland, Australia",
-  "nationality": "Australia",
-  "former": false
- },
- "rice-w-fp290": {
-  "classYear": "Junior",
-  "hometown": null,
-  "nationality": "Mexico",
-  "former": true
- },
- "rice-w-fp289": {
-  "classYear": "Junior",
-  "hometown": null,
-  "nationality": "Peru",
-  "former": false
- },
  "rice-w-p3": {
   "classYear": "Sophomore",
   "hometown": "Miami, Florida",
   "nationality": "USA",
-  "former": false
- },
- "rice-w-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Bratislava, Slovakia",
-  "nationality": "Slovakia",
   "former": false
  },
  "rice-w-p4": {
@@ -8498,16 +8461,52 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1339,
   "wtaCareerHighDate": "2026-11-16"
  },
+ "rice-w-p5": {
+  "classYear": "Junior",
+  "hometown": "Lima, Peru",
+  "nationality": "Peru",
+  "former": false
+ },
+ "rice-w-p6": {
+  "classYear": "Junior",
+  "hometown": "Coyoacan, Mexico",
+  "nationality": "Mexico",
+  "former": false
+ },
+ "rice-w-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Bratislava, Slovakia",
+  "nationality": "Slovakia",
+  "former": false
+ },
+ "rice-w-p8": {
+  "classYear": "Senior",
+  "hometown": "Bar, Montenegro",
+  "nationality": "Montenegro",
+  "former": false
+ },
+ "rice-w-fp305": {
+  "classYear": "Graduate",
+  "hometown": "Modi'in-Maccabim-Re'ut, Israel",
+  "nationality": "Israel",
+  "former": false
+ },
+ "rice-w-p9": {
+  "classYear": "Senior",
+  "hometown": "Brisbane, Queensland, Australia",
+  "nationality": "Australia",
+  "former": false
+ },
  "rice-w-fp288": {
   "former": true
  },
+ "rice-w-fp289": {
+  "former": true
+ },
+ "rice-w-fp290": {
+  "former": true
+ },
  "rice-w-fp332": {
-  "former": true
- },
- "rice-w-p5": {
-  "former": true
- },
- "rice-w-p6": {
   "former": true
  },
  "rice-w-h10": {
@@ -8522,9 +8521,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "rice-w-h5": {
   "former": true
  },
- "rut-w-p7": {
-  "classYear": "Senior",
-  "hometown": "East Brunswick, N.J.",
+ "rut-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Haddonfield, N.J.",
+  "nationality": "USA",
+  "former": false
+ },
+ "rut-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Westfield, N.J.",
   "nationality": "USA",
   "former": false
  },
@@ -8534,10 +8539,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Poland",
   "former": false
  },
- "rut-w-fp393": {
-  "classYear": "Senior",
-  "hometown": "Mississauga, Ontario, Canada",
-  "nationality": "China",
+ "rut-w-p5": {
+  "classYear": "Junior",
+  "hometown": "Bursa, Turkey",
+  "nationality": "Turkey",
   "former": false
  },
  "rut-w-p6": {
@@ -8546,21 +8551,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Kazakhstan",
   "former": false
  },
- "rut-w-p5": {
-  "classYear": "Junior",
-  "hometown": "Bursa, Turkey",
-  "nationality": "Turkey",
-  "former": false
- },
- "rut-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Westfield, N.J.",
-  "nationality": "USA",
-  "former": false
- },
- "rut-w-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Haddonfield, N.J.",
+ "rut-w-p7": {
+  "classYear": "Senior",
+  "hometown": "East Brunswick, N.J.",
   "nationality": "USA",
   "former": false
  },
@@ -8570,22 +8563,25 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Germany",
   "former": false
  },
- "rut-w-p2": {
-  "classYear": "Freshman",
-  "hometown": "Beijing, China",
-  "nationality": "China",
-  "former": false
- },
  "rut-w-p9": {
   "classYear": "Freshman",
   "hometown": "Jakarta, Indonesia",
   "nationality": "Indonesia",
   "former": false
  },
+ "rut-w-p10": {
+  "classYear": "Senior",
+  "hometown": "Mississauga, Ontario, Canada",
+  "nationality": "Canada",
+  "former": false
+ },
  "rut-w-fp392": {
   "former": true
  },
- "rut-w-p10": {
+ "rut-w-fp393": {
+  "former": true
+ },
+ "rut-w-p2": {
   "former": true
  },
  "sc-m-p2": {
@@ -8826,36 +8822,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "scu-w-p9": {
   "former": true
  },
- "smc-m-fp55": {
+ "smc-m-p1": {
   "classYear": "Junior",
   "hometown": "Sydney, Australia",
   "nationality": "Australia",
-  "former": false
- },
- "smc-m-fp59": {
-  "classYear": "Senior",
-  "hometown": "Los Altos, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "smc-m-fp57": {
-  "classYear": "Senior",
-  "hometown": null,
-  "nationality": "Brazil",
-  "former": false,
-  "atpCareerHigh": 1701,
-  "atpCareerHighDate": "2022-10-03"
- },
- "smc-m-p5": {
-  "classYear": "Redshirt Sophomore",
-  "hometown": "Adelaide, Australia",
-  "nationality": "Australia",
-  "former": false
- },
- "smc-m-p7": {
-  "classYear": "Junior",
-  "hometown": "Paris, France",
-  "nationality": "France",
   "former": false
  },
  "smc-m-p2": {
@@ -8864,10 +8834,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Brazil",
   "former": false
  },
- "smc-m-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Melbourne, Australia",
-  "nationality": "Australia",
+ "smc-m-p3": {
+  "classYear": "Senior",
+  "hometown": "Rio de Janeiro, Brazil",
+  "nationality": "Brazil",
   "former": false
  },
  "smc-m-p4": {
@@ -8878,10 +8848,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1789,
   "atpCareerHighDate": "2026-07-27"
  },
- "smc-m-p10": {
-  "classYear": "Freshman",
-  "hometown": "Croatia",
-  "nationality": "Croatia",
+ "smc-m-p5": {
+  "classYear": "Redshirt Sophomore",
+  "hometown": "Adelaide, Australia",
+  "nationality": "Australia",
+  "former": false
+ },
+ "smc-m-p6": {
+  "classYear": "Senior",
+  "hometown": "Los Altos, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "smc-m-p7": {
+  "classYear": "Junior",
+  "hometown": "Paris, France",
+  "nationality": "France",
+  "former": false
+ },
+ "smc-m-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Melbourne, Australia",
+  "nationality": "Australia",
   "former": false
  },
  "smc-m-p9": {
@@ -8890,22 +8878,30 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "smc-m-p10": {
+  "classYear": "Freshman",
+  "hometown": "Croatia",
+  "nationality": "Croatia",
+  "former": false
+ },
+ "smc-m-fp55": {
+  "former": true
+ },
  "smc-m-fp56": {
   "former": true
+ },
+ "smc-m-fp57": {
+  "former": true,
+  "atpCareerHigh": 1701,
+  "atpCareerHighDate": "2022-10-03"
  },
  "smc-m-fp58": {
   "former": true
  },
+ "smc-m-fp59": {
+  "former": true
+ },
  "smc-m-fp230": {
-  "former": true
- },
- "smc-m-p1": {
-  "former": true
- },
- "smc-m-p3": {
-  "former": true
- },
- "smc-m-p6": {
   "former": true
  },
  "smc-m-h1": {
@@ -8920,10 +8916,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "smc-w-p5": {
+ "smc-w-p3": {
   "classYear": "Senior",
-  "hometown": "Sacramento, Calif.",
-  "nationality": "USA",
+  "hometown": "Istanbul, Turkey",
+  "nationality": "Turkey",
   "former": false
  },
  "smc-w-p4": {
@@ -8932,15 +8928,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "smc-w-fp361": {
+ "smc-w-p5": {
   "classYear": "Senior",
-  "hometown": "Istanbul, Turkey",
-  "nationality": "Turkey",
-  "former": false
- },
- "smc-w-p8": {
-  "classYear": "Redshirt Junior",
-  "hometown": "Reston, Virginia",
+  "hometown": "Sacramento, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -8950,10 +8940,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Canada",
   "former": false
  },
- "smc-w-p2": {
+ "smc-w-p8": {
+  "classYear": "Redshirt Junior",
+  "hometown": "Reston, Virginia",
+  "nationality": "USA",
+  "former": false
+ },
+ "smc-w-fp361": {
   "former": true
  },
- "smc-w-p3": {
+ "smc-w-p2": {
   "former": true
  },
  "smc-w-p7": {
@@ -9333,8 +9329,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Bengaluru, India",
   "nationality": "India",
   "former": false,
-  "atpCareerHigh": 913,
-  "atpCareerHighDate": "2026-05-25"
+  "atpCareerHigh": 911,
+  "atpCareerHighDate": "2026-11-23"
  },
  "tamu-m-p9": {
   "classYear": "Sophomore",
@@ -9438,35 +9434,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tamu-w-h9": {
   "former": true
  },
- "tcu-m-p9": {
-  "classYear": "Junior",
-  "hometown": "Olathe, Kan.",
-  "nationality": "USA",
-  "former": false,
-  "atpCareerHigh": 975,
-  "atpCareerHighDate": "2025-08-04"
- },
- "tcu-m-p4": {
+ "tcu-m-p1": {
   "classYear": "Sophomore",
-  "hometown": "Stuart, Fla.",
-  "nationality": "USA",
+  "hometown": "London, England",
+  "nationality": "Great Britain",
   "former": false,
-  "atpCareerHigh": 1123,
-  "atpCareerHighDate": "2026-08-24"
- },
- "tcu-m-p3": {
-  "classYear": "Senior",
-  "hometown": "Markham, Ontario",
-  "nationality": "Canada",
-  "former": false,
-  "atpCareerHigh": 465,
-  "atpCareerHighDate": "2026-11-16"
- },
- "tcu-m-p8": {
-  "classYear": "Senior",
-  "hometown": "Unteraegeri, Switzerland",
-  "nationality": "Switzerland",
-  "former": false
+  "atpCareerHigh": 658,
+  "atpCareerHighDate": "2026-10-19"
  },
  "tcu-m-p2": {
   "classYear": "Junior",
@@ -9476,29 +9450,21 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1450,
   "atpCareerHighDate": "2026-10-19"
  },
- "tcu-m-fp30": {
-  "classYear": "Junior",
-  "hometown": null,
-  "nationality": "Spain",
+ "tcu-m-p3": {
+  "classYear": "Senior",
+  "hometown": "Markham, Ontario",
+  "nationality": "Canada",
   "former": false,
-  "atpCareerHigh": 642,
-  "atpCareerHighDate": "2026-09-21"
+  "atpCareerHigh": 465,
+  "atpCareerHighDate": "2026-11-16"
  },
- "tcu-m-fp28": {
-  "classYear": "Junior",
-  "hometown": null,
-  "nationality": "Spain",
-  "former": false,
-  "atpCareerHigh": 682,
-  "atpCareerHighDate": "2025-08-18"
- },
- "tcu-m-p1": {
+ "tcu-m-p4": {
   "classYear": "Sophomore",
-  "hometown": "London, England",
-  "nationality": "Great Britain",
+  "hometown": "Stuart, Fla.",
+  "nationality": "USA",
   "former": false,
-  "atpCareerHigh": 658,
-  "atpCareerHighDate": "2026-10-19"
+  "atpCareerHigh": 1123,
+  "atpCareerHighDate": "2026-08-24"
  },
  "tcu-m-p5": {
   "classYear": "Freshman",
@@ -9508,19 +9474,49 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 573,
   "atpCareerHighDate": "2026-08-03"
  },
+ "tcu-m-p6": {
+  "classYear": "Junior",
+  "hometown": "Vinaros, Spain",
+  "nationality": "Spain",
+  "former": false
+ },
+ "tcu-m-p7": {
+  "classYear": "Junior",
+  "hometown": "Lleida, Spain",
+  "nationality": "Spain",
+  "former": false
+ },
+ "tcu-m-p8": {
+  "classYear": "Senior",
+  "hometown": "Unteraegeri, Switzerland",
+  "nationality": "Switzerland",
+  "former": false
+ },
+ "tcu-m-p9": {
+  "classYear": "Junior",
+  "hometown": "Olathe, Kan.",
+  "nationality": "USA",
+  "former": false,
+  "atpCareerHigh": 975,
+  "atpCareerHighDate": "2025-08-04"
+ },
+ "tcu-m-fp28": {
+  "former": true,
+  "atpCareerHigh": 682,
+  "atpCareerHighDate": "2025-08-18"
+ },
  "tcu-m-fp29": {
   "former": true
+ },
+ "tcu-m-fp30": {
+  "former": true,
+  "atpCareerHigh": 642,
+  "atpCareerHighDate": "2026-09-21"
  },
  "tcu-m-fp104": {
   "former": true
  },
  "tcu-m-fp314": {
-  "former": true
- },
- "tcu-m-p6": {
-  "former": true
- },
- "tcu-m-p7": {
   "former": true
  },
  "tcu-m-h1": {
@@ -9541,12 +9537,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tcu-m-h8": {
   "former": true
  },
- "tcu-w-p4": {
-  "classYear": "Junior",
-  "hometown": "Dallas, Texas",
-  "nationality": "USA",
-  "former": false
- },
  "tcu-w-p1": {
   "classYear": "Senior",
   "hometown": "Barcelona, Spain",
@@ -9555,24 +9545,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1337,
   "wtaCareerHighDate": "2026-10-26"
  },
- "tcu-w-p6": {
+ "tcu-w-p2": {
   "classYear": "Senior",
-  "hometown": "St. Petersburg, Russia",
-  "nationality": "Russia",
-  "former": false,
-  "wtaCareerHigh": 709,
-  "wtaCareerHighDate": "2025-01-06"
- },
- "tcu-w-p10": {
-  "classYear": "Junior",
-  "hometown": "Madrid, Spain",
-  "nationality": "Spain",
-  "former": false
- },
- "tcu-w-p7": {
-  "classYear": "Junior",
-  "hometown": "Dnipro, Ukraine",
-  "nationality": "Ukraine",
+  "hometown": "Chattanooga, Tenn.",
+  "nationality": "USA",
   "former": false
  },
  "tcu-w-p3": {
@@ -9583,6 +9559,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1034,
   "wtaCareerHighDate": "2024-08-26"
  },
+ "tcu-w-p4": {
+  "classYear": "Junior",
+  "hometown": "Dallas, Texas",
+  "nationality": "USA",
+  "former": false
+ },
  "tcu-w-p5": {
   "classYear": "Junior",
   "hometown": "Madrid, Spain",
@@ -9591,16 +9573,42 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1191,
   "wtaCareerHighDate": "2024-12-02"
  },
+ "tcu-w-p6": {
+  "classYear": "Senior",
+  "hometown": "St. Petersburg, Russia",
+  "nationality": "Russia",
+  "former": false,
+  "wtaCareerHigh": 709,
+  "wtaCareerHighDate": "2025-01-06"
+ },
+ "tcu-w-p7": {
+  "classYear": "Junior",
+  "hometown": "Dnipro, Ukraine",
+  "nationality": "Ukraine",
+  "former": false
+ },
+ "tcu-w-p8": {
+  "classYear": "Freshman",
+  "hometown": "Prague, Czech Republic",
+  "nationality": "Czech Republic",
+  "former": false
+ },
  "tcu-w-p9": {
   "classYear": "Freshman",
   "hometown": "San Salvador, El Salvador",
   "nationality": "El Salvador",
   "former": false
  },
- "tcu-w-p2": {
-  "classYear": "Senior",
-  "hometown": "Chattanooga, Tenn.",
-  "nationality": "USA",
+ "tcu-w-p10": {
+  "classYear": "Junior",
+  "hometown": "Madrid, Spain",
+  "nationality": "Spain",
+  "former": false
+ },
+ "tcu-w-p11": {
+  "classYear": "Freshman",
+  "hometown": "Munich, Germany",
+  "nationality": "Germany",
   "former": false
  },
  "tcu-w-p12": {
@@ -9624,12 +9632,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tcu-w-fp430": {
   "former": true
  },
- "tcu-w-p8": {
-  "former": true
- },
- "tcu-w-p11": {
-  "former": true
- },
  "tcu-w-h10": {
   "former": true
  },
@@ -9648,28 +9650,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "temple-m-p7": {
-  "classYear": "Senior",
-  "hometown": "Maribor, Slovenia",
-  "nationality": "Slovenia",
-  "former": false
- },
  "temple-m-p2": {
   "classYear": "Senior",
   "hometown": "Hyberabad, India",
   "nationality": "India",
   "former": false
  },
- "temple-m-p9": {
-  "classYear": "Junior",
-  "hometown": "South Setauket",
-  "nationality": "USA",
-  "former": false
- },
  "temple-m-p5": {
   "classYear": "Sophomore",
   "hometown": "Gallarate, Italy",
   "nationality": "Italy",
+  "former": false
+ },
+ "temple-m-p7": {
+  "classYear": "Senior",
+  "hometown": "Maribor, Slovenia",
+  "nationality": "Slovenia",
+  "former": false
+ },
+ "temple-m-p9": {
+  "classYear": "Junior",
+  "hometown": "South Setauket",
+  "nationality": "USA",
   "former": false
  },
  "temple-m-fp378": {
@@ -9693,10 +9695,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "temple-m-p10": {
   "former": true
  },
- "temple-w-p8": {
+ "temple-w-p1": {
   "classYear": "Junior",
-  "hometown": "Wexford, Pennsylvania",
-  "nationality": "USA",
+  "hometown": "Zürich, Switzerland",
+  "nationality": "Switzerland",
   "former": false
  },
  "temple-w-p2": {
@@ -9705,10 +9707,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Greece",
   "former": false
  },
- "temple-w-p1": {
-  "classYear": "Junior",
-  "hometown": "Zürich, Switzerland",
-  "nationality": "Switzerland",
+ "temple-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Franca, Brazil",
+  "nationality": "Brazil",
   "former": false
  },
  "temple-w-p5": {
@@ -9723,16 +9725,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Turkey",
   "former": false
  },
+ "temple-w-p8": {
+  "classYear": "Junior",
+  "hometown": "Wexford, Pennsylvania",
+  "nationality": "USA",
+  "former": false
+ },
  "temple-w-p9": {
   "classYear": "Sophomore",
   "hometown": "Shanghai, China",
   "nationality": "China",
-  "former": false
- },
- "temple-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Franca, Brazil",
-  "nationality": "Brazil",
   "former": false
  },
  "temple-w-fp257": {
@@ -9846,8 +9848,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Asunción, Paraguay",
   "nationality": "Paraguay",
   "former": false,
-  "wtaCareerHigh": 617,
-  "wtaCareerHighDate": "2026-11-16"
+  "wtaCareerHigh": 611,
+  "wtaCareerHighDate": "2026-11-23"
  },
  "tenn-p5": {
   "classYear": "Junior",
@@ -10088,6 +10090,14 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tex-w-h5": {
   "former": true
  },
+ "ttu-m-p4": {
+  "classYear": "Junior",
+  "hometown": "Malaga, Spain",
+  "nationality": "Spain",
+  "former": false,
+  "atpCareerHigh": 1591,
+  "atpCareerHighDate": "2026-08-24"
+ },
  "ttu-m-p1": {
   "classYear": "Senior",
   "hometown": "Požega, Serbia",
@@ -10104,6 +10114,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1713,
   "atpCareerHighDate": "2026-08-24"
  },
+ "ttu-m-p3": {
+  "classYear": "Junior",
+  "hometown": "Porto Alegre, Brazil",
+  "nationality": "Brazil",
+  "former": false
+ },
  "ttu-m-p6": {
   "classYear": "Senior",
   "hometown": "Tandil, Argentina",
@@ -10112,18 +10128,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1611,
   "atpCareerHighDate": "2024-05-06"
  },
- "ttu-m-p4": {
-  "classYear": "Junior",
-  "hometown": "Malaga, Spain",
-  "nationality": "Spain",
-  "former": false,
-  "atpCareerHigh": 1591,
-  "atpCareerHighDate": "2026-08-24"
- },
- "ttu-m-p3": {
-  "classYear": "Junior",
-  "hometown": "Porto Alegre, Brazil",
-  "nationality": "Brazil",
+ "ttu-m-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Jonesboro, Ark.",
+  "nationality": "USA",
   "former": false
  },
  "ttu-m-p8": {
@@ -10134,25 +10142,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1516,
   "atpCareerHighDate": "2026-08-24"
  },
- "ttu-m-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Jonesboro, Ark.",
-  "nationality": "USA",
-  "former": false
- },
  "ttu-m-p9": {
   "classYear": "Sophomore",
   "hometown": "Thiais, Val-de-Marne, France",
   "nationality": "France",
   "former": false
- },
- "ttu-m-p5": {
-  "classYear": "Freshman",
-  "hometown": "Munich, Germany",
-  "nationality": "Germany",
-  "former": false,
-  "atpCareerHigh": 1967,
-  "atpCareerHighDate": "2026-06-29"
  },
  "ttu-m-fp142": {
   "former": true
@@ -10162,6 +10156,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  },
  "ttu-m-fp435": {
   "former": true
+ },
+ "ttu-m-p5": {
+  "former": true,
+  "atpCareerHigh": 1967,
+  "atpCareerHighDate": "2026-06-29"
  },
  "ttu-m-h1": {
   "former": true
@@ -10178,16 +10177,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "ttu-w-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Almaty, Kazakhstan",
-  "nationality": "Kazakhstan",
-  "former": false
- },
- "ttu-w-fp271": {
-  "classYear": "Sophomore",
-  "hometown": "Moscow, Russia",
-  "nationality": "Russia",
+ "ttu-w-p2": {
+  "classYear": "Freshman",
+  "hometown": "North Bend, Ore.",
+  "nationality": "USA",
   "former": false
  },
  "ttu-w-p3": {
@@ -10196,16 +10189,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Canada",
   "former": false
  },
- "ttu-w-p2": {
-  "classYear": "Freshman",
-  "hometown": "North Bend, Ore.",
-  "nationality": "USA",
+ "ttu-w-p4": {
+  "classYear": "Sophomore",
+  "hometown": "Moscow, Russia",
+  "nationality": "Russia",
   "former": false
  },
- "ttu-w-p7": {
+ "ttu-w-p5": {
   "classYear": "Freshman",
-  "hometown": "South Salem, N.Y.",
-  "nationality": "USA",
+  "hometown": "Dieppe, Normandy, France",
+  "nationality": "France",
   "former": false
  },
  "ttu-w-p6": {
@@ -10214,10 +10207,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "ttu-w-p5": {
+ "ttu-w-p7": {
   "classYear": "Freshman",
-  "hometown": "Dieppe, Normandy, France",
-  "nationality": "France",
+  "hometown": "South Salem, N.Y.",
+  "nationality": "USA",
+  "former": false
+ },
+ "ttu-w-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Almaty, Kazakhstan",
+  "nationality": "Kazakhstan",
   "former": false
  },
  "ttu-w-p9": {
@@ -10235,14 +10234,20 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ttu-w-fp270": {
   "former": true
  },
+ "ttu-w-fp271": {
+  "former": true
+ },
  "ttu-w-fp272": {
   "former": true
  },
  "ttu-w-fp273": {
   "former": true
  },
- "ttu-w-p4": {
-  "former": true
+ "tuln-m-p1": {
+  "classYear": "Senior",
+  "hometown": "Giza, Cairo",
+  "nationality": "Cairo",
+  "former": false
  },
  "tuln-m-p2": {
   "classYear": "Senior",
@@ -10252,30 +10257,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1706,
   "atpCareerHighDate": "2023-06-12"
  },
- "tuln-m-fp452": {
-  "classYear": "Senior",
-  "hometown": null,
-  "nationality": "Egypt",
-  "former": true
- },
- "tuln-m-p7": {
-  "classYear": "Senior",
-  "hometown": "Somerset, Bermuda",
-  "nationality": "Bermuda",
-  "former": false,
-  "atpCareerHigh": 1362,
-  "atpCareerHighDate": "2026-06-29"
- },
  "tuln-m-p3": {
   "classYear": "Senior",
   "hometown": "Sydney, Australia",
   "nationality": "Australia",
   "former": false
  },
- "tuln-m-p6": {
+ "tuln-m-p4": {
   "classYear": "Junior",
-  "hometown": "Plantation, FL",
-  "nationality": "Mexico",
+  "hometown": "Huntington, WV",
+  "nationality": "USA",
   "former": false
  },
  "tuln-m-p5": {
@@ -10284,11 +10275,19 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Great Britain",
   "former": false
  },
- "tuln-m-p4": {
+ "tuln-m-p6": {
   "classYear": "Junior",
-  "hometown": "Huntington, WV",
-  "nationality": "USA",
+  "hometown": "Plantation, FL",
+  "nationality": "Mexico",
   "former": false
+ },
+ "tuln-m-p7": {
+  "classYear": "Senior",
+  "hometown": "Somerset, Bermuda",
+  "nationality": "Bermuda",
+  "former": false,
+  "atpCareerHigh": 1362,
+  "atpCareerHighDate": "2026-06-29"
  },
  "tuln-m-p8": {
   "classYear": "Junior",
@@ -10302,28 +10301,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tuln-m-fp431": {
   "former": true
  },
- "tuln-m-p1": {
+ "tuln-m-fp452": {
   "former": true
  },
  "tuln-m-h9": {
   "former": true
  },
- "tuln-w-p7": {
-  "classYear": "Junior",
-  "hometown": "Las Vegas, NV",
-  "nationality": "USA",
+ "tuln-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Adelaide, Australia",
+  "nationality": "Australia",
   "former": false
  },
- "tuln-w-p5": {
-  "classYear": "Graduate",
-  "hometown": "Daniel Island, S.C.",
-  "nationality": "USA",
-  "former": false
- },
- "tuln-w-p8": {
-  "classYear": "Senior",
-  "hometown": "Boca Raton, FL",
-  "nationality": "USA",
+ "tuln-w-p2": {
+  "classYear": "Freshman",
+  "hometown": "Oslo, Norway",
+  "nationality": "Norway",
   "former": false
  },
  "tuln-w-p3": {
@@ -10338,22 +10331,28 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Mexico",
   "former": false
  },
+ "tuln-w-p5": {
+  "classYear": "Graduate",
+  "hometown": "Daniel Island, S.C.",
+  "nationality": "USA",
+  "former": false
+ },
  "tuln-w-p6": {
   "classYear": "Redshirt Sophomore",
   "hometown": "Guaynabo, Puerto Rico",
   "nationality": "Puerto Rico",
   "former": false
  },
- "tuln-w-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Adelaide, Australia",
-  "nationality": "Australia",
+ "tuln-w-p7": {
+  "classYear": "Junior",
+  "hometown": "Las Vegas, NV",
+  "nationality": "USA",
   "former": false
  },
- "tuln-w-p2": {
-  "classYear": "Freshman",
-  "hometown": "Oslo, Norway",
-  "nationality": "Norway",
+ "tuln-w-p8": {
+  "classYear": "Senior",
+  "hometown": "Boca Raton, FL",
+  "nationality": "USA",
   "former": false
  },
  "tuln-w-fp114": {
@@ -10362,16 +10361,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tuln-w-fp115": {
   "former": true
  },
- "tulsa-m-p8": {
-  "classYear": "Senior",
-  "hometown": "Porto Alegre, Brazil",
-  "nationality": "Brazil",
+ "tulsa-m-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Mollina, Spain",
+  "nationality": "Spain",
   "former": false
  },
  "tulsa-m-p4": {
   "classYear": "Redshirt Junior",
   "hometown": "Durban, South Africa",
   "nationality": "South Africa",
+  "former": false
+ },
+ "tulsa-m-p8": {
+  "classYear": "Senior",
+  "hometown": "Porto Alegre, Brazil",
+  "nationality": "Brazil",
   "former": false
  },
  "tulsa-m-p9": {
@@ -10383,10 +10388,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHighDate": "2022-08-01"
  },
  "tulsa-m-fp155": {
-  "classYear": "Sophomore",
-  "hometown": null,
-  "nationality": "Spain",
-  "former": false,
+  "former": true,
   "atpCareerHigh": 2080,
   "atpCareerHighDate": "2026-08-24"
  },
@@ -10394,9 +10396,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "tulsa-m-p2": {
-  "former": true
- },
- "tulsa-m-p3": {
   "former": true
  },
  "tulsa-m-p5": {
@@ -10417,22 +10416,30 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tulsa-m-h6": {
   "former": true
  },
+ "tulsa-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Cordoba Veracruz, Mexico",
+  "nationality": "Mexico",
+  "former": false,
+  "wtaCareerHigh": 1491,
+  "wtaCareerHighDate": "2026-11-23"
+ },
+ "tulsa-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Tokyo, Japan",
+  "nationality": "Japan",
+  "former": false
+ },
  "tulsa-w-p5": {
   "classYear": "Senior",
   "hometown": "Johannesburg, South Africa",
   "nationality": "South Africa",
   "former": false
  },
- "tulsa-w-fp180": {
+ "tulsa-w-p6": {
   "classYear": "Junior",
   "hometown": "Johannesburg, South Africa",
   "nationality": "South Africa",
-  "former": false
- },
- "tulsa-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Tokyo, Japan",
-  "nationality": "Japan",
   "former": false
  },
  "tulsa-w-p9": {
@@ -10441,21 +10448,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Spain",
   "former": false
  },
- "tulsa-w-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Cordoba Veracruz, Mexico",
-  "nationality": "Mexico",
-  "former": false,
-  "wtaCareerHigh": 1502,
-  "wtaCareerHighDate": "2026-11-16"
+ "tulsa-w-fp180": {
+  "former": true
  },
  "tulsa-w-p2": {
   "former": true
  },
  "tulsa-w-p4": {
-  "former": true
- },
- "tulsa-w-p6": {
   "former": true
  },
  "tulsa-w-p7": {
@@ -10470,20 +10469,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "tulsa-w-h5": {
   "former": true
  },
- "uab-m-p8": {
-  "classYear": "Senior",
-  "hometown": "Trebic, Czechia",
-  "nationality": "Czech Republic",
-  "former": false
- },
- "uab-m-p6": {
-  "classYear": "Junior",
-  "hometown": "Buenos Aires, Argentina",
-  "nationality": "Argentina",
-  "former": false,
-  "atpCareerHigh": 2078,
-  "atpCareerHighDate": "2026-10-19"
- },
  "uab-m-p2": {
   "classYear": "Junior",
   "hometown": "Porth, Wales",
@@ -10496,6 +10481,26 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "France",
   "former": false
  },
+ "uab-m-p6": {
+  "classYear": "Junior",
+  "hometown": "Buenos Aires, Argentina",
+  "nationality": "Argentina",
+  "former": false,
+  "atpCareerHigh": 2078,
+  "atpCareerHighDate": "2026-10-19"
+ },
+ "uab-m-p7": {
+  "classYear": "Senior",
+  "hometown": "Mazatlán, Mexico",
+  "nationality": "Mexico",
+  "former": false
+ },
+ "uab-m-p8": {
+  "classYear": "Senior",
+  "hometown": "Trebic, Czechia",
+  "nationality": "Czech Republic",
+  "former": false
+ },
  "uab-m-fp18": {
   "former": true
  },
@@ -10506,9 +10511,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "uab-m-p5": {
-  "former": true
- },
- "uab-m-p7": {
   "former": true
  },
  "uab-m-h12": {
@@ -10687,7 +10689,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "Senior",
   "hometown": "Paris, France",
   "nationality": "France",
-  "former": false
+  "former": false,
+  "atpCareerHigh": 924,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ucf-m-p7": {
   "classYear": "Junior",
@@ -10851,9 +10855,9 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ucf-w-h8": {
   "former": true
  },
- "uci-m-fp193": {
-  "classYear": "Sophomore",
-  "hometown": "Villa Park, Calif.",
+ "uci-m-p2": {
+  "classYear": "Junior",
+  "hometown": "Yorba Linda, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -10863,32 +10867,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "uci-m-fp191": {
+ "uci-m-p4": {
   "classYear": "Sophomore",
-  "hometown": "San Diego, Calif.",
-  "nationality": "USA",
-  "former": false,
-  "atpCareerHigh": 2148,
-  "atpCareerHighDate": "2026-10-19"
- },
- "uci-m-p2": {
-  "classYear": "Junior",
-  "hometown": "Yorba Linda, Calif.",
+  "hometown": "Villa Park, Calif.",
   "nationality": "USA",
   "former": false
  },
- "uci-m-fp192": {
+ "uci-m-p6": {
+  "classYear": "Sophomore",
+  "hometown": "San Diego, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "uci-m-p7": {
   "classYear": "Junior",
   "hometown": "Hangzhou, Zhejiang, China",
   "nationality": "China",
-  "former": false,
-  "atpCareerHigh": 1764,
-  "atpCareerHighDate": "2026-07-27"
- },
- "uci-m-p1": {
-  "classYear": "Senior",
-  "hometown": "Las Vegas, Nev.",
-  "nationality": "USA",
   "former": false
  },
  "uci-m-p10": {
@@ -10897,16 +10891,23 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "uci-m-p4": {
+ "uci-m-fp191": {
+  "former": true,
+  "atpCareerHigh": 2148,
+  "atpCareerHighDate": "2026-10-19"
+ },
+ "uci-m-fp192": {
+  "former": true,
+  "atpCareerHigh": 1764,
+  "atpCareerHighDate": "2026-07-27"
+ },
+ "uci-m-fp193": {
+  "former": true
+ },
+ "uci-m-p1": {
   "former": true
  },
  "uci-m-p5": {
-  "former": true
- },
- "uci-m-p6": {
-  "former": true
- },
- "uci-m-p7": {
   "former": true
  },
  "uci-m-p8": {
@@ -10926,15 +10927,21 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "uci-m-h8": {
   "former": true
  },
+ "uci-w-p1": {
+  "classYear": "Senior",
+  "hometown": "Hermosa Beach, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
  "uci-w-p2": {
   "classYear": "Sophomore",
   "hometown": "Tustin, Calif.",
   "nationality": "USA",
   "former": false
  },
- "uci-w-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Carlsbad, Calif.",
+ "uci-w-p3": {
+  "classYear": "Freshman",
+  "hometown": "San Jose, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -10944,39 +10951,33 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "uci-w-p5": {
-  "classYear": "Senior",
-  "hometown": "Arcadia, Calif.",
-  "nationality": "USA",
-  "former": true
- },
- "uci-w-p1": {
-  "classYear": "Senior",
-  "hometown": "Hermosa Beach, Calif.",
-  "nationality": "USA",
-  "former": false
- },
  "uci-w-p6": {
   "classYear": "Junior",
   "hometown": "Lafayette, Calif.",
   "nationality": "USA",
   "former": false
  },
- "uci-w-fp436": {
+ "uci-w-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Carlsbad, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "uci-w-p8": {
   "classYear": "Sophomore",
   "hometown": "Granada Hills, Calif.",
   "nationality": "USA",
   "former": false
  },
- "uci-w-fp137": {
-  "classYear": "Senior",
-  "hometown": "Van Nuys, Calif.",
+ "uci-w-p9": {
+  "classYear": "Junior",
+  "hometown": "Pleasanton, Calif.",
   "nationality": "USA",
   "former": false
  },
- "uci-w-p3": {
-  "classYear": "Freshman",
-  "hometown": "San Jose, Calif.",
+ "uci-w-p10": {
+  "classYear": "Senior",
+  "hometown": "Van Nuys, Calif.",
   "nationality": "USA",
   "former": false
  },
@@ -10992,13 +10993,13 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "uci-w-fp136": {
   "former": true
  },
- "uci-w-p8": {
+ "uci-w-fp137": {
   "former": true
  },
- "uci-w-p9": {
+ "uci-w-fp436": {
   "former": true
  },
- "uci-w-p10": {
+ "uci-w-p5": {
   "former": true
  },
  "ucla-m-p10": {
@@ -11006,8 +11007,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Ladera Ranch, Calif.",
   "nationality": "USA",
   "former": false,
-  "atpCareerHigh": 426,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 406,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ucla-m-p11": {
   "classYear": "Senior",
@@ -11065,8 +11066,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "ucla-m-p2": {
-  "former": true,
-  "classYear": "Junior"
+  "former": true
  },
  "ucla-m-p6": {
   "former": true
@@ -11213,10 +11213,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "ucr-m-p9": {
   "former": true
  },
- "ucr-w-p7": {
-  "classYear": "RS Sr.",
-  "hometown": "Riverside, Calif.",
-  "nationality": "USA",
+ "ucr-w-p2": {
+  "classYear": "Junior",
+  "hometown": "Novi Sad, Serbia",
+  "nationality": "Serbia",
   "former": false
  },
  "ucr-w-p5": {
@@ -11225,10 +11225,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "ucr-w-p2": {
-  "classYear": "Junior",
-  "hometown": "Novi Sad, Serbia",
-  "nationality": "Serbia",
+ "ucr-w-p6": {
+  "classYear": "Sophomore",
+  "hometown": "Shandong, China",
+  "nationality": "China",
+  "former": false
+ },
+ "ucr-w-p7": {
+  "classYear": "RS Sr.",
+  "hometown": "Riverside, Calif.",
+  "nationality": "USA",
   "former": false
  },
  "ucr-w-p8": {
@@ -11238,10 +11244,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": false
  },
  "ucr-w-fp132": {
-  "classYear": "Sophomore",
-  "hometown": "Shandong, China",
-  "nationality": "USA",
-  "former": false
+  "former": true
  },
  "ucr-w-fp437": {
   "former": true
@@ -11253,9 +11256,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "ucr-w-p4": {
-  "former": true
- },
- "ucr-w-p6": {
   "former": true
  },
  "ucr-w-p9": {
@@ -11350,8 +11350,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": null,
   "nationality": "Brazil",
   "former": false,
-  "atpCareerHigh": 2005,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 1921,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ucsb-m-fp181": {
   "former": true
@@ -11540,8 +11540,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Buenos Aires, Argentina",
   "nationality": "Argentina",
   "former": false,
-  "atpCareerHigh": 1257,
-  "atpCareerHighDate": "2026-10-19"
+  "atpCareerHigh": 1200,
+  "atpCareerHighDate": "2026-11-23"
  },
  "uga-m-p8": {
   "classYear": "Junior",
@@ -11797,9 +11797,23 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "uk-w-ita-p4": {
   "former": true
  },
+ "umd-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Piasek, Poland",
+  "nationality": "Poland",
+  "former": false,
+  "wtaCareerHigh": 1422,
+  "wtaCareerHighDate": "2025-06-23"
+ },
  "umd-w-p2": {
   "classYear": "Senior",
   "hometown": "Ashburn, VA",
+  "nationality": "USA",
+  "former": false
+ },
+ "umd-w-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Lattingtown Harbor, NY",
   "nationality": "USA",
   "former": false
  },
@@ -11807,12 +11821,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "classYear": "Senior",
   "hometown": "Palm Beach, FL",
   "nationality": "USA",
-  "former": false
- },
- "umd-w-p6": {
-  "classYear": "Senior",
-  "hometown": "Taipei, Taiwan",
-  "nationality": "Taiwan",
   "former": false
  },
  "umd-w-p5": {
@@ -11823,10 +11831,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 899,
   "wtaCareerHighDate": "2026-11-09"
  },
- "umd-w-p9": {
-  "classYear": "Junior",
-  "hometown": "Wroclaw, Poland",
-  "nationality": "Poland",
+ "umd-w-p6": {
+  "classYear": "Senior",
+  "hometown": "Taipei, Taiwan",
+  "nationality": "Taiwan",
   "former": false
  },
  "umd-w-p7": {
@@ -11841,18 +11849,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "umd-w-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Piasek, Poland",
+ "umd-w-p9": {
+  "classYear": "Junior",
+  "hometown": "Wroclaw, Poland",
   "nationality": "Poland",
-  "former": false,
-  "wtaCareerHigh": 1422,
-  "wtaCareerHighDate": "2025-06-23"
- },
- "umd-w-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Lattingtown Harbor, NY",
-  "nationality": "USA",
   "former": false
  },
  "umd-w-p10": {
@@ -12052,22 +12052,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "unc-w-h8": {
   "former": true
  },
- "unt-w-p7": {
-  "classYear": "Fifth Year",
-  "hometown": "Douala, Cameroon",
-  "nationality": "Cameroon",
-  "former": false
- },
- "unt-w-p5": {
-  "classYear": "Senior",
-  "hometown": "Florianópolis, Brazil",
-  "nationality": "Brazil",
-  "former": false
- },
- "unt-w-p9": {
-  "classYear": "Senior",
-  "hometown": "Bad Soden, Germany",
-  "nationality": "Germany",
+ "unt-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Ulaanbaatar, Mongolia",
+  "nationality": "Mongolia",
   "former": false
  },
  "unt-w-p2": {
@@ -12076,10 +12064,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "France",
   "former": false
  },
- "unt-w-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Maribor, Slovenia",
-  "nationality": "Slovenia",
+ "unt-w-p3": {
+  "classYear": "Freshman",
+  "hometown": "Edinburg, Texas",
+  "nationality": "USA",
   "former": false
  },
  "unt-w-p4": {
@@ -12088,10 +12076,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Italy",
   "former": false
  },
- "unt-w-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Ulaanbaatar, Mongolia",
-  "nationality": "Mongolia",
+ "unt-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Florianópolis, Brazil",
+  "nationality": "Brazil",
   "former": false
  },
  "unt-w-p6": {
@@ -12100,10 +12088,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "unt-w-p3": {
-  "classYear": "Freshman",
-  "hometown": "Edinburg, Texas",
-  "nationality": "USA",
+ "unt-w-p7": {
+  "classYear": "Fifth Year",
+  "hometown": "Douala, Cameroon",
+  "nationality": "Cameroon",
+  "former": false
+ },
+ "unt-w-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Maribor, Slovenia",
+  "nationality": "Slovenia",
+  "former": false
+ },
+ "unt-w-p9": {
+  "classYear": "Senior",
+  "hometown": "Bad Soden, Germany",
+  "nationality": "Germany",
   "former": false
  },
  "unt-w-fp328": {
@@ -12111,54 +12111,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  },
  "unt-w-h1": {
   "former": true
- },
- "usc-m-p8": {
-  "classYear": "Sophomore",
-  "hometown": "Naples, Florida",
-  "nationality": "USA",
-  "former": false
- },
- "usc-m-p5": {
-  "classYear": "Junior",
-  "hometown": "Newport Beach, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "usc-m-p2": {
-  "classYear": "Junior",
-  "hometown": "Vancouver, British Columbia, Canada",
-  "nationality": "Canada",
-  "former": false,
-  "atpCareerHigh": 1576,
-  "atpCareerHighDate": "2026-08-24"
- },
- "usc-m-p10": {
-  "classYear": "Junior",
-  "hometown": "Grenoble, France",
-  "nationality": "France",
-  "former": false,
-  "atpCareerHigh": 1294,
-  "atpCareerHighDate": "2024-09-23"
- },
- "usc-m-p7": {
-  "classYear": "Junior",
-  "hometown": "Barcelona, Spain",
-  "nationality": "Spain",
-  "former": false
- },
- "usc-m-p9": {
-  "classYear": "Sophomore",
-  "hometown": "Bogota, Colombia",
-  "nationality": "Colombia",
-  "former": false
- },
- "usc-m-p3": {
-  "classYear": "Sophomore",
-  "hometown": "Budva, Montenegro",
-  "nationality": "Serbia",
-  "former": false,
-  "atpCareerHigh": 503,
-  "atpCareerHighDate": "2026-09-21"
  },
  "usc-m-p1": {
   "classYear": "Junior",
@@ -12168,16 +12120,64 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 955,
   "atpCareerHighDate": "2025-03-31"
  },
- "usc-m-fp27": {
+ "usc-m-p2": {
+  "classYear": "Junior",
+  "hometown": "Vancouver, British Columbia, Canada",
+  "nationality": "Canada",
+  "former": false,
+  "atpCareerHigh": 1576,
+  "atpCareerHighDate": "2026-08-24"
+ },
+ "usc-m-p3": {
+  "classYear": "Sophomore",
+  "hometown": "Budva, Montenegro",
+  "nationality": "Serbia",
+  "former": false,
+  "atpCareerHigh": 503,
+  "atpCareerHighDate": "2026-09-21"
+ },
+ "usc-m-p4": {
   "classYear": "Sophomore",
   "hometown": "Savage, Minnesota",
   "nationality": "USA",
+  "former": false
+ },
+ "usc-m-p5": {
+  "classYear": "Junior",
+  "hometown": "Newport Beach, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "usc-m-p7": {
+  "classYear": "Junior",
+  "hometown": "Barcelona, Spain",
+  "nationality": "Spain",
+  "former": false
+ },
+ "usc-m-p8": {
+  "classYear": "Sophomore",
+  "hometown": "Naples, Florida",
+  "nationality": "USA",
+  "former": false
+ },
+ "usc-m-p9": {
+  "classYear": "Sophomore",
+  "hometown": "Bogota, Colombia",
+  "nationality": "Colombia",
+  "former": false
+ },
+ "usc-m-p10": {
+  "classYear": "Junior",
+  "hometown": "Grenoble, France",
+  "nationality": "France",
   "former": false,
+  "atpCareerHigh": 1294,
+  "atpCareerHighDate": "2024-09-23"
+ },
+ "usc-m-fp27": {
+  "former": true,
   "atpCareerHigh": 863,
   "atpCareerHighDate": "2026-08-31"
- },
- "usc-m-p4": {
-  "former": true
  },
  "usc-m-p6": {
   "former": true
@@ -12200,6 +12200,30 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "usc-m-h8": {
   "former": true
  },
+ "usc-w-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Buena Park, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
+ "usc-w-p3": {
+  "classYear": "Senior",
+  "hometown": "Perth, Western Australia",
+  "nationality": "Australia",
+  "former": false
+ },
+ "usc-w-p4": {
+  "classYear": "Senior",
+  "hometown": "London, England",
+  "nationality": "England",
+  "former": false
+ },
+ "usc-w-p6": {
+  "classYear": "Junior",
+  "hometown": "Santa Monica, Calif.",
+  "nationality": "USA",
+  "former": false
+ },
  "usc-w-p7": {
   "classYear": "Sophomore",
   "hometown": "Rancho Palos Verdes, Calif.",
@@ -12209,30 +12233,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHighDate": "2026-10-12"
  },
  "usc-w-fp60": {
-  "classYear": "Sophomore",
-  "hometown": "Buena Park, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "usc-w-p6": {
-  "classYear": "Junior",
-  "hometown": "Santa Monica, Calif.",
-  "nationality": "USA",
-  "former": false
- },
- "usc-w-fp72": {
-  "classYear": "Senior",
-  "hometown": "London, England",
-  "nationality": "Great Britain",
-  "former": false,
-  "wtaCareerHigh": 1016,
-  "wtaCareerHighDate": "2026-11-02"
- },
- "usc-w-p3": {
-  "classYear": "Senior",
-  "hometown": "Perth, Western Australia",
-  "nationality": "Australia",
-  "former": false
+  "former": true
  },
  "usc-w-fp61": {
   "former": true
@@ -12240,13 +12241,12 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "usc-w-fp62": {
   "former": true
  },
- "usc-w-p1": {
-  "former": true
+ "usc-w-fp72": {
+  "former": true,
+  "wtaCareerHigh": 1016,
+  "wtaCareerHighDate": "2026-11-02"
  },
  "usc-w-p2": {
-  "former": true
- },
- "usc-w-p4": {
   "former": true
  },
  "usc-w-p5": {
@@ -12398,28 +12398,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "usd-w-h6": {
   "former": true
  },
- "usf-m-p9": {
-  "classYear": "Senior",
-  "hometown": "Perth, Australia",
-  "nationality": "Australia",
-  "former": false
- },
- "usf-m-p8": {
-  "classYear": "Junior",
-  "hometown": "Slany, Czech Republic",
-  "nationality": "Czech Republic",
-  "former": false,
-  "atpCareerHigh": 1940,
-  "atpCareerHighDate": "2023-06-12"
- },
- "usf-m-fp171": {
-  "classYear": "Junior",
-  "hometown": "Genova, Italy",
-  "nationality": "Italy",
-  "former": false,
-  "atpCareerHigh": 1503,
-  "atpCareerHighDate": "2026-08-24"
- },
  "usf-m-p4": {
   "classYear": "Junior",
   "hometown": "São Paulo, Brazil",
@@ -12434,8 +12412,33 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHigh": 1730,
   "atpCareerHighDate": "2024-07-15"
  },
+ "usf-m-p8": {
+  "classYear": "Junior",
+  "hometown": "Slany, Czech Republic",
+  "nationality": "Czech Republic",
+  "former": false,
+  "atpCareerHigh": 1940,
+  "atpCareerHighDate": "2023-06-12"
+ },
+ "usf-m-p9": {
+  "classYear": "Senior",
+  "hometown": "Perth, Australia",
+  "nationality": "Australia",
+  "former": false
+ },
+ "usf-m-p10": {
+  "classYear": "Junior",
+  "hometown": "Genova, Italy",
+  "nationality": "Italy",
+  "former": false
+ },
  "usf-m-fp170": {
   "former": true
+ },
+ "usf-m-fp171": {
+  "former": true,
+  "atpCareerHigh": 1503,
+  "atpCareerHighDate": "2026-08-24"
  },
  "usf-m-fp444": {
   "former": true,
@@ -12461,9 +12464,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "usf-m-p7": {
   "former": true
  },
- "usf-m-p10": {
-  "former": true
- },
  "usf-m-h2": {
   "former": true
  },
@@ -12473,16 +12473,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "usf-m-h4": {
   "former": true
  },
- "usf-w-fp443": {
-  "classYear": "Senior",
-  "hometown": null,
-  "nationality": "Colombia",
-  "former": false
- },
- "usf-w-p5": {
-  "classYear": "Senior",
-  "hometown": "Genova, Italy",
-  "nationality": "Italy",
+ "usf-w-p2": {
+  "classYear": "Junior",
+  "hometown": "Stabekk, Norway",
+  "nationality": "Norway",
   "former": false
  },
  "usf-w-p3": {
@@ -12493,12 +12487,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1069,
   "wtaCareerHighDate": "2023-02-13"
  },
- "usf-w-p2": {
-  "classYear": "Junior",
-  "hometown": "Stabekk, Norway",
-  "nationality": "Norway",
-  "former": false
- },
  "usf-w-p4": {
   "classYear": "Junior",
   "hometown": "Udine, Italy",
@@ -12507,7 +12495,22 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1095,
   "wtaCareerHighDate": "2023-12-25"
  },
+ "usf-w-p5": {
+  "classYear": "Senior",
+  "hometown": "Genova, Italy",
+  "nationality": "Italy",
+  "former": false
+ },
+ "usf-w-p8": {
+  "classYear": "Senior",
+  "hometown": "Bogota, Colombia",
+  "nationality": "Colombia",
+  "former": false
+ },
  "usf-w-fp262": {
+  "former": true
+ },
+ "usf-w-fp443": {
   "former": true
  },
  "usf-w-p1": {
@@ -12519,34 +12522,11 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "usf-w-p7": {
   "former": true
  },
- "usf-w-p8": {
-  "former": true
- },
- "utah-m-p8": {
-  "classYear": "Senior",
-  "hometown": "Clagary, Canada",
-  "nationality": "Canada",
+ "utah-m-p1": {
+  "classYear": "Sophomore",
+  "hometown": "Hiversum, Netherlands",
+  "nationality": "Netherlands",
   "former": false
- },
- "utah-m-p3": {
-  "classYear": "Junior",
-  "hometown": "Farmington, Utah",
-  "nationality": "USA",
-  "former": false
- },
- "utah-m-p6": {
-  "classYear": "Junior",
-  "hometown": "Yorba Linda, CA",
-  "nationality": "USA",
-  "former": false
- },
- "utah-m-p9": {
-  "classYear": "Redshirt Junior",
-  "hometown": "Sofia, Bulgaria",
-  "nationality": "Bulgaria",
-  "former": false,
-  "atpCareerHigh": 1223,
-  "atpCareerHighDate": "2023-10-23"
  },
  "utah-m-p2": {
   "classYear": "Sophomore",
@@ -12554,16 +12534,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "utah-m-p7": {
-  "classYear": "Sophomore",
-  "hometown": "Salt Lake City, Utah",
+ "utah-m-p3": {
+  "classYear": "Junior",
+  "hometown": "Farmington, Utah",
   "nationality": "USA",
-  "former": false
- },
- "utah-m-p1": {
-  "classYear": "Sophomore",
-  "hometown": "Hiversum, Netherlands",
-  "nationality": "Netherlands",
   "former": false
  },
  "utah-m-p4": {
@@ -12578,6 +12552,32 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Spain",
   "former": false
  },
+ "utah-m-p6": {
+  "classYear": "Junior",
+  "hometown": "Yorba Linda, CA",
+  "nationality": "USA",
+  "former": false
+ },
+ "utah-m-p7": {
+  "classYear": "Sophomore",
+  "hometown": "Salt Lake City, Utah",
+  "nationality": "USA",
+  "former": false
+ },
+ "utah-m-p8": {
+  "classYear": "Senior",
+  "hometown": "Clagary, Canada",
+  "nationality": "Canada",
+  "former": false
+ },
+ "utah-m-p9": {
+  "classYear": "Redshirt Junior",
+  "hometown": "Sofia, Bulgaria",
+  "nationality": "Bulgaria",
+  "former": false,
+  "atpCareerHigh": 1223,
+  "atpCareerHighDate": "2023-10-23"
+ },
  "utah-m-fp372": {
   "former": true
  },
@@ -12590,10 +12590,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "utah-m-h4": {
   "former": true
  },
- "utah-w-p9": {
-  "classYear": "Junior",
-  "hometown": "Bradenton, Florida",
-  "nationality": "USA",
+ "utah-w-p2": {
+  "classYear": "Senior",
+  "hometown": "Casablanca, Morocco",
+  "nationality": "Morocco",
   "former": false
  },
  "utah-w-p3": {
@@ -12602,39 +12602,15 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "utah-w-p7": {
-  "classYear": "Fifth Year",
-  "hometown": "Salt Lake City, Utah",
-  "nationality": "USA",
-  "former": false
- },
- "utah-w-p2": {
-  "classYear": "Senior",
-  "hometown": "Casablanca, Morocco",
-  "nationality": "Morocco",
-  "former": false
- },
- "utah-w-p8": {
-  "classYear": "Freshman",
-  "hometown": "Sandy, Utah",
-  "nationality": "USA",
-  "former": false
- },
- "utah-w-p6": {
-  "classYear": "Sophomore",
-  "hometown": "Alexandria, Egypt",
-  "nationality": "Egypt",
-  "former": true
- },
  "utah-w-p1": {
   "classYear": "Freshman",
   "hometown": "Salt Lake City, Utah ",
   "nationality": "USA",
   "former": false
  },
- "utah-w-p10": {
+ "utah-w-p4": {
   "classYear": "Freshman",
-  "hometown": "Salt Lake City, Utah ",
+  "hometown": "Sylmar, CA",
   "nationality": "USA",
   "former": false
  },
@@ -12644,9 +12620,33 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Germany",
   "former": false
  },
- "utah-w-p4": {
+ "utah-w-p6": {
+  "classYear": "Sophomore",
+  "hometown": "Alexandria, Egypt",
+  "nationality": "Egypt",
+  "former": true
+ },
+ "utah-w-p7": {
+  "classYear": "Fifth Year",
+  "hometown": "Salt Lake City, Utah",
+  "nationality": "USA",
+  "former": false
+ },
+ "utah-w-p8": {
   "classYear": "Freshman",
-  "hometown": "Sylmar, CA",
+  "hometown": "Sandy, Utah",
+  "nationality": "USA",
+  "former": false
+ },
+ "utah-w-p9": {
+  "classYear": "Junior",
+  "hometown": "Bradenton, Florida",
+  "nationality": "USA",
+  "former": false
+ },
+ "utah-w-p10": {
+  "classYear": "Freshman",
+  "hometown": "Salt Lake City, Utah ",
   "nationality": "USA",
   "former": false
  },
@@ -12734,8 +12734,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "former": true
  },
  "utsa-m-p2": {
-  "former": true,
-  "classYear": "Junior"
+  "former": true
  },
  "utsa-w-p9": {
   "classYear": "Senior",
@@ -13291,16 +13290,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "hometown": "Nicaragua",
   "nationality": "Nicaragua",
   "former": false,
-  "atpCareerHigh": 976,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 966,
+  "atpCareerHighDate": "2026-11-23"
  },
  "wake-m-p8": {
   "classYear": "Junior",
   "hometown": "Wroclaw, Poland",
   "nationality": "Poland",
   "former": false,
-  "atpCareerHigh": 911,
-  "atpCareerHighDate": "2026-07-13"
+  "atpCareerHigh": 773,
+  "atpCareerHighDate": "2026-11-23"
  },
  "wake-m-p3": {
   "classYear": "Sophomore",
@@ -13423,10 +13422,18 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "wake-w-p8": {
   "former": true
  },
- "wash-m-p6": {
-  "classYear": "4th",
-  "hometown": "Kirkland, Wash.",
-  "nationality": "USA",
+ "wash-m-p2": {
+  "classYear": "1st",
+  "hometown": "Opole, Poland",
+  "nationality": "Poland",
+  "former": false,
+  "atpCareerHigh": 1530,
+  "atpCareerHighDate": "2026-10-19"
+ },
+ "wash-m-p3": {
+  "classYear": "1st",
+  "hometown": "Tuebingen, Germany",
+  "nationality": "Germany",
   "former": false
  },
  "wash-m-p4": {
@@ -13443,24 +13450,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
+ "wash-m-p6": {
+  "classYear": "4th",
+  "hometown": "Kirkland, Wash.",
+  "nationality": "USA",
+  "former": false
+ },
  "wash-m-p7": {
   "classYear": "2nd",
   "hometown": "Seoul, South Korea",
   "nationality": "South Korea",
-  "former": false
- },
- "wash-m-p2": {
-  "classYear": "1st",
-  "hometown": "Opole, Poland",
-  "nationality": "Poland",
-  "former": false,
-  "atpCareerHigh": 1530,
-  "atpCareerHighDate": "2026-10-19"
- },
- "wash-m-p3": {
-  "classYear": "1st",
-  "hometown": "Tuebingen, Germany",
-  "nationality": "Germany",
   "former": false
  },
  "wash-m-fp19": {
@@ -13486,12 +13485,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "wash-m-h8": {
   "former": true
  },
- "wash-w-p6": {
-  "classYear": "2nd",
-  "hometown": "Calgary, Canada",
-  "nationality": "Canada",
-  "former": false
- },
  "wash-w-p1": {
   "classYear": "4th",
   "hometown": "Calgary, Canada",
@@ -13500,10 +13493,36 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 903,
   "wtaCareerHighDate": "2023-11-13"
  },
- "wash-w-p8": {
-  "classYear": "Fifth Year",
-  "hometown": "Kirkland, Wash.",
-  "nationality": "USA",
+ "wash-w-p2": {
+  "classYear": "1st",
+  "hometown": "Prague, Czech Republic",
+  "nationality": "Czech Republic",
+  "former": false
+ },
+ "wash-w-p3": {
+  "classYear": "3rd",
+  "hometown": "Uzwil, Switzerland",
+  "nationality": "Switzerland",
+  "former": false,
+  "wtaCareerHigh": 736,
+  "wtaCareerHighDate": "2024-10-14"
+ },
+ "wash-w-p4": {
+  "classYear": "2nd",
+  "hometown": "Aiud, Romania",
+  "nationality": "Romania",
+  "former": false
+ },
+ "wash-w-p5": {
+  "classYear": "3rd",
+  "hometown": "Riga, Latvia",
+  "nationality": "Latvia",
+  "former": false
+ },
+ "wash-w-p6": {
+  "classYear": "2nd",
+  "hometown": "Calgary, Canada",
+  "nationality": "Canada",
   "former": false
  },
  "wash-w-p7": {
@@ -13512,10 +13531,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Egypt",
   "former": false
  },
- "wash-w-fp107": {
-  "classYear": "4th",
-  "hometown": "Itzehoe, Germany",
-  "nationality": "Germany",
+ "wash-w-p8": {
+  "classYear": "Fifth Year",
+  "hometown": "Kirkland, Wash.",
+  "nationality": "USA",
   "former": false
  },
  "wash-w-p9": {
@@ -13526,30 +13545,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1360,
   "wtaCareerHighDate": "2024-10-14"
  },
- "wash-w-p3": {
-  "classYear": "3rd",
-  "hometown": "Uzwil, Switzerland",
-  "nationality": "Switzerland",
-  "former": false,
-  "wtaCareerHigh": 736,
-  "wtaCareerHighDate": "2024-10-14"
- },
- "wash-w-p5": {
-  "classYear": "3rd",
-  "hometown": "Riga, Latvia",
-  "nationality": "Latvia",
-  "former": false
- },
- "wash-w-p4": {
-  "classYear": "2nd",
-  "hometown": "Aiud, Romania",
-  "nationality": "Romania",
-  "former": false
- },
- "wash-w-p2": {
-  "classYear": "1st",
-  "hometown": "Prague, Czech Republic",
-  "nationality": "Czech Republic",
+ "wash-w-p10": {
+  "classYear": "4th",
+  "hometown": "Itzehoe, Germany",
+  "nationality": "Germany",
   "former": false
  },
  "wash-w-fp105": {
@@ -13558,7 +13557,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "wash-w-fp106": {
   "former": true
  },
- "wash-w-p10": {
+ "wash-w-fp107": {
   "former": true
  },
  "wash-w-h11": {
@@ -13708,10 +13707,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "wich-w-h9": {
   "former": true
  },
- "wisc-m-p3": {
-  "classYear": "Senior",
-  "hometown": "Edina, Minn.",
-  "nationality": "USA",
+ "wisc-m-p1": {
+  "classYear": "Junior",
+  "hometown": "Geneva, Switzerland",
+  "nationality": "Switzerland",
   "former": false
  },
  "wisc-m-p2": {
@@ -13720,13 +13719,33 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "wisc-m-p7": {
+ "wisc-m-p3": {
   "classYear": "Senior",
-  "hometown": "Stockholm, Sweden",
-  "nationality": "Sweden",
+  "hometown": "Edina, Minn.",
+  "nationality": "USA",
+  "former": false
+ },
+ "wisc-m-p4": {
+  "classYear": "Junior",
+  "hometown": "Grünwald, Germany",
+  "nationality": "Germany",
   "former": false,
-  "atpCareerHigh": 1263,
-  "atpCareerHighDate": "2022-08-15"
+  "atpCareerHigh": 1991,
+  "atpCareerHighDate": "2026-08-24"
+ },
+ "wisc-m-p5": {
+  "classYear": "Junior",
+  "hometown": "Novi, Michigan",
+  "nationality": "USA",
+  "former": false
+ },
+ "wisc-m-p6": {
+  "classYear": "Junior",
+  "hometown": "Budapest, Hungary",
+  "nationality": "Hungary",
+  "former": false,
+  "atpCareerHigh": 1591,
+  "atpCareerHighDate": "2024-06-24"
  },
  "wisc-m-p8": {
   "classYear": "Senior",
@@ -13740,63 +13759,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Czech Republic",
   "former": false
  },
- "wisc-m-p6": {
-  "classYear": "Junior",
-  "hometown": "Budapest, Hungary",
-  "nationality": "Hungary",
-  "former": false,
-  "atpCareerHigh": 1591,
-  "atpCareerHighDate": "2024-06-24"
- },
- "wisc-m-p1": {
-  "classYear": "Junior",
-  "hometown": "Geneva, Switzerland",
-  "nationality": "Switzerland",
-  "former": false
- },
- "wisc-m-p5": {
-  "classYear": "Junior",
-  "hometown": "Novi, Michigan",
-  "nationality": "USA",
-  "former": false
- },
- "wisc-m-p4": {
-  "classYear": "Junior",
-  "hometown": "Grünwald, Germany",
-  "nationality": "Germany",
-  "former": false,
-  "atpCareerHigh": 1991,
-  "atpCareerHighDate": "2026-08-24"
+ "wisc-m-p7": {
+  "former": true,
+  "atpCareerHigh": 1263,
+  "atpCareerHighDate": "2022-08-15"
  },
  "wisc-m-h3": {
   "former": true
  },
  "wisc-m-h4": {
   "former": true
- },
- "wisc-w-p5": {
-  "classYear": "Junior",
-  "hometown": "Sugar Land, TX",
-  "nationality": "USA",
-  "former": false
- },
- "wisc-w-fp110": {
-  "classYear": "Senior",
-  "hometown": "Broomfield, CO",
-  "nationality": "USA",
-  "former": false
- },
- "wisc-w-p6": {
-  "classYear": "Senior",
-  "hometown": "Camden, TN",
-  "nationality": "USA",
-  "former": false
- },
- "wisc-w-p9": {
-  "classYear": "Sophomore",
-  "hometown": "Franklin, WI",
-  "nationality": "USA",
-  "former": false
  },
  "wisc-w-p2": {
   "classYear": "Junior",
@@ -13812,6 +13784,24 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 136,
   "wtaCareerHighDate": "2009-08-24"
  },
+ "wisc-w-p4": {
+  "classYear": "Senior",
+  "hometown": "Broomfield, CO",
+  "nationality": "USA",
+  "former": false
+ },
+ "wisc-w-p5": {
+  "classYear": "Junior",
+  "hometown": "Sugar Land, TX",
+  "nationality": "USA",
+  "former": false
+ },
+ "wisc-w-p6": {
+  "classYear": "Senior",
+  "hometown": "Camden, TN",
+  "nationality": "USA",
+  "former": false
+ },
  "wisc-w-p8": {
   "classYear": "Sophomore",
   "hometown": "Konice, Czechia",
@@ -13820,10 +13810,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1503,
   "wtaCareerHighDate": "2026-09-14"
  },
- "wisc-w-p1": {
+ "wisc-w-p9": {
+  "classYear": "Sophomore",
+  "hometown": "Franklin, WI",
+  "nationality": "USA",
+  "former": false
+ },
+ "wisc-w-fp110": {
   "former": true
  },
- "wisc-w-p4": {
+ "wisc-w-p1": {
   "former": true
  },
  "wisc-w-p7": {
@@ -13866,7 +13862,6 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  },
  "wsu-w-p1": {
   "former": true,
-  "classYear": "Senior",
   "wtaCareerHigh": 1327,
   "wtaCareerHighDate": "2026-07-13"
  },
@@ -13897,10 +13892,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "USA",
   "former": false
  },
- "wvu-w-p4": {
-  "classYear": "Junior",
-  "hometown": "Seville, Spain",
-  "nationality": "Spain",
+ "wvu-w-p2": {
+  "classYear": "Sophomore",
+  "hometown": "Cairo, Egypt",
+  "nationality": "Egypt",
   "former": false
  },
  "wvu-w-p3": {
@@ -13909,10 +13904,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "nationality": "Italy",
   "former": false
  },
- "wvu-w-fp442": {
-  "classYear": "Sophomore",
-  "hometown": "Cairo, Egypt",
-  "nationality": "Egypt",
+ "wvu-w-p4": {
+  "classYear": "Junior",
+  "hometown": "Seville, Spain",
+  "nationality": "Spain",
   "former": false
  },
  "wvu-w-fp243": {
@@ -13927,7 +13922,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  "wvu-w-fp424": {
   "former": true
  },
- "wvu-w-p2": {
+ "wvu-w-fp442": {
   "former": true
  },
  "wvu-w-h2": {
@@ -14222,8 +14217,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHighDate": "2026-07-13"
  },
  "uk-m-n4": {
-  "atpCareerHigh": 1034,
-  "atpCareerHighDate": "2026-11-02"
+  "atpCareerHigh": 843,
+  "atpCareerHighDate": "2026-11-23"
  },
  "prin-m-n2": {
   "atpCareerHigh": 916,
@@ -14270,8 +14265,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHighDate": "2026-02-02"
  },
  "tenn-m-n4": {
-  "atpCareerHigh": 1404,
-  "atpCareerHighDate": "2026-08-24"
+  "atpCareerHigh": 1396,
+  "atpCareerHighDate": "2026-11-23"
  },
  "aub-m-n1": {
   "atpCareerHigh": 1489,
@@ -14306,16 +14301,16 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHighDate": "2026-08-24"
  },
  "ucla-m-n4": {
-  "atpCareerHigh": 1689,
-  "atpCareerHighDate": "2026-10-05"
+  "atpCareerHigh": 1688,
+  "atpCareerHighDate": "2026-11-23"
  },
  "msst-m-n3": {
   "atpCareerHigh": 952,
   "atpCareerHighDate": "2025-07-21"
  },
  "gt-m-n2": {
-  "atpCareerHigh": 1981,
-  "atpCareerHighDate": "2026-07-13"
+  "atpCareerHigh": 1930,
+  "atpCareerHighDate": "2026-11-23"
  },
  "msst-m-n5": {
   "atpCareerHigh": 1909,
@@ -14374,8 +14369,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHighDate": "2026-07-20"
  },
  "fla-w-n2": {
-  "wtaCareerHigh": 665,
-  "wtaCareerHighDate": "2026-09-21"
+  "wtaCareerHigh": 660,
+  "wtaCareerHighDate": "2026-11-23"
  },
  "tamu-w-n2": {
   "wtaCareerHigh": 405,
@@ -14494,8 +14489,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHighDate": "2026-04-20"
  },
  "ou-m-n1": {
-  "atpCareerHigh": 628,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 603,
+  "atpCareerHighDate": "2026-11-23"
  },
  "ncst-m-n1": {
   "atpCareerHigh": 308,
@@ -14606,8 +14601,8 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "atpCareerHighDate": "2026-10-19"
  },
  "uk-m-n6": {
-  "atpCareerHigh": 1409,
-  "atpCareerHighDate": "2026-11-16"
+  "atpCareerHigh": 1401,
+  "atpCareerHighDate": "2026-11-23"
  },
  "uga-m-n2": {
   "atpCareerHigh": 1592,
@@ -14641,6 +14636,10 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
   "wtaCareerHigh": 1176,
   "wtaCareerHighDate": "2026-11-02"
  },
+ "okst-w-n1": {
+  "wtaCareerHigh": 450,
+  "wtaCareerHighDate": "2026-11-23"
+ },
  "gt-w-n2": {
   "wtaCareerHigh": 966,
   "wtaCareerHighDate": null
@@ -14655,7 +14654,7 @@ export const refresh2627Updates = globalThis.__BAGEL_REMOTE__?.["roster2627"]?.r
  },
  "sc-m-n1": {
   "atpCareerHigh": 891,
-  "atpCareerHighDate": "2026-11-24"
+  "atpCareerHighDate": "2026-12-01"
  },
  "scu-w-n4": {
   "wtaCareerHigh": 1058,
