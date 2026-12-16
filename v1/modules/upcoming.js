@@ -2,7 +2,218 @@
 // "Coming up": SEC players with a SCHEDULED pro match today or tomorrow, from
 // the LIVE fixtures endpoint (the only forward-looking source, ~1 day out, ITF
 // included). Opponent + event, no result yet. Re-run the script to refresh.
-export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [];
+export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
+ {
+  "playerId": "ucla-w-p1",
+  "name": "Bianca Fernandez",
+  "teamId": "ucla-w",
+  "gender": "women",
+  "opponent": "Yuliana Lizarazo",
+  "event": "W35 Lima",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "neb-m-h6",
+  "name": "Calvin Mueller",
+  "teamId": "neb-m",
+  "gender": "men",
+  "opponent": "Duckhee Lee",
+  "event": "M15 Singapore",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "ncst-m-fp116",
+  "name": "Darius Florin Pop",
+  "teamId": "ncst-m",
+  "gender": "men",
+  "opponent": "Matteo Mura",
+  "event": "M15 Antalya",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "rice-w-fp289",
+  "name": "Francesca Maguina Bunikowska",
+  "teamId": "rice-w",
+  "gender": "women",
+  "opponent": "Ava Rodriguez",
+  "event": "W35 Lima",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "ttu-m-h2",
+  "name": "Franco Ribero",
+  "teamId": "ttu-m",
+  "gender": "men",
+  "opponent": "Tomas Martinez",
+  "event": "Blumenau Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "tex-m-n1",
+  "name": "Gabriel Debru",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Matisse Bobichon",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "uk-m-p5",
+  "name": "Jack Loutit",
+  "teamId": "uk-m",
+  "gender": "men",
+  "opponent": "Kai Milburn",
+  "event": "M25 Tauranga",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "miss-m-p6",
+  "name": "Kai Milburn",
+  "teamId": "miss-m",
+  "gender": "men",
+  "opponent": "Jack Loutit",
+  "event": "M25 Tauranga",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "ill-m-fp217",
+  "name": "Kenta Miyoshi",
+  "teamId": "ill-m",
+  "gender": "men",
+  "opponent": "Stefano Travaglia",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "fla-m-p1",
+  "name": "Lorenzo Claverie",
+  "teamId": "fla-m",
+  "gender": "men",
+  "opponent": "Juan Pablo Ficovich",
+  "event": "La Paz 2 Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "sc-m-p1",
+  "name": "Lucas Andrade da Silva",
+  "teamId": "sc-m",
+  "gender": "men",
+  "opponent": "Luciano Emanuel Ambrogi",
+  "event": "La Paz 2 Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "ou-m-n4",
+  "name": "Luciano Emanuel Ambrogi",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Lucas Andrade Da Silva",
+  "event": "La Paz 2 Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "fla-p8",
+  "name": "Lucie Pawlak",
+  "teamId": "fla-w",
+  "gender": "women",
+  "opponent": "Emily Victoria Eigelsbach",
+  "event": "W15 Antalya",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "ou-m-p1",
+  "name": "Luis Alvarez",
+  "teamId": "ou-m",
+  "gender": "men",
+  "opponent": "Preston Brown",
+  "event": "La Paz 2 Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "stan-m-p5",
+  "name": "Nathan Barki",
+  "teamId": "stan-m",
+  "gender": "men",
+  "opponent": "Maximilian Marterer",
+  "event": "M15 Singapore",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "ucf-m-p7",
+  "name": "Nicolas Oliveira",
+  "teamId": "ucf-m",
+  "gender": "men",
+  "opponent": "Oriol Roca Batalla",
+  "event": "Blumenau Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "usc-m-h3",
+  "name": "Peter Makk",
+  "teamId": "usc-m",
+  "gender": "men",
+  "opponent": "Svyatoslav Gulin",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "fla-m-p9",
+  "name": "Roman Sancilio",
+  "teamId": "fla-m",
+  "gender": "men",
+  "opponent": "Gabriele Maria Noce",
+  "event": "M15 Antalya",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "isu-w-h3",
+  "name": "Thasaporn Naklo",
+  "teamId": "isu-w",
+  "gender": "women",
+  "opponent": "Sun Min Ha",
+  "event": "W15 Hua Hin",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "msu-m-h10",
+  "name": "Vuk Radjenovic",
+  "teamId": "msu-m",
+  "gender": "men",
+  "opponent": "Roberto Perez Socas",
+  "event": "M15 Antalya",
+  "date": "2026-12-16",
+  "day": "today"
+ },
+ {
+  "playerId": "utah-w-h2",
+  "name": "Yuhan Liu",
+  "teamId": "utah-w",
+  "gender": "women",
+  "opponent": "Elina Nepliy",
+  "event": "W15 Hua Hin",
+  "date": "2026-12-16",
+  "day": "today"
+ }
+];
 
 // §489: same exports as build-upcoming.mjs (the primary writer). The app
 // imports upcomingDoubles; this fallback (API-Tennis down, Dec 2026) wrote
@@ -10,7 +221,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-15","2026-12-16"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-16","2026-12-17"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
