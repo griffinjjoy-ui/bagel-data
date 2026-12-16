@@ -43,6 +43,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "BC677C51-D871-41D8-B188-C118F8A9B52A",
+  "date": "2027-01-09",
+  "dateTime": "2027-01-09T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ore-m",
+   "name": "University Of Oregon",
+   "side": 2
+  }
+ },
+ {
+  "id": "719B8B9A-EDA5-4E22-8627-8E243AE32C53",
+  "date": "2027-01-09",
+  "dateTime": "2027-01-09T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "neb-w",
+   "name": "University Of Nebraska",
+   "side": 2
+  }
+ },
+ {
   "id": "EEA2C37C-4F2A-483C-AC86-C4B8F3FB7B68",
   "date": "2027-01-09",
   "dateTime": "2027-01-09T20:00:00.000Z",
@@ -58,6 +96,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "UNC Asheville",
+   "side": 2
+  }
+ },
+ {
+  "id": "D96076B0-F7D7-4E00-BCF0-C28E82EBDAAC",
+  "date": "2027-01-09",
+  "dateTime": "2027-01-09T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "neb-w",
+   "name": "University Of Nebraska",
+   "side": 2
+  }
+ },
+ {
+  "id": "FAEA234E-A2FB-44E8-9D01-25EEA174E043",
+  "date": "2027-01-09",
+  "dateTime": "2027-01-09T23:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ore-m",
+   "name": "University Of Oregon",
    "side": 2
   }
  },
@@ -96,6 +172,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wash-m",
    "name": "University Of Washington",
+   "side": 2
+  }
+ },
+ {
+  "id": "DC050222-E3C2-44CD-A6B2-58DEAF9C8F2A",
+  "date": "2027-01-10",
+  "dateTime": "2027-01-10T15:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ore-m",
+   "name": "University Of Oregon",
    "side": 2
   }
  },
@@ -271,6 +366,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "8FC3A1C3-46BD-438C-85F1-F3A1B54CFA19",
+  "date": "2027-01-14",
+  "dateTime": "2027-01-14T17:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "University Of Nevada",
+   "side": 2
+  }
+ },
+ {
   "id": "273E3C30-F01A-4E01-B050-2988871BB830",
   "date": "2027-01-14",
   "dateTime": "2027-01-14T20:00:00.000Z",
@@ -286,6 +400,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Northern Kentucky Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "AE396838-A16F-48FE-8FFB-F8DA203C853B",
+  "date": "2027-01-14",
+  "dateTime": "2027-01-14T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uci-m",
+   "name": "Univ. Of California, Irvine",
    "side": 2
   }
  },
@@ -404,6 +537,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "3F4ABCF9-45C1-4D74-8053-2BFE22BE0BDA",
+  "date": "2027-01-15",
+  "dateTime": "2027-01-15T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Univ. Of North Florida",
+   "side": 2
+  }
+ },
+ {
   "id": "702B8D63-3821-4C0D-BA99-6159F8A76FD7",
   "date": "2027-01-15",
   "dateTime": "2027-01-15T18:30:00.000Z",
@@ -461,6 +613,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "9DD97BE6-6433-4D96-A8F4-19DA0CE04A14",
+  "date": "2027-01-15",
+  "dateTime": "2027-01-15T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Alabama A&M University",
+   "side": 2
+  }
+ },
+ {
   "id": "570A9D28-3562-416B-8DC5-E7896DDD3B96",
   "date": "2027-01-15",
   "dateTime": "2027-01-15T21:30:00.000Z",
@@ -495,6 +666,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ariz-w",
    "name": "University Of Arizona",
+   "side": 2
+  }
+ },
+ {
+  "id": "2308CC87-504D-465F-AE51-751106045FC1",
+  "date": "2027-01-15",
+  "dateTime": "2027-01-15T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uva-m",
+   "name": "University Of Virginia",
    "side": 2
   }
  },
@@ -708,6 +898,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "9F900963-83F3-487A-A581-A8CEE2B3C1F5",
+  "date": "2027-01-16",
+  "dateTime": "2027-01-16T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Florida International University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "miami-w",
+   "name": "University Of Miami",
+   "side": 2
+  }
+ },
+ {
+  "id": "57396210-A544-4507-A65B-0005A446AE4D",
+  "date": "2027-01-16",
+  "dateTime": "2027-01-16T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "University Of Nevada",
+   "side": 2
+  }
+ },
+ {
   "id": "2FA8D514-FCD3-4699-8E49-E17C58F97368",
   "date": "2027-01-16",
   "dateTime": "2027-01-16T17:00:00.000Z",
@@ -780,6 +1008,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "uga-m",
    "name": "University Of Georgia",
+   "side": 2
+  }
+ },
+ {
+  "id": "874E57F2-D839-4C74-AF57-5E92913D8FE5",
+  "date": "2027-01-16",
+  "dateTime": "2027-01-16T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Georgia State University",
    "side": 2
   }
  },
@@ -1373,6 +1620,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "C8931981-ED3A-40F2-AB3B-E444DC588C9C",
+  "date": "2027-01-17",
+  "dateTime": "2027-01-17T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "University Of Nevada",
+   "side": 2
+  }
+ },
+ {
   "id": "DD99A9D2-0AE1-4C9C-95A3-1ED655D02FF6",
   "date": "2027-01-17",
   "dateTime": "2027-01-17T20:00:00.000Z",
@@ -1411,6 +1677,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "0CE2C6AF-19E1-4753-A3E1-7B6C3A3A0FC5",
+  "date": "2027-01-17",
+  "dateTime": "2027-01-17T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usd-m",
+   "name": "University Of San Diego",
+   "side": 2
+  }
+ },
+ {
   "id": "2A2B1CF6-5CC3-4EB5-8DDF-0129CD9E39D1",
   "date": "2027-01-17",
   "dateTime": "2027-01-17T20:30:00.000Z",
@@ -1426,6 +1711,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Univ. Of Texas, Rio Grande Valley",
+   "side": 2
+  }
+ },
+ {
+  "id": "6D799849-7A78-4882-9F8B-9AFE2613332E",
+  "date": "2027-01-17",
+  "dateTime": "2027-01-17T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Univ. Of West Florida",
    "side": 2
   }
  },
@@ -1772,6 +2076,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "714BB2C0-7BEF-4C1F-8698-774BC72F2C85",
+  "date": "2027-01-18",
+  "dateTime": "2027-01-18T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Creighton University",
+   "side": 2
+  }
+ },
+ {
   "id": "A0B60F17-6574-47A0-8FF8-D0E7B6587860",
   "date": "2027-01-18",
   "dateTime": "2027-01-18T21:00:00.000Z",
@@ -1882,6 +2205,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "cal-w",
    "name": "Univ. Of California, Berkeley",
+   "side": 2
+  }
+ },
+ {
+  "id": "256F02EC-A34B-4408-9294-F4AB3B6B9F51",
+  "date": "2027-01-20",
+  "dateTime": "2027-01-20T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Sacramento State University",
    "side": 2
   }
  },
@@ -2437,6 +2779,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "1A23AB5C-42CD-4373-84BE-BBD65FA08C0C",
+  "date": "2027-01-22",
+  "dateTime": "2027-01-22T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ark-w",
+   "name": "Univ. Of Arkansas, Fayetteville",
+   "side": 2
+  }
+ },
+ {
   "id": "9C30F6E3-C886-47EF-B0B6-DE46E6526933",
   "date": "2027-01-22",
   "dateTime": "2027-01-22T22:00:00.000Z",
@@ -2737,25 +3098,6 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "mem-w",
    "name": "University Of Memphis",
-   "side": 2
-  }
- },
- {
-  "id": "5DA3DB91-32D4-419F-9985-498EFA996111",
-  "date": "2027-01-23",
-  "dateTime": "2027-01-23T16:00:00.000Z",
-  "gender": "men",
-  "isConferenceMatch": false,
-  "home": 1,
-  "neutral": false,
-  "t1": {
-   "teamId": "tcu-m",
-   "name": "Texas Christian University",
-   "side": 1
-  },
-  "t2": {
-   "teamId": "wich-m",
-   "name": "Wichita State University",
    "side": 2
   }
  },
@@ -3064,6 +3406,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "7A0F4617-F9BC-4FC6-9A4B-84E7B50E626C",
+  "date": "2027-01-23",
+  "dateTime": "2027-01-23T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "scu-w",
+   "name": "Santa Clara University",
+   "side": 2
+  }
+ },
+ {
   "id": "4257C28E-0C50-4C84-94C9-CE8618E8F96B",
   "date": "2027-01-23",
   "dateTime": "2027-01-23T20:00:00.000Z",
@@ -3098,6 +3459,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "umd-w",
    "name": "University Of Maryland/College Park",
+   "side": 2
+  }
+ },
+ {
+  "id": "5DA3DB91-32D4-419F-9985-498EFA996111",
+  "date": "2027-01-23",
+  "dateTime": "2027-01-23T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "wich-m",
+   "name": "Wichita State University",
    "side": 2
   }
  },
@@ -3406,6 +3786,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "5E6E78D8-2A96-49E4-91EB-0F8E78E22E00",
+  "date": "2027-01-23",
+  "dateTime": "2027-01-23T23:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Western Carolina University",
+   "side": 2
+  }
+ },
+ {
   "id": "3DE4BCAA-BE4A-4390-8836-3C4F395C26DC",
   "date": "2027-01-24",
   "dateTime": "2027-01-24T00:00:00.000Z",
@@ -3554,6 +3953,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ucr-m",
    "name": "University Of California, Riverside",
+   "side": 2
+  }
+ },
+ {
+  "id": "D76117FD-4676-409C-A403-474CF72A793D",
+  "date": "2027-01-24",
+  "dateTime": "2027-01-24T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "nw-w",
+   "name": "Northwestern University",
    "side": 2
   }
  },
@@ -3767,6 +4185,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "58E88D9B-00E4-40E2-97D7-5A9FD677A90A",
+  "date": "2027-01-27",
+  "dateTime": "2027-01-27T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "lbsu-w",
+   "name": "Long Beach State Univ.",
+   "side": 2
+  }
+ },
+ {
   "id": "63E53045-D41B-43C9-98D8-40D7B2331E99",
   "date": "2027-01-28",
   "dateTime": "2027-01-28T00:00:00.000Z",
@@ -3938,6 +4375,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "3DDBF826-D9ED-4143-822F-45C80ACA0041",
+  "date": "2027-01-29",
+  "dateTime": "2027-01-29T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Florida International University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "unt-w",
+   "name": "Univ. Of North Texas",
+   "side": 2
+  }
+ },
+ {
+  "id": "6287EF13-90FC-4838-A15E-FF267111C10E",
+  "date": "2027-01-29",
+  "dateTime": "2027-01-29T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usd-w",
+   "name": "University Of San Diego",
+   "side": 2
+  }
+ },
+ {
   "id": "897719FE-2284-480C-85A0-ABE7FAF20BB7",
   "date": "2027-01-29",
   "dateTime": "2027-01-29T18:00:00.000Z",
@@ -4010,6 +4485,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "msst-m",
    "name": "Mississippi State Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "36895B66-413C-45E5-A393-6E858FE9A34E",
+  "date": "2027-01-29",
+  "dateTime": "2027-01-29T19:30:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "stan-w",
+   "name": "Stanford University",
    "side": 2
   }
  },
@@ -4238,6 +4732,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Univ. Of Texas, Rio Grande Valley",
+   "side": 2
+  }
+ },
+ {
+  "id": "4236FD87-64D4-41F6-A65E-B601D01A700B",
+  "date": "2027-01-29",
+  "dateTime": "2027-01-29T23:30:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "stan-m",
+   "name": "Stanford University",
    "side": 2
   }
  },
@@ -4850,6 +5363,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "B5913CC9-A5D4-4476-A15F-193BCD6FF324",
+  "date": "2027-01-30",
+  "dateTime": "2027-01-30T20:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "cal-w",
+   "name": "Univ. Of California, Berkeley",
+   "side": 2
+  }
+ },
+ {
   "id": "DFFE724C-1DBE-43FA-91E4-BC11F0A65147",
   "date": "2027-01-30",
   "dateTime": "2027-01-30T20:30:00.000Z",
@@ -5230,6 +5762,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "10A13B63-881E-4DD3-BDD5-27C5847A16EC",
+  "date": "2027-01-31",
+  "dateTime": "2027-01-31T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Univ. Of Tennessee, Chattanooga",
+   "side": 2
+  }
+ },
+ {
   "id": "EA5271F8-2BA7-46D2-9836-E9AE925E8372",
   "date": "2027-01-31",
   "dateTime": "2027-01-31T18:00:00.000Z",
@@ -5363,6 +5914,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "79628758-A812-4BF9-A8D2-6EAD3E98F47D",
+  "date": "2027-01-31",
+  "dateTime": "2027-01-31T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Georgia State University",
+   "side": 2
+  }
+ },
+ {
   "id": "221B4EFF-9883-48AB-A09C-57431C6042A8",
   "date": "2027-01-31",
   "dateTime": "2027-01-31T20:00:00.000Z",
@@ -5378,6 +5948,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Belmont University",
+   "side": 2
+  }
+ },
+ {
+  "id": "C6D7B056-7361-4360-B39C-877E546F403D",
+  "date": "2027-01-31",
+  "dateTime": "2027-01-31T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "cal-m",
+   "name": "Univ. Of California, Berkeley",
    "side": 2
   }
  },
@@ -6047,25 +6636,6 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
-  "id": "53D60B7C-DAB7-4E87-A37B-1C4083DAA4C9",
-  "date": "2027-02-06",
-  "dateTime": "2027-02-06T05:00:00.000Z",
-  "gender": "women",
-  "isConferenceMatch": false,
-  "home": 2,
-  "neutral": false,
-  "t1": {
-   "teamId": "sc-w",
-   "name": "University Of South Carolina",
-   "side": 1
-  },
-  "t2": {
-   "teamId": "gt-w",
-   "name": "Georgia Tech",
-   "side": 2
-  }
- },
- {
   "id": "C2129F9F-BCEC-4499-9B76-43511D3E6591",
   "date": "2027-02-06",
   "dateTime": "2027-02-06T06:00:00.000Z",
@@ -6100,6 +6670,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ucsb-w",
    "name": "University Of California, Santa Barbara",
+   "side": 2
+  }
+ },
+ {
+  "id": "34415210-C42F-441C-A030-71F14079A67F",
+  "date": "2027-02-06",
+  "dateTime": "2027-02-06T06:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usc-m",
+   "name": "University Of Southern California",
    "side": 2
   }
  },
@@ -6275,6 +6864,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "53D60B7C-DAB7-4E87-A37B-1C4083DAA4C9",
+  "date": "2027-02-06",
+  "dateTime": "2027-02-06T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "sc-w",
+   "name": "University Of South Carolina",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 2
+  }
+ },
+ {
+  "id": "5C0C647A-0E33-4ADA-A26F-9CB1E8CC5999",
+  "date": "2027-02-06",
+  "dateTime": "2027-02-06T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Lamar University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "utsa-w",
+   "name": "Univ. Of Texas, San Antonio",
+   "side": 2
+  }
+ },
+ {
   "id": "65A4DD70-C5A6-49BF-8C90-9F2164BC0828",
   "date": "2027-02-06",
   "dateTime": "2027-02-06T18:00:00.000Z",
@@ -6328,6 +6955,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "University Of Denver",
+   "side": 2
+  }
+ },
+ {
+  "id": "55D8B0F4-C0EA-4A82-9A04-E66D76327EE4",
+  "date": "2027-02-06",
+  "dateTime": "2027-02-06T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "University Of Redlands",
    "side": 2
   }
  },
@@ -6480,6 +7126,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "temple-m",
    "name": "Temple University",
+   "side": 2
+  }
+ },
+ {
+  "id": "4108789C-04B8-470C-A2A2-7EFC6FF4E436",
+  "date": "2027-02-07",
+  "dateTime": "2027-02-07T01:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ore-w",
+   "name": "University Of Oregon",
    "side": 2
   }
  },
@@ -6807,6 +7472,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "362D3D7E-9C2C-4FC4-8E8E-BCFF1DEE4D84",
+  "date": "2027-02-07",
+  "dateTime": "2027-02-07T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "pepp-m",
+   "name": "Pepperdine University",
+   "side": 2
+  }
+ },
+ {
   "id": "2CDFC66D-B2B2-4BDE-AA97-A5FF02DD583C",
   "date": "2027-02-07",
   "dateTime": "2027-02-07T22:00:00.000Z",
@@ -6898,6 +7582,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wich-w",
    "name": "Wichita State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "F38C0B82-1422-4A62-88A4-3726D8FD48BA",
+  "date": "2027-02-09",
+  "dateTime": "2027-02-09T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
    "side": 2
   }
  },
@@ -7126,6 +7829,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "csuf-w",
    "name": "California State University, Fullerton",
+   "side": 2
+  }
+ },
+ {
+  "id": "87E8C444-7029-4B3B-9C03-8BBF77601AE5",
+  "date": "2027-02-12",
+  "dateTime": "2027-02-12T20:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Western Kentucky University",
    "side": 2
   }
  },
@@ -7373,6 +8095,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "psu-m",
    "name": "Penn State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "15E847D8-22C4-4845-AE48-7C237AA3A00B",
+  "date": "2027-02-13",
+  "dateTime": "2027-02-13T14:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": null,
+  "neutral": true,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Lipscomb University",
    "side": 2
   }
  },
@@ -7662,6 +8403,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "EA883A7F-5207-4B7A-B338-DF27CB7B5B9C",
+  "date": "2027-02-13",
+  "dateTime": "2027-02-13T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": null,
+  "neutral": true,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Abilene Christian University",
+   "side": 2
+  }
+ },
+ {
   "id": "299B20A3-93B1-4F67-92A7-5C3945725666",
   "date": "2027-02-13",
   "dateTime": "2027-02-13T23:00:00.000Z",
@@ -7928,6 +8688,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "54ED3909-02B9-437B-8DEF-A5CBD6043F6B",
+  "date": "2027-02-14",
+  "dateTime": "2027-02-14T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "fsu-w",
+   "name": "Florida State University",
+   "side": 2
+  }
+ },
+ {
   "id": "0EE04DC0-38B2-418C-A23C-A4ABB3FD8A64",
   "date": "2027-02-14",
   "dateTime": "2027-02-14T18:30:00.000Z",
@@ -8000,6 +8779,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "pepp-w",
    "name": "Pepperdine University",
+   "side": 2
+  }
+ },
+ {
+  "id": "0532CBE5-B3DB-405D-B812-46199DEBCEF2",
+  "date": "2027-02-14",
+  "dateTime": "2027-02-14T20:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "asu-w",
+   "name": "Arizona State University",
    "side": 2
   }
  },
@@ -8080,6 +8878,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "0BEEA14E-A2EC-4CEB-B53D-DAB3145B6E24",
+  "date": "2027-02-16",
+  "dateTime": "2027-02-16T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "lmu-m",
+   "name": "Loyola Marymount University",
+   "side": 2
+  }
+ },
+ {
   "id": "F59C996D-76DE-4BF9-A70E-19E431716A8F",
   "date": "2027-02-17",
   "dateTime": "2027-02-17T19:00:00.000Z",
@@ -8114,6 +8931,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "uva-w",
    "name": "University Of Virginia",
+   "side": 2
+  }
+ },
+ {
+  "id": "3A2A4320-E169-405E-9B28-0F95377593CD",
+  "date": "2027-02-17",
+  "dateTime": "2027-02-17T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "pepp-m",
+   "name": "Pepperdine University",
    "side": 2
   }
  },
@@ -8190,6 +9026,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "isu-w",
    "name": "Iowa State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "F7ED4FBB-FDF3-497F-8FB5-03D08BD0A7ED",
+  "date": "2027-02-19",
+  "dateTime": "2027-02-19T05:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Northern Arizona University",
    "side": 2
   }
  },
@@ -8593,6 +9448,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "65C17EA8-EAB3-4728-9781-8A8CBAB7594F",
+  "date": "2027-02-20",
+  "dateTime": "2027-02-20T08:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": null,
+  "neutral": true,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "University Of New Mexico",
+   "side": 2
+  }
+ },
+ {
   "id": "C95C5726-C050-4789-92E3-755ACD0A379F",
   "date": "2027-02-20",
   "dateTime": "2027-02-20T15:00:00.000Z",
@@ -8707,6 +9581,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "3EEAEA99-7F21-44B1-B374-C1EE8C03136D",
+  "date": "2027-02-20",
+  "dateTime": "2027-02-20T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uva-w",
+   "name": "University Of Virginia",
+   "side": 2
+  }
+ },
+ {
   "id": "681F5EB1-B2D3-4F44-823B-99553E652E1B",
   "date": "2027-02-20",
   "dateTime": "2027-02-20T18:00:00.000Z",
@@ -8798,6 +9691,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "smc-w",
    "name": "Saint Mary's College/CA",
+   "side": 2
+  }
+ },
+ {
+  "id": "7618A17F-7F18-4F7C-B305-F1F10BE9407E",
+  "date": "2027-02-20",
+  "dateTime": "2027-02-20T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usc-m",
+   "name": "University Of Southern California",
    "side": 2
   }
  },
@@ -9163,6 +10075,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "8FB274E8-19CF-477C-9D6C-A779798DBBAD",
+  "date": "2027-02-21",
+  "dateTime": "2027-02-21T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Northern Arizona University",
+   "side": 2
+  }
+ },
+ {
   "id": "E8D6BEE0-2C2B-4A48-A33D-E74469E07AB6",
   "date": "2027-02-21",
   "dateTime": "2027-02-21T20:00:00.000Z",
@@ -9239,16 +10170,35 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
-  "id": "16235D68-74FB-4FAF-B234-8E4401F5CE7F",
+  "id": "53CDC3FC-265A-4CA4-9F35-F0FC268BB2F7",
   "date": "2027-02-22",
-  "dateTime": "2027-02-22T05:00:00.000Z",
+  "dateTime": "2027-02-22T08:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Grand Canyon University",
+   "side": 2
+  }
+ },
+ {
+  "id": "DF724942-4354-4570-B429-939DEFC92615",
+  "date": "2027-02-22",
+  "dateTime": "2027-02-22T15:00:00.000Z",
   "gender": "women",
   "isConferenceMatch": false,
   "home": 2,
   "neutral": false,
   "t1": {
-   "teamId": null,
-   "name": "Mercer University",
+   "teamId": "aub-w",
+   "name": "Auburn University",
    "side": 1
   },
   "t2": {
@@ -9258,21 +10208,21 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
-  "id": "CF3DE3AC-1A5E-41F2-81D2-D01A394AF983",
+  "id": "94293482-D728-4358-8C6E-9B627779A5F3",
   "date": "2027-02-22",
-  "dateTime": "2027-02-22T05:00:00.000Z",
+  "dateTime": "2027-02-22T17:00:00.000Z",
   "gender": "women",
   "isConferenceMatch": false,
-  "home": null,
-  "neutral": true,
+  "home": 2,
+  "neutral": false,
   "t1": {
-   "teamId": null,
-   "name": "Mercer University",
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
    "side": 1
   },
   "t2": {
-   "teamId": "aub-w",
-   "name": "Auburn University",
+   "teamId": null,
+   "name": "Ottawa University, AZ",
    "side": 2
   }
  },
@@ -9296,6 +10246,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "CF3DE3AC-1A5E-41F2-81D2-D01A394AF983",
+  "date": "2027-02-22",
+  "dateTime": "2027-02-22T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": null,
+  "neutral": true,
+  "t1": {
+   "teamId": null,
+   "name": "Mercer University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 2
+  }
+ },
+ {
+  "id": "16235D68-74FB-4FAF-B234-8E4401F5CE7F",
+  "date": "2027-02-22",
+  "dateTime": "2027-02-22T20:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Mercer University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 2
+  }
+ },
+ {
   "id": "C097E7FE-B99B-40DD-93B0-48B4E076CEEF",
   "date": "2027-02-22",
   "dateTime": "2027-02-22T22:00:00.000Z",
@@ -9311,6 +10299,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "San Diego State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "663EE749-BBFC-4CA9-BAC1-FAD96F691319",
+  "date": "2027-02-22",
+  "dateTime": "2027-02-22T23:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Ottawa University, AZ",
    "side": 2
   }
  },
@@ -9771,6 +10778,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "CE75C8B6-EDEA-4394-8325-91DC96725E9E",
+  "date": "2027-02-26",
+  "dateTime": "2027-02-26T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "stan-w",
+   "name": "Stanford University",
+   "side": 2
+  }
+ },
+ {
   "id": "8BEF6772-F304-4032-BEDB-587F786B45A4",
   "date": "2027-02-26",
   "dateTime": "2027-02-26T21:30:00.000Z",
@@ -9904,6 +10930,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "FD8F0E08-2246-498D-BB20-F1499342D656",
+  "date": "2027-02-27",
+  "dateTime": "2027-02-27T06:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Abilene Christian University",
+   "side": 2
+  }
+ },
+ {
   "id": "2847798C-E6D2-4040-8293-4AB60926981C",
   "date": "2027-02-27",
   "dateTime": "2027-02-27T16:00:00.000Z",
@@ -9957,6 +11002,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "dart-m",
    "name": "Dartmouth College",
+   "side": 2
+  }
+ },
+ {
+  "id": "B914892C-6353-4A7F-BFFC-3B75A47F6D9B",
+  "date": "2027-02-27",
+  "dateTime": "2027-02-27T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "fla-w",
+   "name": "University Of Florida",
    "side": 2
   }
  },
@@ -10109,6 +11173,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wvu-w",
    "name": "West Virginia University",
+   "side": 2
+  }
+ },
+ {
+  "id": "62040CA5-1A19-4121-B37B-A569F8EE1A82",
+  "date": "2027-02-27",
+  "dateTime": "2027-02-27T20:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usc-w",
+   "name": "University Of Southern California",
    "side": 2
   }
  },
@@ -10341,6 +11424,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "4B6DB7D4-892B-450B-92BD-5269EF14AF48",
+  "date": "2027-02-28",
+  "dateTime": "2027-02-28T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "cal-w",
+   "name": "Univ. Of California, Berkeley",
+   "side": 2
+  }
+ },
+ {
   "id": "34E59C60-23AC-4665-B9A8-1EDA719FA22D",
   "date": "2027-02-28",
   "dateTime": "2027-02-28T18:00:00.000Z",
@@ -10512,6 +11614,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "8F45323F-F99E-4497-A3A5-28174A7769FA",
+  "date": "2027-02-28",
+  "dateTime": "2027-02-28T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ill-m",
+   "name": "University Of Illinois",
+   "side": 2
+  }
+ },
+ {
   "id": "B57278E4-8FD4-48E7-AAFA-1F4CA4AA67B1",
   "date": "2027-02-28",
   "dateTime": "2027-02-28T22:00:00.000Z",
@@ -10588,6 +11709,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "DBAD65AE-C1F0-4FD4-855B-D45798B3DB9D",
+  "date": "2027-03-02",
+  "dateTime": "2027-03-02T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Georgetown University",
+   "side": 2
+  }
+ },
+ {
+  "id": "2A93F04C-33B6-428F-A45A-317712C12BBD",
+  "date": "2027-03-02",
+  "dateTime": "2027-03-02T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Georgetown University",
+   "side": 2
+  }
+ },
+ {
   "id": "4536921E-BEDA-40A1-948B-127EB44B2F76",
   "date": "2027-03-03",
   "dateTime": "2027-03-03T19:00:00.000Z",
@@ -10622,6 +11781,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "temple-w",
    "name": "Temple University",
+   "side": 2
+  }
+ },
+ {
+  "id": "E414E1FB-6EAE-49E0-AE41-2CDDD07C1C05",
+  "date": "2027-03-03",
+  "dateTime": "2027-03-03T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Oakland University",
    "side": 2
   }
  },
@@ -10740,6 +11918,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "A5981F2D-6B19-4C99-947F-BDA971394C34",
+  "date": "2027-03-04",
+  "dateTime": "2027-03-04T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Youngstown State Univ.",
+   "side": 2
+  }
+ },
+ {
   "id": "3C3641D0-1911-4677-BBDE-C6D26A19CB1C",
   "date": "2027-03-04",
   "dateTime": "2027-03-04T19:00:00.000Z",
@@ -10755,6 +11952,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ucf-m",
    "name": "University Of Central Florida",
+   "side": 2
+  }
+ },
+ {
+  "id": "598DB4B6-B4E4-4D83-9E26-2CBFB1AE3777",
+  "date": "2027-03-04",
+  "dateTime": "2027-03-04T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Hope International University",
    "side": 2
   }
  },
@@ -10850,6 +12066,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ou-m",
    "name": "University Of Oklahoma",
+   "side": 2
+  }
+ },
+ {
+  "id": "953E3335-AD5E-4C8F-9EB6-3F80B3A8EC85",
+  "date": "2027-03-04",
+  "dateTime": "2027-03-04T23:30:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Stanton",
+   "side": 2
+  }
+ },
+ {
+  "id": "E72B476D-990A-4461-A15E-1574FBF08EBE",
+  "date": "2027-03-05",
+  "dateTime": "2027-03-05T00:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "bay-m",
+   "name": "Baylor University",
    "side": 2
   }
  },
@@ -11063,6 +12317,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "0EF31662-585C-4515-84D3-AA5B03A8AF59",
+  "date": "2027-03-05",
+  "dateTime": "2027-03-05T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "van-w",
+   "name": "Vanderbilt University",
+   "side": 2
+  }
+ },
+ {
   "id": "48144D07-D03B-4B0F-8F22-F89D33CF665F",
   "date": "2027-03-05",
   "dateTime": "2027-03-05T22:00:00.000Z",
@@ -11154,6 +12427,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "uva-m",
    "name": "University Of Virginia",
+   "side": 2
+  }
+ },
+ {
+  "id": "C4A5E0D5-0761-462F-B554-DDB5E0300A5F",
+  "date": "2027-03-05",
+  "dateTime": "2027-03-05T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "minn-w",
+   "name": "University Of Minnesota",
    "side": 2
   }
  },
@@ -11519,6 +12811,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "C77D5CBA-5114-428F-AE98-FF212F7B6EA6",
+  "date": "2027-03-06",
+  "dateTime": "2027-03-06T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucsd-w",
+   "name": "University Of California, San Diego",
+   "side": 2
+  }
+ },
+ {
   "id": "76ADF412-2E5C-48FC-B181-CAA5E10A72B7",
   "date": "2027-03-07",
   "dateTime": "2027-03-07T07:00:00.000Z",
@@ -11823,6 +13134,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "6F55713A-6A35-4C04-8B4B-491FAAB5A0FD",
+  "date": "2027-03-07",
+  "dateTime": "2027-03-07T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucsd-w",
+   "name": "University Of California, San Diego",
+   "side": 2
+  }
+ },
+ {
   "id": "2835F889-4AE3-4D6F-94A5-C4E11513B72E",
   "date": "2027-03-07",
   "dateTime": "2027-03-07T20:00:00.000Z",
@@ -11994,6 +13324,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "867970A1-FDF1-4785-910E-66A92224A82C",
+  "date": "2027-03-08",
+  "dateTime": "2027-03-08T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 2
+  }
+ },
+ {
   "id": "B3BC3CE7-FBE6-41B2-AEDC-74AD37BFD10C",
   "date": "2027-03-09",
   "dateTime": "2027-03-09T17:00:00.000Z",
@@ -12009,6 +13358,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Univ. Of Texas, Arlington",
+   "side": 2
+  }
+ },
+ {
+  "id": "10098CEC-A408-4F59-887A-BA1EC62C1A1B",
+  "date": "2027-03-10",
+  "dateTime": "2027-03-10T08:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "pepp-m",
+   "name": "Pepperdine University",
    "side": 2
   }
  },
@@ -12032,6 +13400,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "056ECA2B-2DF0-4E57-92E1-C06633476E2E",
+  "date": "2027-03-10",
+  "dateTime": "2027-03-10T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Hope International University",
+   "side": 2
+  }
+ },
+ {
   "id": "E1F1D88D-3D66-41DF-8E7E-65BC4B30D3F5",
   "date": "2027-03-10",
   "dateTime": "2027-03-10T20:00:00.000Z",
@@ -12047,6 +13434,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "clt-w",
    "name": "UNC Charlotte",
+   "side": 2
+  }
+ },
+ {
+  "id": "A511F88B-0BB7-4776-A850-1E78FBE15E9C",
+  "date": "2027-03-10",
+  "dateTime": "2027-03-10T23:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Utah Tech",
    "side": 2
   }
  },
@@ -12165,6 +13571,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "340DE02F-B9DD-463E-AEF1-8E61D2DBC629",
+  "date": "2027-03-11",
+  "dateTime": "2027-03-11T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uci-w",
+   "name": "Univ. Of California, Irvine",
+   "side": 2
+  }
+ },
+ {
   "id": "2F8FC14C-159C-4D26-8397-7B742D209B64",
   "date": "2027-03-12",
   "dateTime": "2027-03-12T00:00:00.000Z",
@@ -12218,25 +13643,6 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "cal-w",
    "name": "Univ. Of California, Berkeley",
-   "side": 2
-  }
- },
- {
-  "id": "EC288961-5555-41F7-B5E6-174CDDD19DB0",
-  "date": "2027-03-12",
-  "dateTime": "2027-03-12T05:00:00.000Z",
-  "gender": "women",
-  "isConferenceMatch": true,
-  "home": 2,
-  "neutral": false,
-  "t1": {
-   "teamId": "wake-w",
-   "name": "Wake Forest University",
-   "side": 1
-  },
-  "t2": {
-   "teamId": "gt-w",
-   "name": "Georgia Tech",
    "side": 2
   }
  },
@@ -12336,6 +13742,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "73BEDC41-E43D-400E-AB87-C05C3F96ED46",
+  "date": "2027-03-12",
+  "dateTime": "2027-03-12T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Florida International University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "penn-w",
+   "name": "Univ. Of Pennsylvania",
+   "side": 2
+  }
+ },
+ {
   "id": "A719F7BA-CC0E-4C35-9404-41626D37EF97",
   "date": "2027-03-12",
   "dateTime": "2027-03-12T18:00:00.000Z",
@@ -12431,6 +13856,63 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "C0D15D16-CE39-4D4B-A149-DC84F4FE17DA",
+  "date": "2027-03-12",
+  "dateTime": "2027-03-12T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "wake-w",
+   "name": "Wake Forest University",
+   "side": 2
+  }
+ },
+ {
+  "id": "D06BAE4F-61F3-4E60-874D-3F4E735894E4",
+  "date": "2027-03-12",
+  "dateTime": "2027-03-12T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "msu-m",
+   "name": "Michigan State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "94E1E2D4-C9DF-433D-9F92-2CE23D7751CD",
+  "date": "2027-03-12",
+  "dateTime": "2027-03-12T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "psu-w",
+   "name": "Penn State University",
+   "side": 2
+  }
+ },
+ {
   "id": "0E60A6AC-8453-4B32-A95D-C8FC4BF2694F",
   "date": "2027-03-12",
   "dateTime": "2027-03-12T22:00:00.000Z",
@@ -12484,6 +13966,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "msst-m",
    "name": "Mississippi State Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "6B31D28E-4728-449D-9992-50A7630AFDDF",
+  "date": "2027-03-12",
+  "dateTime": "2027-03-12T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uga-w",
+   "name": "University Of Georgia",
    "side": 2
   }
  },
@@ -12830,6 +14331,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "525F5778-243E-4378-B90C-E03FB95DC14B",
+  "date": "2027-03-13",
+  "dateTime": "2027-03-13T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "mich-m",
+   "name": "University Of Michigan",
+   "side": 2
+  }
+ },
+ {
   "id": "24CDC629-8343-49E4-A79A-F7D81E93C086",
   "date": "2027-03-13",
   "dateTime": "2027-03-13T23:00:00.000Z",
@@ -13092,6 +14612,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "port-m",
    "name": "University Of Portland",
+   "side": 2
+  }
+ },
+ {
+  "id": "279A1AE2-4D0A-4957-98E4-96DD74554BD4",
+  "date": "2027-03-14",
+  "dateTime": "2027-03-14T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ncst-w",
+   "name": "North Carolina State Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "2FA56AF1-C46B-4955-8CE6-1049FFF39167",
+  "date": "2027-03-14",
+  "dateTime": "2027-03-14T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "osu-w",
+   "name": "Ohio State University",
    "side": 2
   }
  },
@@ -13609,6 +15167,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "55BE731B-67C4-4D93-803F-97BA0EB5E725",
+  "date": "2027-03-18",
+  "dateTime": "2027-03-18T22:30:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "bay-m",
+   "name": "Baylor University",
+   "side": 2
+  }
+ },
+ {
   "id": "EDE593D2-E053-4CCB-8B20-F5E9E7E02C87",
   "date": "2027-03-18",
   "dateTime": "2027-03-18T23:00:00.000Z",
@@ -13643,6 +15220,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "University Of Nevada",
+   "side": 2
+  }
+ },
+ {
+  "id": "E734AD9F-40A0-4628-8967-959A08B7006A",
+  "date": "2027-03-19",
+  "dateTime": "2027-03-19T07:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "psu-m",
+   "name": "Penn State University",
    "side": 2
   }
  },
@@ -13761,6 +15357,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "8C5402FA-B7C9-4428-A74C-F6495608B604",
+  "date": "2027-03-19",
+  "dateTime": "2027-03-19T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Sacramento State University",
+   "side": 2
+  }
+ },
+ {
   "id": "04AB77E0-8F0C-40A6-8896-7C9914C3A5D3",
   "date": "2027-03-19",
   "dateTime": "2027-03-19T19:00:00.000Z",
@@ -13833,6 +15448,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Liberty University",
+   "side": 2
+  }
+ },
+ {
+  "id": "44598F56-08B4-4EEA-882C-48C5C880D9AA",
+  "date": "2027-03-19",
+  "dateTime": "2027-03-19T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "miss-w",
+   "name": "University Of Mississippi",
    "side": 2
   }
  },
@@ -14236,6 +15870,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "BFFDD84A-1623-437C-A979-4C8AB884D5F3",
+  "date": "2027-03-20",
+  "dateTime": "2027-03-20T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usc-w",
+   "name": "University Of Southern California",
+   "side": 2
+  }
+ },
+ {
   "id": "660D3E8E-27C4-42BC-8F77-AB320334F2DC",
   "date": "2027-03-20",
   "dateTime": "2027-03-20T21:00:00.000Z",
@@ -14445,6 +16098,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "133D5FF0-C8B4-4938-B417-E7EBEA0E373D",
+  "date": "2027-03-21",
+  "dateTime": "2027-03-21T16:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "osu-m",
+   "name": "Ohio State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "0C25F50B-CF64-444F-8CF5-019A9FCE76A6",
+  "date": "2027-03-21",
+  "dateTime": "2027-03-21T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "lsu-w",
+   "name": "Louisiana State University",
+   "side": 2
+  }
+ },
+ {
   "id": "C511EAF7-0AC2-4C2C-9886-579E77A21A06",
   "date": "2027-03-21",
   "dateTime": "2027-03-21T17:00:00.000Z",
@@ -14559,6 +16250,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "87A4D39A-BB89-4DC8-9084-5AF46F70673F",
+  "date": "2027-03-21",
+  "dateTime": "2027-03-21T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uga-m",
+   "name": "University Of Georgia",
+   "side": 2
+  }
+ },
+ {
   "id": "BED97507-6A7F-4CCD-9208-000DC2C4327E",
   "date": "2027-03-21",
   "dateTime": "2027-03-21T19:00:00.000Z",
@@ -14635,6 +16345,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "2580503F-8937-4512-81F8-E02B986FCCC3",
+  "date": "2027-03-23",
+  "dateTime": "2027-03-23T17:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Portland State University",
+   "side": 2
+  }
+ },
+ {
   "id": "C8F3FC30-6421-478D-9F43-A02624D9659A",
   "date": "2027-03-23",
   "dateTime": "2027-03-23T19:00:00.000Z",
@@ -14650,6 +16379,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "lmu-w",
    "name": "Loyola Marymount University",
+   "side": 2
+  }
+ },
+ {
+  "id": "C266DEF5-E856-4C4B-B268-7D9F4182453F",
+  "date": "2027-03-23",
+  "dateTime": "2027-03-23T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Azusa Pacific University",
    "side": 2
   }
  },
@@ -14688,6 +16436,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wich-m",
    "name": "Wichita State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "42261137-4034-4D78-A38F-85D4414246EA",
+  "date": "2027-03-24",
+  "dateTime": "2027-03-24T17:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Fordham University",
    "side": 2
   }
  },
@@ -14783,6 +16550,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ucsb-m",
    "name": "University Of California, Santa Barbara",
+   "side": 2
+  }
+ },
+ {
+  "id": "4310B43A-0B47-4DC2-90C8-384453A37CF7",
+  "date": "2027-03-24",
+  "dateTime": "2027-03-24T21:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Stanton",
    "side": 2
   }
  },
@@ -14958,6 +16744,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "9C26DCDC-A362-4A06-BDD8-528D0BD476AA",
+  "date": "2027-03-25",
+  "dateTime": "2027-03-25T17:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Portland State University",
+   "side": 2
+  }
+ },
+ {
   "id": "FE697DD9-F883-4118-A1EF-34476F6D69C9",
   "date": "2027-03-25",
   "dateTime": "2027-03-25T19:00:00.000Z",
@@ -15034,6 +16839,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "18013BA9-5417-476C-9E8A-2D1D53673728",
+  "date": "2027-03-25",
+  "dateTime": "2027-03-25T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ariz-m",
+   "name": "University of Arizona",
+   "side": 2
+  }
+ },
+ {
   "id": "00915560-87F1-4C38-87C4-3E217BF7A6FC",
   "date": "2027-03-25",
   "dateTime": "2027-03-25T21:00:00.000Z",
@@ -15106,6 +16930,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "tenn-w",
    "name": "Univ. Of Tennessee, Knoxville",
+   "side": 2
+  }
+ },
+ {
+  "id": "BDA89DBC-F0E3-4A39-BC91-26B074344CB0",
+  "date": "2027-03-25",
+  "dateTime": "2027-03-25T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ala-w",
+   "name": "University Of Alabama",
+   "side": 2
+  }
+ },
+ {
+  "id": "BD54FEBD-3929-4093-9B79-D363925AC926",
+  "date": "2027-03-25",
+  "dateTime": "2027-03-25T22:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-w",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "California State University, LA",
    "side": 2
   }
  },
@@ -15224,6 +17086,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "85051D77-7349-49EB-961F-C783CB4522FB",
+  "date": "2027-03-26",
+  "dateTime": "2027-03-26T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "msu-m",
+   "name": "Michigan State University",
+   "side": 2
+  }
+ },
+ {
   "id": "1175D8EE-7499-4413-B069-BEEA4AF63592",
   "date": "2027-03-26",
   "dateTime": "2027-03-26T20:00:00.000Z",
@@ -15315,6 +17196,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "fsu-m",
    "name": "Florida State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "5DD99EDD-7675-419A-BFC2-AC6741580450",
+  "date": "2027-03-26",
+  "dateTime": "2027-03-26T22:30:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "pur-m",
+   "name": "Purdue University",
    "side": 2
   }
  },
@@ -15585,6 +17485,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "0FDD9217-4B89-426E-AB44-B76AEC49B17E",
+  "date": "2027-03-27",
+  "dateTime": "2027-03-27T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "msst-w",
+   "name": "Mississippi State Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "59910E9E-2AF3-4CF9-88EC-4C50B960D53B",
+  "date": "2027-03-27",
+  "dateTime": "2027-03-27T16:30:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "mich-w",
+   "name": "University Of Michigan",
+   "side": 2
+  }
+ },
+ {
   "id": "2AA565C5-D14B-4153-A968-FBDEF7F22F6E",
   "date": "2027-03-27",
   "dateTime": "2027-03-27T17:00:00.000Z",
@@ -15737,6 +17675,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "34F07D0F-E9AF-4950-824D-00ACE7A71A3D",
+  "date": "2027-03-27",
+  "dateTime": "2027-03-27T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "lbsu-w",
+   "name": "Long Beach State Univ.",
+   "side": 2
+  }
+ },
+ {
   "id": "959DCEF5-E6A4-4079-90BA-9E103502CC06",
   "date": "2027-03-27",
   "dateTime": "2027-03-27T19:00:00.000Z",
@@ -15771,6 +17728,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ucr-w",
    "name": "University Of California, Riverside",
+   "side": 2
+  }
+ },
+ {
+  "id": "C6ABDBCE-97A4-4ECB-95CE-199DF48874C9",
+  "date": "2027-03-27",
+  "dateTime": "2027-03-27T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "asu-m",
+   "name": "Arizona State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "29A65195-F18A-4FFF-A80B-4C1113808BF1",
+  "date": "2027-03-27",
+  "dateTime": "2027-03-27T20:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "clem-w",
+   "name": "Clemson University",
    "side": 2
   }
  },
@@ -15965,6 +17960,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "E5CFA209-F966-4BAC-9786-39DEABC2421D",
+  "date": "2027-03-28",
+  "dateTime": "2027-03-28T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ind-m",
+   "name": "Indiana University",
+   "side": 2
+  }
+ },
+ {
   "id": "C0F15CA2-11B3-4D53-A6A4-BAB93DC9E357",
   "date": "2027-04-01",
   "dateTime": "2027-04-01T04:00:00.000Z",
@@ -16037,25 +18051,6 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "bay-w",
    "name": "Baylor University",
-   "side": 2
-  }
- },
- {
-  "id": "CD77BE94-42C1-43B4-90BB-51FA72418C65",
-  "date": "2027-04-01",
-  "dateTime": "2027-04-01T06:00:00.000Z",
-  "gender": "men",
-  "isConferenceMatch": true,
-  "home": 2,
-  "neutral": false,
-  "t1": {
-   "teamId": "utah-m",
-   "name": "University Of Utah",
-   "side": 1
-  },
-  "t2": {
-   "teamId": "tcu-m",
-   "name": "Texas Christian University",
    "side": 2
   }
  },
@@ -16136,6 +18131,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "CD77BE94-42C1-43B4-90BB-51FA72418C65",
+  "date": "2027-04-01",
+  "dateTime": "2027-04-01T22:30:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "utah-m",
+   "name": "University Of Utah",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 2
+  }
+ },
+ {
   "id": "4235DDC2-A035-4B43-B9E1-624043EB06DD",
   "date": "2027-04-01",
   "dateTime": "2027-04-01T22:30:00.000Z",
@@ -16212,6 +18226,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "802004D2-1412-4E03-B991-6DE2376D1E56",
+  "date": "2027-04-02",
+  "dateTime": "2027-04-02T05:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Midwestern State Univ.",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "unt-w",
+   "name": "Univ. Of North Texas",
+   "side": 2
+  }
+ },
+ {
   "id": "E1EF5692-2038-46D7-A996-C4CA15D97DED",
   "date": "2027-04-02",
   "dateTime": "2027-04-02T07:00:00.000Z",
@@ -16246,6 +18279,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "wsu-w",
    "name": "Washington State Univ.",
+   "side": 2
+  }
+ },
+ {
+  "id": "C0B5E36B-0445-47A8-8EB7-21BBF52C62BA",
+  "date": "2027-04-02",
+  "dateTime": "2027-04-02T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Florida International University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "rice-w",
+   "name": "Rice University",
+   "side": 2
+  }
+ },
+ {
+  "id": "691D24E6-16D3-4785-90DC-7406788D7E28",
+  "date": "2027-04-02",
+  "dateTime": "2027-04-02T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ou-w",
+   "name": "University Of Oklahoma",
    "side": 2
   }
  },
@@ -16478,6 +18549,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "057AD75B-2AC9-4790-927B-7C4595AB309A",
+  "date": "2027-04-02",
+  "dateTime": "2027-04-02T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "neb-m",
+   "name": "University Of Nebraska",
+   "side": 2
+  }
+ },
+ {
   "id": "1A92D2E0-3973-4358-9801-A3E4694CD598",
   "date": "2027-04-03",
   "dateTime": "2027-04-03T02:00:00.000Z",
@@ -16706,6 +18796,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "570923BE-CD37-4FE2-A798-1701977A0A08",
+  "date": "2027-04-03",
+  "dateTime": "2027-04-03T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "byu-m",
+   "name": "Brigham Young University",
+   "side": 2
+  }
+ },
+ {
   "id": "7EC6020F-AF1E-48F9-B5AD-1D6C12B66BE5",
   "date": "2027-04-03",
   "dateTime": "2027-04-03T20:00:00.000Z",
@@ -16739,6 +18848,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   },
   "t2": {
    "teamId": "uci-w",
+   "name": "Univ. Of California, Irvine",
+   "side": 2
+  }
+ },
+ {
+  "id": "C255FC7D-1E40-41A8-B212-E68DD0AA3353",
+  "date": "2027-04-03",
+  "dateTime": "2027-04-03T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uci-m",
    "name": "Univ. Of California, Irvine",
    "side": 2
   }
@@ -17010,6 +19138,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "62A1ADCD-33C1-4166-BB5F-D3E3CB0E7B25",
+  "date": "2027-04-04",
+  "dateTime": "2027-04-04T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": null,
+   "name": "Florida International University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usf-w",
+   "name": "Univ. Of South Florida",
+   "side": 2
+  }
+ },
+ {
+  "id": "75C30A17-924B-48CA-8015-FFE44B753F73",
+  "date": "2027-04-04",
+  "dateTime": "2027-04-04T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ark-w",
+   "name": "Univ. Of Arkansas, Fayetteville",
+   "side": 2
+  }
+ },
+ {
   "id": "D2E40AAF-C268-4127-BDAB-551F447A327E",
   "date": "2027-04-04",
   "dateTime": "2027-04-04T17:00:00.000Z",
@@ -17063,6 +19229,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "van-w",
    "name": "Vanderbilt University",
+   "side": 2
+  }
+ },
+ {
+  "id": "0C5EAF86-C0F7-4F72-9D56-B80249BC00FC",
+  "date": "2027-04-04",
+  "dateTime": "2027-04-04T17:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "wisc-m",
+   "name": "Univ. Of Wisconsin, Madison",
    "side": 2
   }
  },
@@ -17124,6 +19309,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "44F6873A-723F-4621-A83B-23505F88383A",
+  "date": "2027-04-04",
+  "dateTime": "2027-04-04T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ore-w",
+   "name": "University Of Oregon",
+   "side": 2
+  }
+ },
+ {
   "id": "CF2138B8-B86A-4231-AB2D-50F044E425F7",
   "date": "2027-04-04",
   "dateTime": "2027-04-04T20:00:00.000Z",
@@ -17181,6 +19385,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "B47F8761-F626-478F-B12C-E25AAE21C827",
+  "date": "2027-04-06",
+  "dateTime": "2027-04-06T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "cpoly-m",
+   "name": "Cal Poly",
+   "side": 2
+  }
+ },
+ {
   "id": "19720238-F6FB-4D4A-A32F-8D5B09DE40DF",
   "date": "2027-04-07",
   "dateTime": "2027-04-07T05:00:00.000Z",
@@ -17196,6 +19419,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "osu-m",
    "name": "Ohio State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "AC713DB2-130B-47DE-9B05-67D2C4B6E02B",
+  "date": "2027-04-07",
+  "dateTime": "2027-04-07T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucsb-m",
+   "name": "University Of California, Santa Barbara",
+   "side": 2
+  }
+ },
+ {
+  "id": "DCA5E7D1-2E62-4413-AC94-BCB5082680A1",
+  "date": "2027-04-07",
+  "dateTime": "2027-04-07T23:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": false,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Westmont College",
    "side": 2
   }
  },
@@ -17310,6 +19571,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "uab-m",
    "name": "Univ. Of Alabama, Birmingham",
+   "side": 2
+  }
+ },
+ {
+  "id": "B5FB811E-D434-4566-B880-C8D48E299D65",
+  "date": "2027-04-08",
+  "dateTime": "2027-04-08T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ttu-m",
+   "name": "Texas Tech University",
    "side": 2
   }
  },
@@ -17770,6 +20050,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "1B8E2B1B-DE09-4992-AAC7-2C5A44949632",
+  "date": "2027-04-09",
+  "dateTime": "2027-04-09T22:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "usc-m",
+   "name": "University Of Southern California",
+   "side": 2
+  }
+ },
+ {
   "id": "B5B3C01E-CFAB-42EC-BAF7-27E69EA44889",
   "date": "2027-04-09",
   "dateTime": "2027-04-09T22:30:00.000Z",
@@ -17975,6 +20274,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ariz-w",
    "name": "University Of Arizona",
+   "side": 2
+  }
+ },
+ {
+  "id": "B2DEC460-2D30-4CFD-A328-0D0AEFB3574F",
+  "date": "2027-04-10",
+  "dateTime": "2027-04-10T19:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "nw-w",
+   "name": "Northwestern University",
    "side": 2
   }
  },
@@ -18207,6 +20525,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "6BC7C5D3-7EA4-4BE5-9BDD-D71245110D33",
+  "date": "2027-04-11",
+  "dateTime": "2027-04-11T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "tex-w",
+   "name": "Univ. Of Texas, Austin",
+   "side": 2
+  }
+ },
+ {
   "id": "10ECB2DD-24C1-431D-A96F-4FD50A7C533F",
   "date": "2027-04-11",
   "dateTime": "2027-04-11T17:00:00.000Z",
@@ -18435,6 +20772,44 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "19B0D05F-8484-4A78-B7D9-E0871B4DFCDF",
+  "date": "2027-04-11",
+  "dateTime": "2027-04-11T18:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "okst-m",
+   "name": "Oklahoma State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "249716F8-4E00-49A9-ADBD-0323A0A26881",
+  "date": "2027-04-11",
+  "dateTime": "2027-04-11T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ill-w",
+   "name": "University Of Illinois",
+   "side": 2
+  }
+ },
+ {
   "id": "C2072B24-0C85-42A6-B372-90AB83D100EC",
   "date": "2027-04-11",
   "dateTime": "2027-04-11T18:30:00.000Z",
@@ -18469,6 +20844,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "ucsd-w",
    "name": "University Of California, San Diego",
+   "side": 2
+  }
+ },
+ {
+  "id": "FC36B4FB-9636-4C75-BAB5-B42B6829BA26",
+  "date": "2027-04-11",
+  "dateTime": "2027-04-11T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucr-m",
+   "name": "University Of California, Riverside",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Sacramento State University",
    "side": 2
   }
  },
@@ -18872,6 +21266,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "20889EEF-F746-4E77-B618-8E7DCED1A9DC",
+  "date": "2027-04-16",
+  "dateTime": "2027-04-16T20:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "wash-m",
+   "name": "University Of Washington",
+   "side": 2
+  }
+ },
+ {
   "id": "E84DAF24-C820-4D33-8FF7-58A8C6B86882",
   "date": "2027-04-16",
   "dateTime": "2027-04-16T21:00:00.000Z",
@@ -18925,6 +21338,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "lsu-w",
    "name": "Louisiana State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "F4FBD3FC-7016-47C1-90BC-352627D132E6",
+  "date": "2027-04-16",
+  "dateTime": "2027-04-16T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "tenn-w",
+   "name": "Univ. Of Tennessee, Knoxville",
    "side": 2
   }
  },
@@ -19045,7 +21477,7 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
  {
   "id": "3D0451AB-8189-474A-B885-1A88664FB8F4",
   "date": "2027-04-17",
-  "dateTime": "2027-04-17T15:00:00.000Z",
+  "dateTime": "2027-04-17T16:00:00.000Z",
   "gender": "women",
   "isConferenceMatch": true,
   "home": 1,
@@ -19138,6 +21570,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "136C39EE-CB23-4873-AA1A-06DB2B2A81D9",
+  "date": "2027-04-17",
+  "dateTime": "2027-04-17T17:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "tcu-m",
+   "name": "Texas Christian University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ucf-m",
+   "name": "University Of Central Florida",
+   "side": 2
+  }
+ },
+ {
   "id": "B601B8A4-2054-465F-AF39-F9D038E3625A",
   "date": "2027-04-17",
   "dateTime": "2027-04-17T19:00:00.000Z",
@@ -19153,6 +21604,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "bc-m",
    "name": "Boston College",
+   "side": 2
+  }
+ },
+ {
+  "id": "1981F552-4E4F-4D24-9B20-DA81575907E9",
+  "date": "2027-04-17",
+  "dateTime": "2027-04-17T19:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ore-m",
+   "name": "University Of Oregon",
    "side": 2
   }
  },
@@ -19267,6 +21737,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": "port-w",
    "name": "University Of Portland",
+   "side": 2
+  }
+ },
+ {
+  "id": "0BEB305A-09C6-4EC8-ABDB-734D634AB16A",
+  "date": "2027-04-18",
+  "dateTime": "2027-04-18T07:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-w",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "pur-w",
+   "name": "Purdue University",
    "side": 2
   }
  },
@@ -19404,6 +21893,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "8EB13AFF-E81B-45EE-BCD7-29556BA66591",
+  "date": "2027-04-18",
+  "dateTime": "2027-04-18T16:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "gt-w",
+   "name": "Georgia Tech",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "cuse-w",
+   "name": "Syracuse University",
+   "side": 2
+  }
+ },
+ {
   "id": "89EDDB24-A118-4601-A526-0EE05648B80F",
   "date": "2027-04-18",
   "dateTime": "2027-04-18T17:00:00.000Z",
@@ -19499,6 +22007,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "6E49D04C-F2B0-483B-929A-A9C9FA2C66CF",
+  "date": "2027-04-18",
+  "dateTime": "2027-04-18T18:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": false,
+  "home": 1,
+  "neutral": false,
+  "t1": {
+   "teamId": "csuf-w",
+   "name": "California State University, Fullerton",
+   "side": 1
+  },
+  "t2": {
+   "teamId": null,
+   "name": "Pomona-Pitzer Colleges",
+   "side": 2
+  }
+ },
+ {
   "id": "37A7AAF9-EEE9-4E8B-A0EE-4468BFB694EF",
   "date": "2027-04-18",
   "dateTime": "2027-04-18T19:00:00.000Z",
@@ -19533,6 +22060,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "North Carolina A&T State University",
+   "side": 2
+  }
+ },
+ {
+  "id": "AA3F6485-3276-4B6F-BCEB-5991098C7D1D",
+  "date": "2027-04-18",
+  "dateTime": "2027-04-18T21:00:00.000Z",
+  "gender": "women",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "aub-w",
+   "name": "Auburn University",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "uk-w",
+   "name": "University Of Kentucky",
    "side": 2
   }
  },
@@ -19594,6 +22140,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   }
  },
  {
+  "id": "56B6486D-53D4-438B-8003-B73B2AB3F884",
+  "date": "2027-04-23",
+  "dateTime": "2027-04-23T23:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "nw-m",
+   "name": "Northwestern University",
+   "side": 2
+  }
+ },
+ {
   "id": "9485F998-8893-4978-A447-9075B9B27DF8",
   "date": "2027-04-24",
   "dateTime": "2027-04-24T17:30:00.000Z",
@@ -19628,6 +22193,25 @@ export const upcomingDuals = globalThis.__BAGEL_REMOTE__?.["upcomingDuals"]?.upc
   "t2": {
    "teamId": null,
    "name": "Univ. Of Nevada, Las Vegas",
+   "side": 2
+  }
+ },
+ {
+  "id": "684EC2D6-1D2D-4923-B958-4A40A196A685",
+  "date": "2027-04-25",
+  "dateTime": "2027-04-25T07:00:00.000Z",
+  "gender": "men",
+  "isConferenceMatch": true,
+  "home": 2,
+  "neutral": false,
+  "t1": {
+   "teamId": "ucla-m",
+   "name": "UCLA",
+   "side": 1
+  },
+  "t2": {
+   "teamId": "ill-m",
+   "name": "University Of Illinois",
    "side": 2
   }
  },
