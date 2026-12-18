@@ -4,32 +4,32 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "wash-m-h7",
-  "name": "Cesar Bouchelaghem",
-  "teamId": "wash-m",
-  "gender": "men",
-  "opponent": "Robin Bertrand",
-  "event": "M25 Monastir",
+  "playerId": "fla-w-n2",
+  "name": "Allegra Korpanec Davies",
+  "teamId": "fla-w",
+  "gender": "women",
+  "opponent": "Lan Mi",
+  "event": "W35 Lima",
   "date": "2026-12-18",
   "day": "today"
  },
  {
-  "playerId": "ncst-m-fp116",
-  "name": "Darius Florin Pop",
-  "teamId": "ncst-m",
+  "playerId": "duke-m-h2",
+  "name": "Garrett Johns",
+  "teamId": "duke-m",
   "gender": "men",
-  "opponent": "Gabriele Maria Noce",
-  "event": "M15 Antalya",
+  "opponent": "Junior Tavarez Pichardo",
+  "event": "M25 Punta Cana",
   "date": "2026-12-18",
   "day": "today"
  },
  {
-  "playerId": "tex-m-n1",
-  "name": "Gabriel Debru",
-  "teamId": "tex-m",
-  "gender": "men",
-  "opponent": "Alec Deckers",
-  "event": "Guanzate Challenger",
+  "playerId": "corn-w-h13",
+  "name": "Lan Mi",
+  "teamId": "corn-w",
+  "gender": "women",
+  "opponent": "Allegra Korpanec Davies",
+  "event": "W35 Lima",
   "date": "2026-12-18",
   "day": "today"
  },
@@ -74,34 +74,44 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
-  "gender": "women",
-  "opponent": "Yuka Matsumoto",
-  "event": "W15 Hua Hin",
+  "playerId": "usf-m-n1",
+  "name": "Walid Ahouda",
+  "teamId": "usf-m",
+  "gender": "men",
+  "opponent": "Ivan Gakhov",
+  "event": "M25 Punta Cana",
   "date": "2026-12-18",
   "day": "today"
  },
  {
-  "playerId": "tex-m-n2",
-  "name": "Tomasz Berkieta",
+  "playerId": "tex-m-n1",
+  "name": "Gabriel Debru",
   "teamId": "tex-m",
   "gender": "men",
-  "opponent": "Ryan Peniston",
-  "event": "M15 Monastir",
-  "date": "2026-12-18",
-  "day": "today"
+  "opponent": "Giorgio Tabacco",
+  "event": "Guanzate Challenger",
+  "date": "2026-12-19",
+  "day": "tomorrow"
  },
  {
-  "playerId": "msu-m-h10",
-  "name": "Vuk Radjenovic",
-  "teamId": "msu-m",
+  "playerId": "okst-m-h5",
+  "name": "Isaac Becroft",
+  "teamId": "okst-m",
   "gender": "men",
-  "opponent": "Manuel Mazza",
-  "event": "M15 Antalya",
-  "date": "2026-12-18",
-  "day": "today"
+  "opponent": "Hayden Jones",
+  "event": "M25 Tauranga",
+  "date": "2026-12-19",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "cal-w-h2",
+  "name": "Valentina Ivanov",
+  "teamId": "cal-w",
+  "gender": "women",
+  "opponent": "Aoi Ito",
+  "event": "W50 Tauranga",
+  "date": "2026-12-19",
+  "day": "tomorrow"
  }
 ];
 
