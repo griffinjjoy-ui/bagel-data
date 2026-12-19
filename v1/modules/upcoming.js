@@ -4,26 +4,6 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "tex-m-n1",
-  "name": "Gabriel Debru",
-  "teamId": "tex-m",
-  "gender": "men",
-  "opponent": "Giorgio Tabacco",
-  "event": "Guanzate Challenger",
-  "date": "2026-12-19",
-  "day": "today"
- },
- {
-  "playerId": "duke-m-h2",
-  "name": "Garrett Johns",
-  "teamId": "duke-m",
-  "gender": "men",
-  "opponent": "Alexander Weis",
-  "event": "M25 Punta Cana",
-  "date": "2026-12-19",
-  "day": "today"
- },
- {
   "playerId": "okst-m-h5",
   "name": "Isaac Becroft",
   "teamId": "okst-m",
@@ -34,14 +14,24 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "day": "today"
  },
  {
-  "playerId": "corn-w-h13",
-  "name": "Lan Mi",
-  "teamId": "corn-w",
+  "playerId": "uci-m-p9",
+  "name": "Hiroki Sakagawa",
+  "teamId": "uci-m",
+  "gender": "men",
+  "opponent": "Karl Lee",
+  "event": "M15 Bali",
+  "date": "2026-12-20",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "isu-w-h3",
+  "name": "Thasaporn Naklo",
+  "teamId": "isu-w",
   "gender": "women",
-  "opponent": "Ana Sofia Sanchez",
-  "event": "W35 Lima",
-  "date": "2026-12-19",
-  "day": "today"
+  "opponent": "Patcharin Cheapchadej",
+  "event": "W15 Hua Hin",
+  "date": "2026-12-20",
+  "day": "tomorrow"
  }
 ];
 
