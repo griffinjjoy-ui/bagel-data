@@ -1,5 +1,5 @@
 {
- "version": "a9cf6d7ef8",
+ "version": "1118d8671d",
  "asOf": "2026-12-19",
  "files": {
   "proRankings.js": {
@@ -11,8 +11,8 @@
    "bytes": 419325
   },
   "upcoming.js": {
-   "hash": "d97c468128",
-   "bytes": 2674
+   "hash": "602b261287",
+   "bytes": 2262
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -39,7 +39,7 @@
    "bytes": 597
   },
   "drawFixtures.js": {
-   "hash": "4d7a7ea0d6",
+   "hash": "7946fd706a",
    "bytes": 11545
   },
   "proDraws.js": {
@@ -63,8 +63,8 @@
    "bytes": 388963
   },
   "recentProEvents.js": {
-   "hash": "a5a79408d2",
-   "bytes": 8883
+   "hash": "a37c0147f4",
+   "bytes": 988
   }
  }
 }

@@ -4,26 +4,6 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "fla-w-n2",
-  "name": "Allegra Korpanec Davies",
-  "teamId": "fla-w",
-  "gender": "women",
-  "opponent": "Lan Mi",
-  "event": "W35 Lima",
-  "date": "2026-12-18",
-  "day": "today"
- },
- {
-  "playerId": "corn-w-h13",
-  "name": "Lan Mi",
-  "teamId": "corn-w",
-  "gender": "women",
-  "opponent": "Allegra Korpanec Davies",
-  "event": "W35 Lima",
-  "date": "2026-12-18",
-  "day": "today"
- },
- {
   "playerId": "wash-m-h7",
   "name": "Cesar Bouchelaghem",
   "teamId": "wash-m",
@@ -31,7 +11,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Kasra Rahmani",
   "event": "M25 Monastir",
   "date": "2026-12-19",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "tex-m-n1",
@@ -41,7 +21,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Giorgio Tabacco",
   "event": "Guanzate Challenger",
   "date": "2026-12-19",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "duke-m-h2",
+  "name": "Garrett Johns",
+  "teamId": "duke-m",
+  "gender": "men",
+  "opponent": "Alexander Weis",
+  "event": "M25 Punta Cana",
+  "date": "2026-12-19",
+  "day": "today"
  },
  {
   "playerId": "okst-m-h5",
@@ -51,7 +41,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Hayden Jones",
   "event": "M25 Tauranga",
   "date": "2026-12-19",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "isu-w-h3",
@@ -61,17 +51,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Nana Onozawa",
   "event": "W15 Hua Hin",
   "date": "2026-12-19",
-  "day": "tomorrow"
- },
- {
-  "playerId": "cal-w-h2",
-  "name": "Valentina Ivanov",
-  "teamId": "cal-w",
-  "gender": "women",
-  "opponent": "Aoi Ito",
-  "event": "W50 Tauranga",
-  "date": "2026-12-19",
-  "day": "tomorrow"
+  "day": "today"
  }
 ];
 
@@ -81,7 +61,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-18","2026-12-19"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-19","2026-12-20"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
