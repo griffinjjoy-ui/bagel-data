@@ -4,16 +4,6 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "wash-m-h7",
-  "name": "Cesar Bouchelaghem",
-  "teamId": "wash-m",
-  "gender": "men",
-  "opponent": "Kasra Rahmani",
-  "event": "M25 Monastir",
-  "date": "2026-12-19",
-  "day": "today"
- },
- {
   "playerId": "tex-m-n1",
   "name": "Gabriel Debru",
   "teamId": "tex-m",
@@ -38,18 +28,18 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Isaac Becroft",
   "teamId": "okst-m",
   "gender": "men",
-  "opponent": "Hayden Jones",
+  "opponent": "Chen Dong",
   "event": "M25 Tauranga",
   "date": "2026-12-19",
   "day": "today"
  },
  {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
+  "playerId": "corn-w-h13",
+  "name": "Lan Mi",
+  "teamId": "corn-w",
   "gender": "women",
-  "opponent": "Nana Onozawa",
-  "event": "W15 Hua Hin",
+  "opponent": "Ana Sofia Sanchez",
+  "event": "W35 Lima",
   "date": "2026-12-19",
   "day": "today"
  }
