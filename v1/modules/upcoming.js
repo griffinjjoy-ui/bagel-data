@@ -22,16 +22,6 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "event": "M15 Bali",
   "date": "2026-12-20",
   "day": "today"
- },
- {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
-  "gender": "women",
-  "opponent": "Patcharin Cheapchadej",
-  "event": "W15 Hua Hin",
-  "date": "2026-12-20",
-  "day": "today"
  }
 ];
 
