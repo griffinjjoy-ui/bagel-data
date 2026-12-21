@@ -1046,7 +1046,7 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
  },
  {
   "playerId": "ou-m-n4",
-  "name": "Luciano Emanuel Ambrogi",
+  "name": "Luciano Ambrogi",
   "teamId": "ou-m",
   "teamName": "Oklahoma",
   "gender": "men",
@@ -3251,19 +3251,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-1 6-2",
   "date": "2026-12-02"
  },
- "bay-m-fp67": {
-  "playerId": "bay-m-fp67",
-  "name": "Connor Henry Van Schalkwyk",
-  "teamId": "bay-m",
-  "teamName": "Baylor",
-  "gender": "men",
-  "event": "M25 Harlingen",
-  "round": "1/2",
-  "won": true,
-  "opponent": "Keaton Hance",
-  "result": "6-4 6-4",
-  "date": "2026-11-07"
- },
  "bay-m-h10": {
   "playerId": "bay-m-h10",
   "name": "Sven Lah",
@@ -3393,6 +3380,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Micah Braswell",
   "result": "1-6 7-5 1-0 ret.",
   "date": "2026-10-14"
+ },
+ "bay-m-p10": {
+  "playerId": "bay-m-p10",
+  "name": "Connor Van Schalkwyk",
+  "teamId": "bay-m",
+  "teamName": "Baylor",
+  "gender": "men",
+  "event": "M25 Harlingen",
+  "round": "1/2",
+  "won": true,
+  "opponent": "Keaton Hance",
+  "result": "6-4 6-4",
+  "date": "2026-11-07"
  },
  "bay-m-p2": {
   "playerId": "bay-m-p2",
@@ -4187,9 +4187,9 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-3 7-5",
   "date": "2026-05-17"
  },
- "clt-m-fp98": {
-  "playerId": "clt-m-fp98",
-  "name": "Emilio Sanchez",
+ "clt-m-p8": {
+  "playerId": "clt-m-p8",
+  "name": "Emilio Sanchez Bronzetti",
   "teamId": "clt-m",
   "teamName": "Charlotte",
   "gender": "men",
@@ -6033,19 +6033,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-1 6-3",
   "date": "2022-11-14"
  },
- "gonz-w-fp446": {
-  "playerId": "gonz-w-fp446",
-  "name": "Maddy MacNeille",
-  "teamId": "gonz-w",
-  "teamName": "Gonzaga",
-  "gender": "women",
-  "event": "W50 Austin 1",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Alexandra Osborne",
-  "result": "6-2 6-1",
-  "date": "2024-11-11"
- },
  "gonz-w-p10": {
   "playerId": "gonz-w-p10",
   "name": "Sveva Zerpelloni",
@@ -6110,6 +6097,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Megane Courtois",
   "result": "6-4 6-1",
   "date": "2025-06-09"
+ },
+ "gonz-w-p5": {
+  "playerId": "gonz-w-p5",
+  "name": "Madeleine MacNeille",
+  "teamId": "gonz-w",
+  "teamName": "Gonzaga",
+  "gender": "women",
+  "event": "W50 Austin 1",
+  "round": "Q1",
+  "won": false,
+  "opponent": "Alexandra Osborne",
+  "result": "6-2 6-1",
+  "date": "2024-11-11"
  },
  "gt-m-h3": {
   "playerId": "gt-m-h3",
@@ -6475,19 +6475,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-3 6-0",
   "date": "2025-06-30"
  },
- "hou-w-fp130": {
-  "playerId": "hou-w-fp130",
-  "name": "Alexia Puiac",
-  "teamId": "hou-w",
-  "teamName": "Houston",
-  "gender": "women",
-  "event": "W100 New Braunfels",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Alana Smith",
-  "result": "6-3 7-5",
-  "date": "2026-10-26"
- },
  "hou-w-p2": {
   "playerId": "hou-w-p2",
   "name": "Petja Drame",
@@ -6513,6 +6500,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Anna Bazderova",
   "result": "6-2 5-7 10-5",
   "date": "2026-07-28"
+ },
+ "hou-w-p4": {
+  "playerId": "hou-w-p4",
+  "name": "Alexia Lavinia Puiac",
+  "teamId": "hou-w",
+  "teamName": "Houston",
+  "gender": "women",
+  "event": "W100 New Braunfels",
+  "round": "Q1",
+  "won": false,
+  "opponent": "Alana Smith",
+  "result": "6-3 7-5",
+  "date": "2026-10-26"
  },
  "hou-w-p7": {
   "playerId": "hou-w-p7",
@@ -7008,9 +7008,9 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "3-0 ret.",
   "date": "2023-07-27"
  },
- "lbsu-w-fp345": {
-  "playerId": "lbsu-w-fp345",
-  "name": "Pamela Badillo Hernandez",
+ "lbsu-w-p1": {
+  "playerId": "lbsu-w-p1",
+  "name": "Pamela Badillo",
   "teamId": "lbsu-w",
   "teamName": "Long Beach State",
   "gender": "women",
@@ -8960,7 +8960,7 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
  },
  "msu-w-n5": {
   "playerId": "msu-w-n5",
-  "name": "Fredrika Runstrom",
+  "name": "Fredrika Runström",
   "teamId": "msu-w",
   "teamName": "Michigan State",
   "gender": "women",
@@ -9790,32 +9790,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-1 6-0",
   "date": "2022-10-03"
  },
- "okst-m-fp203": {
-  "playerId": "okst-m-fp203",
-  "name": "Thomas Nicholas Gadecki",
-  "teamId": "okst-m",
-  "teamName": "Oklahoma State",
-  "gender": "men",
-  "event": "M15 Brisbane",
-  "round": "First",
-  "won": false,
-  "opponent": "Unknown Player",
-  "result": "6-2 6-4",
-  "date": "2026-07-29"
- },
- "okst-m-fp206": {
-  "playerId": "okst-m-fp206",
-  "name": "Haydar Cem Gokpinar",
-  "teamId": "okst-m",
-  "teamName": "Oklahoma State",
-  "gender": "men",
-  "event": "M15 Kayseri",
-  "round": "Second",
-  "won": false,
-  "opponent": "Demetris Azoides",
-  "result": "6-1 6-1",
-  "date": "2026-07-02"
- },
  "okst-m-h1": {
   "playerId": "okst-m-h1",
   "name": "Leighton Allen",
@@ -9880,6 +9854,32 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Matthew Hulme",
   "result": "6-3 7-6(5)",
   "date": "2026-07-13"
+ },
+ "okst-m-p2": {
+  "playerId": "okst-m-p2",
+  "name": "Thomas Gadecki",
+  "teamId": "okst-m",
+  "teamName": "Oklahoma State",
+  "gender": "men",
+  "event": "M15 Brisbane",
+  "round": "First",
+  "won": false,
+  "opponent": "Unknown Player",
+  "result": "6-2 6-4",
+  "date": "2026-07-29"
+ },
+ "okst-m-p3": {
+  "playerId": "okst-m-p3",
+  "name": "Haydar Gokpinar",
+  "teamId": "okst-m",
+  "teamName": "Oklahoma State",
+  "gender": "men",
+  "event": "M15 Kayseri",
+  "round": "Second",
+  "won": false,
+  "opponent": "Demetris Azoides",
+  "result": "6-1 6-1",
+  "date": "2026-07-02"
  },
  "okst-m-p5": {
   "playerId": "okst-m-p5",
@@ -10559,7 +10559,7 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
  },
  "ou-m-n4": {
   "playerId": "ou-m-n4",
-  "name": "Luciano Emanuel Ambrogi",
+  "name": "Luciano Ambrogi",
   "teamId": "ou-m",
   "teamName": "Oklahoma",
   "gender": "men",
@@ -10832,7 +10832,7 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
  },
  "ou-w-n2": {
   "playerId": "ou-w-n2",
-  "name": "Ekaterina Maklakova",
+  "name": "Katya Maklakova",
   "teamId": "ou-w",
   "teamName": "Oklahoma",
   "gender": "women",
@@ -11077,19 +11077,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-4 5-7 10-8",
   "date": "2026-07-13"
  },
- "pepp-w-fp121": {
-  "playerId": "pepp-w-fp121",
-  "name": "Shihomi Li Xuan Leong",
-  "teamId": "pepp-w",
-  "teamName": "Pepperdine",
-  "gender": "women",
-  "event": "W35 Norman",
-  "round": "First",
-  "won": false,
-  "opponent": "Alina Shcherbinina",
-  "result": "6-2 6-3",
-  "date": "2026-10-28"
- },
  "pepp-w-h1": {
   "playerId": "pepp-w-h1",
   "name": "Carolyn Campana",
@@ -11180,6 +11167,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Chloe Noel",
   "result": "6-4 6-7(5) 6-2",
   "date": "2024-07-04"
+ },
+ "pepp-w-p4": {
+  "playerId": "pepp-w-p4",
+  "name": "Shihomi Leong",
+  "teamId": "pepp-w",
+  "teamName": "Pepperdine",
+  "gender": "women",
+  "event": "W35 Norman",
+  "round": "First",
+  "won": false,
+  "opponent": "Alina Shcherbinina",
+  "result": "6-2 6-3",
+  "date": "2026-10-28"
  },
  "pepp-w-p5": {
   "playerId": "pepp-w-p5",
@@ -11610,32 +11610,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-1 6-4",
   "date": "2024-09-16"
  },
- "rice-w-fp289": {
-  "playerId": "rice-w-fp289",
-  "name": "Francesca Maguina Bunikowska",
-  "teamId": "rice-w",
-  "teamName": "Rice",
-  "gender": "women",
-  "event": "W15 Lima 3",
-  "round": "First",
-  "won": false,
-  "opponent": "Sydney Jara",
-  "result": "0-6 6-1 6-4",
-  "date": "2025-12-17"
- },
- "rice-w-fp290": {
-  "playerId": "rice-w-fp290",
-  "name": "Maria Fernanda Martinez Hernandez",
-  "teamId": "rice-w",
-  "teamName": "Rice",
-  "gender": "women",
-  "event": "W15 Santo Domingo 2",
-  "round": "First",
-  "won": false,
-  "opponent": "Ana Carmen Zamburek",
-  "result": "6-2 6-3",
-  "date": "2024-06-12"
- },
  "rice-w-h2": {
   "playerId": "rice-w-h2",
   "name": "Federica Trevisan",
@@ -11700,6 +11674,32 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Julita Saner",
   "result": "7-6(7) 6-1",
   "date": "2022-10-31"
+ },
+ "rice-w-p5": {
+  "playerId": "rice-w-p5",
+  "name": "Francesca Maguina",
+  "teamId": "rice-w",
+  "teamName": "Rice",
+  "gender": "women",
+  "event": "W15 Lima 3",
+  "round": "First",
+  "won": false,
+  "opponent": "Sydney Jara",
+  "result": "0-6 6-1 6-4",
+  "date": "2025-12-17"
+ },
+ "rice-w-p6": {
+  "playerId": "rice-w-p6",
+  "name": "Fernanda Martinez",
+  "teamId": "rice-w",
+  "teamName": "Rice",
+  "gender": "women",
+  "event": "W15 Santo Domingo 2",
+  "round": "First",
+  "won": false,
+  "opponent": "Ana Carmen Zamburek",
+  "result": "6-2 6-3",
+  "date": "2024-06-12"
  },
  "rice-w-p7": {
   "playerId": "rice-w-p7",
@@ -12260,19 +12260,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-3 6-1",
   "date": "2021-09-13"
  },
- "smc-w-fp361": {
-  "playerId": "smc-w-fp361",
-  "name": "Elif Gunal",
-  "teamId": "smc-w",
-  "teamName": "Saint Mary's",
-  "gender": "women",
-  "event": "W15 Antalya 9",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Polina Pavlova",
-  "result": "7-6(5) 6-4",
-  "date": "2023-03-26"
- },
  "smc-w-p1": {
   "playerId": "smc-w-p1",
   "name": "Sofia Daryaie",
@@ -12285,6 +12272,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Grace Levelston",
   "result": "7-5 6-2",
   "date": "2022-06-20"
+ },
+ "smc-w-p3": {
+  "playerId": "smc-w-p3",
+  "name": "Elif Tuana Gunal",
+  "teamId": "smc-w",
+  "teamName": "Saint Mary's",
+  "gender": "women",
+  "event": "W15 Antalya 9",
+  "round": "Q1",
+  "won": false,
+  "opponent": "Polina Pavlova",
+  "result": "7-6(5) 6-4",
+  "date": "2023-03-26"
  },
  "smc-w-p6": {
   "playerId": "smc-w-p6",
@@ -13105,32 +13105,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "7-6 6-1",
   "date": "2026-12-02"
  },
- "tcu-m-fp28": {
-  "playerId": "tcu-m-fp28",
-  "name": "Albert Pedrico Kravtsov",
-  "teamId": "tcu-m",
-  "teamName": "TCU",
-  "gender": "men",
-  "event": "Fort Worth Challenger",
-  "round": "First",
-  "won": false,
-  "opponent": "Darwin Blanch",
-  "result": "6-4 7-5",
-  "date": "2026-10-20"
- },
- "tcu-m-fp30": {
-  "playerId": "tcu-m-fp30",
-  "name": "Roger Pascual Ferra",
-  "teamId": "tcu-m",
-  "teamName": "TCU",
-  "gender": "men",
-  "event": "Fort Worth Challenger",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Duncan Chan",
-  "result": "7-6(4) 2-6 6-3",
-  "date": "2026-10-18"
- },
  "tcu-m-h1": {
   "playerId": "tcu-m-h1",
   "name": "Jacob Fearnley",
@@ -13221,6 +13195,32 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Max Wiskandt",
   "result": "6-2 7-6",
   "date": "2026-12-02"
+ },
+ "tcu-m-p6": {
+  "playerId": "tcu-m-p6",
+  "name": "Roger Pascual",
+  "teamId": "tcu-m",
+  "teamName": "TCU",
+  "gender": "men",
+  "event": "Fort Worth Challenger",
+  "round": "Q1",
+  "won": false,
+  "opponent": "Duncan Chan",
+  "result": "7-6(4) 2-6 6-3",
+  "date": "2026-10-18"
+ },
+ "tcu-m-p7": {
+  "playerId": "tcu-m-p7",
+  "name": "Albert Pedrico",
+  "teamId": "tcu-m",
+  "teamName": "TCU",
+  "gender": "men",
+  "event": "Fort Worth Challenger",
+  "round": "First",
+  "won": false,
+  "opponent": "Darwin Blanch",
+  "result": "6-4 7-5",
+  "date": "2026-10-20"
  },
  "tcu-m-p8": {
   "playerId": "tcu-m-p8",
@@ -14704,19 +14704,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-2 6-2",
   "date": "2026-07-29"
  },
- "tulsa-w-fp180": {
-  "playerId": "tulsa-w-fp180",
-  "name": "Lilitha Sithenkosi Ndungane",
-  "teamId": "tulsa-w",
-  "teamName": "Tulsa",
-  "gender": "women",
-  "event": "W15 Hillcrest",
-  "round": "Q3",
-  "won": false,
-  "opponent": "Jessica Schilz",
-  "result": "6-3 4-6 10-7",
-  "date": "2026-07-13"
- },
  "tulsa-w-h5": {
   "playerId": "tulsa-w-h5",
   "name": "Laia Conde Monfort",
@@ -14732,7 +14719,7 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
  },
  "tulsa-w-n4": {
   "playerId": "tulsa-w-n4",
-  "name": "Iulia Andreea Ionescu",
+  "name": "Iulia Ionescu",
   "teamId": "tulsa-w",
   "teamName": "Tulsa",
   "gender": "women",
@@ -14781,6 +14768,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Morgan Jordaan",
   "result": "6-7(5) 6-2 6-4",
   "date": "2026-07-14"
+ },
+ "tulsa-w-p6": {
+  "playerId": "tulsa-w-p6",
+  "name": "Lilitha Ndungane",
+  "teamId": "tulsa-w",
+  "teamName": "Tulsa",
+  "gender": "women",
+  "event": "W15 Hillcrest",
+  "round": "Q3",
+  "won": false,
+  "opponent": "Jessica Schilz",
+  "result": "6-3 4-6 10-7",
+  "date": "2026-07-13"
  },
  "tulsa-w-p8": {
   "playerId": "tulsa-w-p8",
@@ -16797,19 +16797,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-3 6-0",
   "date": "2025-07-30"
  },
- "usc-w-fp60": {
-  "playerId": "usc-w-fp60",
-  "name": "Daniela Borruel",
-  "teamId": "usc-w",
-  "teamName": "USC",
-  "gender": "women",
-  "event": "W15 Lakewood 1",
-  "round": "Q3",
-  "won": false,
-  "opponent": "India Houghton",
-  "result": "6-4 6-4",
-  "date": "2024-07-02"
- },
  "usc-w-h12": {
   "playerId": "usc-w-h12",
   "name": "Madison Sieg",
@@ -16861,6 +16848,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Lucia Cortez Llorca",
   "result": "6-0 6-4",
   "date": "2026-07-22"
+ },
+ "usc-w-p1": {
+  "playerId": "usc-w-p1",
+  "name": "Dani Borruel",
+  "teamId": "usc-w",
+  "teamName": "USC",
+  "gender": "women",
+  "event": "W15 Lakewood 1",
+  "round": "Q3",
+  "won": false,
+  "opponent": "India Houghton",
+  "result": "6-4 6-4",
+  "date": "2024-07-02"
  },
  "usc-w-p2": {
   "playerId": "usc-w-p2",

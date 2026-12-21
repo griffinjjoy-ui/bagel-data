@@ -1,18 +1,18 @@
 {
- "version": "4ae553f243",
+ "version": "a124963257",
  "asOf": "2026-12-21",
  "files": {
   "proRankings.js": {
-   "hash": "8897133edc",
-   "bytes": 293154
+   "hash": "a5a49f5f8d",
+   "bytes": 291309
   },
   "onTourWeek.js": {
-   "hash": "0791c519d5",
-   "bytes": 419325
+   "hash": "b36142dc05",
+   "bytes": 419155
   },
   "upcoming.js": {
-   "hash": "e0435e40a4",
-   "bytes": 1437
+   "hash": "c7d67cdfb2",
+   "bytes": 1243
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -47,20 +47,20 @@
    "bytes": 292302
   },
   "doublesRecords.js": {
-   "hash": "a8c6c1635b",
-   "bytes": 29347
+   "hash": "50e75afd0c",
+   "bytes": 30491
   },
   "itaTournaments.js": {
    "hash": "80dfc1363b",
    "bytes": 4003160
   },
   "rankHistory.js": {
-   "hash": "34457b533a",
-   "bytes": 77285
+   "hash": "3bafc0324c",
+   "bytes": 77217
   },
   "roster2627.js": {
-   "hash": "2eb1f35c2e",
-   "bytes": 388963
+   "hash": "d6bcc17a37",
+   "bytes": 388896
   },
   "recentProEvents.js": {
    "hash": "f6f1505db0",
