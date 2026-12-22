@@ -4,14 +4,34 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "tamu-m-p8",
-  "name": "Kriish Tyagi",
-  "teamId": "tamu-m",
+  "playerId": "temple-m-n1",
+  "name": "Adrien Ducruet",
+  "teamId": "temple-m",
   "gender": "men",
-  "opponent": "Yuto Oki",
+  "opponent": "Dmitry Dolzhenkov",
   "event": "M15 Bali",
-  "date": "2026-12-22",
-  "day": "today"
+  "date": "2026-12-23",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "neb-m-h6",
+  "name": "Calvin Mueller",
+  "teamId": "neb-m",
+  "gender": "men",
+  "opponent": "Fitriadi M Rifqi",
+  "event": "M15 Bali",
+  "date": "2026-12-23",
+  "day": "tomorrow"
+ },
+ {
+  "playerId": "stan-m-p5",
+  "name": "Nathan Barki",
+  "teamId": "stan-m",
+  "gender": "men",
+  "opponent": "Robert Strombachs",
+  "event": "M15 Bali",
+  "date": "2026-12-23",
+  "day": "tomorrow"
  }
 ];
 

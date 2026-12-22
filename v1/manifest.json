@@ -1,5 +1,5 @@
 {
- "version": "fab2112c27",
+ "version": "5704901b72",
  "asOf": "2026-12-22",
  "files": {
   "proRankings.js": {
@@ -11,8 +11,8 @@
    "bytes": 419155
   },
   "upcoming.js": {
-   "hash": "3d77b7fbcb",
-   "bytes": 1434
+   "hash": "e66d9615ba",
+   "bytes": 1857
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -63,8 +63,8 @@
    "bytes": 388896
   },
   "duals2627.js": {
-   "hash": "58d3d9b67d",
-   "bytes": 271381
+   "hash": "8cf6431574",
+   "bytes": 335874
   },
   "recentProEvents.js": {
    "hash": "54da2ddb98",
