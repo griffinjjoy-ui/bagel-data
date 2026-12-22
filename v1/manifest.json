@@ -1,6 +1,6 @@
 {
- "version": "a124963257",
- "asOf": "2026-12-21",
+ "version": "fab2112c27",
+ "asOf": "2026-12-22",
  "files": {
   "proRankings.js": {
    "hash": "a5a49f5f8d",
@@ -11,8 +11,8 @@
    "bytes": 419155
   },
   "upcoming.js": {
-   "hash": "c7d67cdfb2",
-   "bytes": 1243
+   "hash": "3d77b7fbcb",
+   "bytes": 1434
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -23,8 +23,8 @@
    "bytes": 521
   },
   "collegeRanks.js": {
-   "hash": "6e8a9ca840",
-   "bytes": 130601
+   "hash": "6cca026c80",
+   "bytes": 83979
   },
   "itaRankedLists.js": {
    "hash": "4f3e855565",
@@ -39,7 +39,7 @@
    "bytes": 597
   },
   "drawFixtures.js": {
-   "hash": "9811386a36",
+   "hash": "c729b9d072",
    "bytes": 11545
   },
   "proDraws.js": {
@@ -62,8 +62,12 @@
    "hash": "d6bcc17a37",
    "bytes": 388896
   },
+  "duals2627.js": {
+   "hash": "58d3d9b67d",
+   "bytes": 271381
+  },
   "recentProEvents.js": {
-   "hash": "f6f1505db0",
+   "hash": "54da2ddb98",
    "bytes": 398
   }
  }

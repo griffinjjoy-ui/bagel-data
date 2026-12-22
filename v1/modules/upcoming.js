@@ -2,7 +2,18 @@
 // "Coming up": SEC players with a SCHEDULED pro match today or tomorrow, from
 // the LIVE fixtures endpoint (the only forward-looking source, ~1 day out, ITF
 // included). Opponent + event, no result yet. Re-run the script to refresh.
-export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [];
+export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
+ {
+  "playerId": "tamu-m-p8",
+  "name": "Kriish Tyagi",
+  "teamId": "tamu-m",
+  "gender": "men",
+  "opponent": "Yuto Oki",
+  "event": "M15 Bali",
+  "date": "2026-12-22",
+  "day": "today"
+ }
+];
 
 // §489: same exports as build-upcoming.mjs (the primary writer). The app
 // imports upcomingDoubles; this fallback (API-Tennis down, Dec 2026) wrote
@@ -10,7 +21,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-21","2026-12-22"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-22","2026-12-23"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
