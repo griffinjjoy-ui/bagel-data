@@ -1071,19 +1071,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-12-01"
  },
  {
-  "playerId": "ku-w-h3",
-  "name": "Malkia Ngounoue",
-  "teamId": "ku-w",
-  "teamName": "Kansas",
-  "gender": "women",
-  "event": "Angers Challenger",
-  "round": "First",
-  "won": false,
-  "opponent": "Clara Burel",
-  "result": "6-4 4-6 6-2",
-  "date": "2026-12-01"
- },
- {
   "playerId": "ala-p10",
   "name": "Maria Andrienko",
   "teamId": "ala-w",
@@ -4356,19 +4343,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "7-5 7-5",
   "date": "2024-10-14"
  },
- "colum-w-h2": {
-  "playerId": "colum-w-h2",
-  "name": "Carolyn Brodsky",
-  "teamId": "colum-w",
-  "teamName": "Columbia",
-  "gender": "women",
-  "event": "W60 Lexington",
-  "round": "First",
-  "won": false,
-  "opponent": "Junri Namigata",
-  "result": "7-5 ret.",
-  "date": "2019-07-31"
- },
  "colum-w-n2": {
   "playerId": "colum-w-n2",
   "name": "Margot Phanthala",
@@ -4550,19 +4524,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Merel Hoedt",
   "result": "6-1 6-0",
   "date": "2024-08-13"
- },
- "cpoly-m-h11": {
-  "playerId": "cpoly-m-h11",
-  "name": "Liam Toroman",
-  "teamId": "cpoly-m",
-  "teamName": "Cal Poly",
-  "gender": "men",
-  "event": "Mercedes-Benz Cup - Los Angeles",
-  "round": "Q2",
-  "won": false,
-  "opponent": "Matthew Hanlin",
-  "result": "6-1 6-3",
-  "date": "2004-07-12"
  },
  "cpoly-m-p10": {
   "playerId": "cpoly-m-p10",
@@ -5252,19 +5213,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Mac Kiger",
   "result": "6-2 6-1",
   "date": "2022-10-05"
- },
- "fau-m-h9": {
-  "playerId": "fau-m-h9",
-  "name": "Finn Stodder",
-  "teamId": "fau-m",
-  "teamName": "FAU",
-  "gender": "men",
-  "event": "Braunschweig Challenger",
-  "round": "Q3",
-  "won": false,
-  "opponent": "Max Hans Rehberg",
-  "result": "6-4 6-1",
-  "date": "2024-07-08"
  },
  "fau-m-p10": {
   "playerId": "fau-m-p10",
@@ -6969,19 +6917,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "7-6(7) 6-4",
   "date": "2026-04-30"
  },
- "ku-w-h3": {
-  "playerId": "ku-w-h3",
-  "name": "Malkia Ngounoue",
-  "teamId": "ku-w",
-  "teamName": "Kansas",
-  "gender": "women",
-  "event": "Angers Challenger",
-  "round": "First",
-  "won": false,
-  "opponent": "Clara Burel",
-  "result": "6-4 4-6 6-2",
-  "date": "2026-12-01"
- },
  "ku-w-p5": {
   "playerId": "ku-w-p5",
   "name": "Heike Janse van Vuuren",
@@ -7449,19 +7384,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Tomasz Berkieta",
   "result": "6-2 7-5",
   "date": "2026-10-25"
- },
- "lsu-m-p3": {
-  "playerId": "lsu-m-p3",
-  "name": "Matias Ponce De Leon",
-  "teamId": "lsu-m",
-  "teamName": "LSU",
-  "gender": "men",
-  "event": "M15 Benicarlo 1",
-  "round": "Q2",
-  "won": false,
-  "opponent": "Mario Gonzalez Fernandez",
-  "result": "6-1 7-6(3)",
-  "date": "2021-11-08"
  },
  "lsu-m-p4": {
   "playerId": "lsu-m-p4",
@@ -11519,19 +11441,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-2 6-3",
   "date": "2026-11-20"
  },
- "pur-w-h7": {
-  "playerId": "pur-w-h7",
-  "name": "Antonia Pareja",
-  "teamId": "pur-w",
-  "teamName": "Purdue",
-  "gender": "women",
-  "event": "Sopo Challenger",
-  "round": "First",
-  "won": false,
-  "opponent": "Lucia Bronzetti",
-  "result": "6-3 4-6 6-3",
-  "date": "2026-11-10"
- },
  "pur-w-p1": {
   "playerId": "pur-w-p1",
   "name": "Ece Gencer",
@@ -12246,19 +12155,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Mario Mansilla Diez",
   "result": "6-3 6-0",
   "date": "2019-11-17"
- },
- "smc-m-p7": {
-  "playerId": "smc-m-p7",
-  "name": "Bastien Maxant",
-  "teamId": "smc-m",
-  "teamName": "Saint Mary's",
-  "gender": "men",
-  "event": "M25+H Plaisir 1",
-  "round": "Q2",
-  "won": false,
-  "opponent": "Alexandre Reco",
-  "result": "6-3 6-1",
-  "date": "2021-09-13"
  },
  "smc-w-p1": {
   "playerId": "smc-w-p1",
@@ -15614,19 +15510,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-2 7-6(6) 7-5",
   "date": "2026-07-01"
  },
- "uga-m-h13": {
-  "playerId": "uga-m-h13",
-  "name": "Parker Mariencheck",
-  "teamId": "uga-m",
-  "teamName": "Georgia",
-  "gender": "men",
-  "event": "ARMS USTA Challenger - Rocky Mount",
-  "round": "Q1",
-  "won": false,
-  "opponent": "Mirko Pehar",
-  "result": "6-3 6-1",
-  "date": "2002-05-13"
- },
  "uga-m-h15": {
   "playerId": "uga-m-h15",
   "name": "Hamish Stewart",
@@ -18057,19 +17940,6 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Francisco Rocha",
   "result": "6-2 6-1",
   "date": "2026-11-18"
- },
- "vt-m-h3": {
-  "playerId": "vt-m-h3",
-  "name": "Scott Sculley",
-  "teamId": "vt-m",
-  "teamName": "Virginia Tech",
-  "gender": "men",
-  "event": "M25 Iowa City 1",
-  "round": "Q3",
-  "won": false,
-  "opponent": "Vladimir Uzhylovsky",
-  "result": "6-4 6-4",
-  "date": "2019-07-16"
  },
  "vt-m-h5": {
   "playerId": "vt-m-h5",

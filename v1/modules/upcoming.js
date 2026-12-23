@@ -11,7 +11,27 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Dmitry Dolzhenkov",
   "event": "M15 Bali",
   "date": "2026-12-23",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "uga-m-p1",
+  "name": "Arda Azkara",
+  "teamId": "uga-m",
+  "gender": "men",
+  "opponent": "Miroslav Morozov",
+  "event": "M15 Antalya",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "colo-w-h1",
+  "name": "Aya El Sayed",
+  "teamId": "colo-w",
+  "gender": "women",
+  "opponent": "Jiyun Oh",
+  "event": "W15 Monastir",
+  "date": "2026-12-23",
+  "day": "today"
  },
  {
   "playerId": "neb-m-h6",
@@ -21,17 +41,87 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Fitriadi M Rifqi",
   "event": "M15 Bali",
   "date": "2026-12-23",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
-  "playerId": "stan-m-p5",
-  "name": "Nathan Barki",
-  "teamId": "stan-m",
-  "gender": "men",
-  "opponent": "Robert Strombachs",
-  "event": "M15 Bali",
+  "playerId": "pepp-w-p5",
+  "name": "Duru Söke",
+  "teamId": "pepp-w",
+  "gender": "women",
+  "opponent": "Ksenia Krupenina",
+  "event": "W15 Antalya",
   "date": "2026-12-23",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "okst-m-p3",
+  "name": "Haydar Gokpinar",
+  "teamId": "okst-m",
+  "gender": "men",
+  "opponent": "Heorhii Shylov",
+  "event": "M15 Antalya",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "fla-p8",
+  "name": "Lucie Pawlak",
+  "teamId": "fla-w",
+  "gender": "women",
+  "opponent": "Anna Zyryanova",
+  "event": "W15 Antalya",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "tex-p10",
+  "name": "Mathilde Ngijol-Carré",
+  "teamId": "tex-w",
+  "gender": "women",
+  "opponent": "Ma Ruoxi",
+  "event": "W15 Monastir",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "ucf-w-h5",
+  "name": "Sophia Biolay",
+  "teamId": "ucf-w",
+  "gender": "women",
+  "opponent": "Selima Bendhia",
+  "event": "W15 Monastir",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "tex-m-n2",
+  "name": "Tomasz Berkieta",
+  "teamId": "tex-m",
+  "gender": "men",
+  "opponent": "Mark Tsetlin",
+  "event": "M15 Monastir",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "msu-m-h10",
+  "name": "Vuk Radjenovic",
+  "teamId": "msu-m",
+  "gender": "men",
+  "opponent": "Alexander Gschiel",
+  "event": "M15 Antalya",
+  "date": "2026-12-23",
+  "day": "today"
+ },
+ {
+  "playerId": "utah-w-h8",
+  "name": "Yasmin Ezzat",
+  "teamId": "utah-w",
+  "gender": "women",
+  "opponent": "Barbora Michalkova",
+  "event": "W15 Monastir",
+  "date": "2026-12-23",
+  "day": "today"
  }
 ];
 
@@ -41,7 +131,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-22","2026-12-23"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-23","2026-12-24"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
