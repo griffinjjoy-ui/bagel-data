@@ -1,5 +1,5 @@
 {
- "version": "b6f74f3a5b",
+ "version": "c3c2a207fc",
  "asOf": "2026-12-23",
  "files": {
   "proRankings.js": {
@@ -51,8 +51,8 @@
    "bytes": 30491
   },
   "itaTournaments.js": {
-   "hash": "80dfc1363b",
-   "bytes": 4003160
+   "hash": "5443c0ddd9",
+   "bytes": 4055573
   },
   "rankHistory.js": {
    "hash": "b3e0c47f96",
@@ -63,8 +63,8 @@
    "bytes": 388896
   },
   "duals2627.js": {
-   "hash": "7957ac3a1c",
-   "bytes": 337478
+   "hash": "45ca25adae",
+   "bytes": 337336
   },
   "recentProEvents.js": {
    "hash": "cf8ea17de3",
