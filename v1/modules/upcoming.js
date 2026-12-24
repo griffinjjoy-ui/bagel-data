@@ -4,72 +4,12 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "temple-m-n1",
-  "name": "Adrien Ducruet",
-  "teamId": "temple-m",
-  "gender": "men",
-  "opponent": "Mukund Sasikumar",
-  "event": "M15 Bali",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "uga-m-p1",
-  "name": "Arda Azkara",
-  "teamId": "uga-m",
-  "gender": "men",
-  "opponent": "Alexander Gschiel",
-  "event": "M15 Antalya",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
   "playerId": "colo-w-h1",
   "name": "Aya El Sayed",
   "teamId": "colo-w",
   "gender": "women",
-  "opponent": "Jiyun Oh",
+  "opponent": "Sophia Biolay",
   "event": "W15 Monastir",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "pepp-w-p5",
-  "name": "Duru Söke",
-  "teamId": "pepp-w",
-  "gender": "women",
-  "opponent": "Nehir Dogan",
-  "event": "W15 Antalya",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "tamu-m-p8",
-  "name": "Kriish Tyagi",
-  "teamId": "tamu-m",
-  "gender": "men",
-  "opponent": "Fitriadi M Rifqi",
-  "event": "M15 Bali",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "fla-p8",
-  "name": "Lucie Pawlak",
-  "teamId": "fla-w",
-  "gender": "women",
-  "opponent": "Laura Boehner",
-  "event": "W15 Antalya",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "ou-w-n3",
-  "name": "Reina Goto",
-  "teamId": "ou-w",
-  "gender": "women",
-  "opponent": "Elina Nepliy",
-  "event": "W35 Pune",
   "date": "2026-12-24",
   "day": "today"
  },
@@ -78,7 +18,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Sophia Biolay",
   "teamId": "ucf-w",
   "gender": "women",
-  "opponent": "Selima Bendhia",
+  "opponent": "Aya El Sayed",
   "event": "W15 Monastir",
   "date": "2026-12-24",
   "day": "today"
@@ -88,10 +28,30 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "name": "Tomasz Berkieta",
   "teamId": "tex-m",
   "gender": "men",
-  "opponent": "Mark Tsetlin",
+  "opponent": "Kris Van Wyk",
   "event": "M15 Monastir",
   "date": "2026-12-24",
   "day": "today"
+ },
+ {
+  "playerId": "utah-w-h8",
+  "name": "Yasmin Ezzat",
+  "teamId": "utah-w",
+  "gender": "women",
+  "opponent": "Sarah Boussaffir",
+  "event": "W15 Monastir",
+  "date": "2026-12-24",
+  "day": "today"
+ },
+ {
+  "playerId": "ou-w-n3",
+  "name": "Reina Goto",
+  "teamId": "ou-w",
+  "gender": "women",
+  "opponent": "Ella Seidel",
+  "event": "W35 Pune",
+  "date": "2026-12-25",
+  "day": "tomorrow"
  }
 ];
 
