@@ -2489,4 +2489,5 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-04-30","g":"women","a":{"t":"ucsd-w","n":"UC San Diego"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-05-01","g":"men","a":{"t":"colum-m","n":"Columbia"},"b":{"t":"corn-m","n":"Cornell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-21","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Quarterfinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"}];
+{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-01-17","g":"women","a":{"t":"osu-w","n":"Ohio State"},"b":{"t":"uga-w","n":"Georgia"},"s":null,"h":1,"tm":null,"src":"site"}];

@@ -2,58 +2,7 @@
 // "Coming up": SEC players with a SCHEDULED pro match today or tomorrow, from
 // the LIVE fixtures endpoint (the only forward-looking source, ~1 day out, ITF
 // included). Opponent + event, no result yet. Re-run the script to refresh.
-export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
- {
-  "playerId": "uga-m-p1",
-  "name": "Arda Azkara",
-  "teamId": "uga-m",
-  "gender": "men",
-  "opponent": "Dmitry Popko",
-  "event": "M15 Antalya",
-  "date": "2026-12-25",
-  "day": "today"
- },
- {
-  "playerId": "pepp-w-p5",
-  "name": "Duru Söke",
-  "teamId": "pepp-w",
-  "gender": "women",
-  "opponent": "Adelina Lachinova",
-  "event": "W15 Antalya",
-  "date": "2026-12-25",
-  "day": "today"
- },
- {
-  "playerId": "fla-p8",
-  "name": "Lucie Pawlak",
-  "teamId": "fla-w",
-  "gender": "women",
-  "opponent": "Andreea Prisacariu",
-  "event": "W15 Antalya",
-  "date": "2026-12-25",
-  "day": "today"
- },
- {
-  "playerId": "ou-w-n3",
-  "name": "Reina Goto",
-  "teamId": "ou-w",
-  "gender": "women",
-  "opponent": "Ella Seidel",
-  "event": "W35 Pune",
-  "date": "2026-12-25",
-  "day": "today"
- },
- {
-  "playerId": "ucf-w-h5",
-  "name": "Sophia Biolay",
-  "teamId": "ucf-w",
-  "gender": "women",
-  "opponent": "Sarah Boussaffir",
-  "event": "W15 Monastir",
-  "date": "2026-12-25",
-  "day": "today"
- }
-];
+export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [];
 
 // §489: same exports as build-upcoming.mjs (the primary writer). The app
 // imports upcomingDoubles; this fallback (API-Tennis down, Dec 2026) wrote
