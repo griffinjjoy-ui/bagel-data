@@ -4,43 +4,33 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "colo-w-h1",
-  "name": "Aya El Sayed",
-  "teamId": "colo-w",
-  "gender": "women",
-  "opponent": "Sophia Biolay",
-  "event": "W15 Monastir",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "ucf-w-h5",
-  "name": "Sophia Biolay",
-  "teamId": "ucf-w",
-  "gender": "women",
-  "opponent": "Aya El Sayed",
-  "event": "W15 Monastir",
-  "date": "2026-12-24",
-  "day": "today"
- },
- {
-  "playerId": "tex-m-n2",
-  "name": "Tomasz Berkieta",
-  "teamId": "tex-m",
+  "playerId": "uga-m-p1",
+  "name": "Arda Azkara",
+  "teamId": "uga-m",
   "gender": "men",
-  "opponent": "Kris Van Wyk",
-  "event": "M15 Monastir",
-  "date": "2026-12-24",
+  "opponent": "Dmitry Popko",
+  "event": "M15 Antalya",
+  "date": "2026-12-25",
   "day": "today"
  },
  {
-  "playerId": "utah-w-h8",
-  "name": "Yasmin Ezzat",
-  "teamId": "utah-w",
+  "playerId": "pepp-w-p5",
+  "name": "Duru Söke",
+  "teamId": "pepp-w",
   "gender": "women",
-  "opponent": "Sarah Boussaffir",
-  "event": "W15 Monastir",
-  "date": "2026-12-24",
+  "opponent": "Adelina Lachinova",
+  "event": "W15 Antalya",
+  "date": "2026-12-25",
+  "day": "today"
+ },
+ {
+  "playerId": "fla-p8",
+  "name": "Lucie Pawlak",
+  "teamId": "fla-w",
+  "gender": "women",
+  "opponent": "Andreea Prisacariu",
+  "event": "W15 Antalya",
+  "date": "2026-12-25",
   "day": "today"
  },
  {
@@ -51,7 +41,17 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "opponent": "Ella Seidel",
   "event": "W35 Pune",
   "date": "2026-12-25",
-  "day": "tomorrow"
+  "day": "today"
+ },
+ {
+  "playerId": "ucf-w-h5",
+  "name": "Sophia Biolay",
+  "teamId": "ucf-w",
+  "gender": "women",
+  "opponent": "Sarah Boussaffir",
+  "event": "W15 Monastir",
+  "date": "2026-12-25",
+  "day": "today"
  }
 ];
 
@@ -61,7 +61,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-24","2026-12-25"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-25","2026-12-26"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {

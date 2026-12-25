@@ -4,7 +4,7 @@
 // compact record per dual; src/data/mockData.js expands them. The remote hook
 // is written here, not left to apply-remote-overrides: a build made between the
 // two steps shipped a module that ignored every published score.
-export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-24";
+export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-25";
 export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?? [{"d":"2027-01-08","g":"men","a":{"t":"tex-m","n":"Texas"},"b":{"t":null,"n":"Lamar"},"s":null,"h":1,"tm":"3:00 PM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ark-m","n":"Arkansas"},"b":{"t":null,"n":"San Diego State"},"s":null,"h":0,"tm":"11:00 AM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ucsd-m","n":"UC San Diego"},"b":{"t":"ark-m","n":"Arkansas"},"s":null,"h":1,"tm":"6:00 PM CT","src":"site"},
