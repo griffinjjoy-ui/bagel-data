@@ -2,18 +2,7 @@
 // "Coming up": SEC players with a SCHEDULED pro match today or tomorrow, from
 // the LIVE fixtures endpoint (the only forward-looking source, ~1 day out, ITF
 // included). Opponent + event, no result yet. Re-run the script to refresh.
-export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
- {
-  "playerId": "ucf-w-h5",
-  "name": "Sophia Biolay",
-  "teamId": "ucf-w",
-  "gender": "women",
-  "opponent": "Gala Ivanovic",
-  "event": "W15 Monastir",
-  "date": "2026-12-26",
-  "day": "today"
- }
-];
+export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [];
 
 // §489: same exports as build-upcoming.mjs (the primary writer). The app
 // imports upcomingDoubles; this fallback (API-Tennis down, Dec 2026) wrote
