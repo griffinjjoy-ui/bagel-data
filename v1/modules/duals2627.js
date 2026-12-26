@@ -4,7 +4,7 @@
 // compact record per dual; src/data/mockData.js expands them. The remote hook
 // is written here, not left to apply-remote-overrides: a build made between the
 // two steps shipped a module that ignored every published score.
-export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-25";
+export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-26";
 export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?? [{"d":"2027-01-08","g":"men","a":{"t":"tex-m","n":"Texas"},"b":{"t":null,"n":"Lamar"},"s":null,"h":1,"tm":"3:00 PM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ark-m","n":"Arkansas"},"b":{"t":null,"n":"San Diego State"},"s":null,"h":0,"tm":"11:00 AM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ucsd-m","n":"UC San Diego"},"b":{"t":"ark-m","n":"Arkansas"},"s":null,"h":1,"tm":"6:00 PM CT","src":"site"},
@@ -171,6 +171,7 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-01-17","g":"women","a":{"t":"rice-w","n":"Rice"},"b":{"t":"lmu-w","n":"LMU"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-01-17","g":"women","a":{"t":"lou-w","n":"Louisville"},"b":{"t":null,"n":"Western Kentucky"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-17","g":"women","a":{"t":"miz-w","n":"Missouri"},"b":{"t":null,"n":"UT-Arlington"},"s":null,"h":0,"tm":null,"src":"site"},
+{"d":"2027-01-17","g":"women","a":{"t":"osu-w","n":"Ohio State"},"b":{"t":"uga-w","n":"Georgia"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-17","g":"women","a":{"t":"pepp-w","n":"Pepperdine"},"b":{"t":"tex-w","n":"Texas"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-17","g":"women","a":{"t":"sc-w","n":"South Carolina"},"b":{"t":null,"n":"Coastal Carolina"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-17","g":"women","a":{"t":"sc-w","n":"South Carolina"},"b":{"t":null,"n":"Richmond"},"s":null,"h":1,"tm":null,"src":"site"},
@@ -2489,5 +2490,4 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-04-30","g":"women","a":{"t":"ucsd-w","n":"UC San Diego"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-05-01","g":"men","a":{"t":"colum-m","n":"Columbia"},"b":{"t":"corn-m","n":"Cornell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-21","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Quarterfinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-01-17","g":"women","a":{"t":"osu-w","n":"Ohio State"},"b":{"t":"uga-w","n":"Georgia"},"s":null,"h":1,"tm":null,"src":"site"}];
+{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"}];

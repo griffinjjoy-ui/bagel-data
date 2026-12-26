@@ -1,6 +1,6 @@
 {
- "version": "0801599d2f",
- "asOf": "2026-12-25",
+ "version": "f8ac819a71",
+ "asOf": "2026-12-26",
  "files": {
   "proRankings.js": {
    "hash": "9969b3440d",
@@ -11,8 +11,8 @@
    "bytes": 416269
   },
   "upcoming.js": {
-   "hash": "a1c0b67fe2",
-   "bytes": 1243
+   "hash": "85a5a13af0",
+   "bytes": 1444
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -39,7 +39,7 @@
    "bytes": 597
   },
   "drawFixtures.js": {
-   "hash": "7ac38341d1",
+   "hash": "78ea686684",
    "bytes": 11545
   },
   "proDraws.js": {
@@ -63,11 +63,11 @@
    "bytes": 388896
   },
   "duals2627.js": {
-   "hash": "b00d6ad60d",
+   "hash": "4e81545809",
    "bytes": 344815
   },
   "recentProEvents.js": {
-   "hash": "a28ce1129f",
+   "hash": "ab50533707",
    "bytes": 398
   }
  }
