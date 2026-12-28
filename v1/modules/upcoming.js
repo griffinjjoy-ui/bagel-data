@@ -4,14 +4,14 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "tamu-m-p8",
-  "name": "Kriish Tyagi",
-  "teamId": "tamu-m",
-  "gender": "men",
-  "opponent": "Riku Takahata",
-  "event": "M25 Bali",
+  "playerId": "pepp-w-p4",
+  "name": "Shihomi Leong",
+  "teamId": "pepp-w",
+  "gender": "women",
+  "opponent": "Lakshmi Gowda",
+  "event": "W35 Pune",
   "date": "2026-12-28",
-  "day": "tomorrow"
+  "day": "today"
  }
 ];
 
@@ -21,7 +21,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-27","2026-12-28"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-28","2026-12-29"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
