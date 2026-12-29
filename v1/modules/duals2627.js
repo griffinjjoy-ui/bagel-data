@@ -4,7 +4,7 @@
 // compact record per dual; src/data/mockData.js expands them. The remote hook
 // is written here, not left to apply-remote-overrides: a build made between the
 // two steps shipped a module that ignored every published score.
-export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-28";
+export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-29";
 export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?? [{"d":"2027-01-08","g":"men","a":{"t":"tex-m","n":"Texas"},"b":{"t":null,"n":"Lamar"},"s":null,"h":1,"tm":"3:00 PM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ark-m","n":"Arkansas"},"b":{"t":null,"n":"San Diego State"},"s":null,"h":0,"tm":"11:00 AM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ucsd-m","n":"UC San Diego"},"b":{"t":"ark-m","n":"Arkansas"},"s":null,"h":1,"tm":"6:00 PM CT","src":"site"},
@@ -2494,6 +2494,14 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-05-01","g":"men","a":{"t":"colum-m","n":"Columbia"},"b":{"t":"corn-m","n":"Cornell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-21","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Quarterfinals"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-03-04","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":"ksu-w","n":"Kansas State"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-01-29","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":null,"n":"Virginia Commonwealth University"},"s":null,"h":null,"tm":null,"src":"site"},
+{"d":"2027-01-31","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":null,"n":"Drexel University"},"s":null,"h":null,"tm":null,"src":"site"},
+{"d":"2027-02-19","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":"uk-w","n":"Kentucky"},"s":null,"h":null,"tm":null,"src":"site"},
+{"d":"2027-02-26","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":null,"n":"Saint Joseph's University"},"s":null,"h":null,"tm":null,"src":"site"},
+{"d":"2027-02-28","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":"umd-w","n":"Maryland"},"s":null,"h":null,"tm":null,"src":"site"},
+{"d":"2027-03-08","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":null,"n":"Florida Gulf Coast University"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-03-08","g":"women","a":{"t":"penn-w","n":"Penn"},"b":{"t":null,"n":"Georgia Southern - East Georgia Campus"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-02-23","g":"men","a":{"t":"unc-m","n":"North Carolina"},"b":{"t":null,"n":"Campbell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-03-05","g":"men","a":{"t":"unc-m","n":"North Carolina"},"b":{"t":"cal-m","n":"California"},"s":null,"h":2,"tm":"7:00 PM ET","src":"site"},
 {"d":"2027-03-26","g":"men","a":{"t":"unc-m","n":"North Carolina"},"b":{"t":"wake-m","n":"Wake Forest"},"s":null,"h":2,"tm":null,"src":"site"},

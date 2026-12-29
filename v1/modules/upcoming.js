@@ -4,54 +4,14 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "neb-m-h6",
-  "name": "Calvin Mueller",
-  "teamId": "neb-m",
-  "gender": "men",
-  "opponent": "Hao Sheng Koay",
-  "event": "M25 Bali",
-  "date": "2026-12-29",
-  "day": "tomorrow"
- },
- {
-  "playerId": "colum-w-n2",
-  "name": "Margot Phanthala",
-  "teamId": "colum-w",
-  "gender": "women",
-  "opponent": "Sana Garakani",
-  "event": "W15 Monastir",
-  "date": "2026-12-29",
-  "day": "tomorrow"
- },
- {
-  "playerId": "tex-p10",
-  "name": "Mathilde Ngijol-Carré",
-  "teamId": "tex-w",
-  "gender": "women",
-  "opponent": "Eva Zabolotnaia",
-  "event": "W15 Monastir",
-  "date": "2026-12-29",
-  "day": "tomorrow"
- },
- {
   "playerId": "pepp-w-p4",
   "name": "Shihomi Leong",
   "teamId": "pepp-w",
   "gender": "women",
-  "opponent": "Soha Sadiq",
+  "opponent": "Lakshmi Gowda",
   "event": "W35 Pune",
-  "date": "2026-12-29",
-  "day": "tomorrow"
- },
- {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
-  "gender": "women",
-  "opponent": "Zuzanna Bednarz",
-  "event": "W35 Pune",
-  "date": "2026-12-29",
-  "day": "tomorrow"
+  "date": "2026-12-28",
+  "day": "today"
  }
 ];
 
