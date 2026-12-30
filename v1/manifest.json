@@ -1,5 +1,5 @@
 {
- "version": "9b3e015e5b",
+ "version": "744f266b4d",
  "asOf": "2026-12-30",
  "files": {
   "proRankings.js": {
@@ -39,12 +39,12 @@
    "bytes": 597
   },
   "drawFixtures.js": {
-   "hash": "2989120a88",
-   "bytes": 11339
+   "hash": "1985f4f0fa",
+   "bytes": 3238
   },
   "proDraws.js": {
-   "hash": "b5323f87bc",
-   "bytes": 292302
+   "hash": "352dc554bd",
+   "bytes": 50008
   },
   "doublesRecords.js": {
    "hash": "47e70f8b9d",
@@ -75,8 +75,8 @@
    "bytes": 367
   },
   "recentProEvents.js": {
-   "hash": "4874b6c1f7",
-   "bytes": 36901
+   "hash": "143c6fa979",
+   "bytes": 39489
   }
  }
 }

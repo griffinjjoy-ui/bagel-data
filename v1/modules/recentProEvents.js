@@ -18,7 +18,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Ana Avramovic",
-     "score": "6-3 6-1"
+     "score": "6-3 6-1",
+     "st": ",,,5,9,33,51|,,,1,2,21,48"
     },
     {
      "id": "cd-itf_kM10WbzB5g",
@@ -27,7 +28,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": false,
      "opponent": "Marie Mettraux",
-     "score": "7-5 3-6 6-0"
+     "score": "7-5 3-6 6-0",
+     "st": ",,,2,9,52,92|,,,5,14,57,89"
     }
    ],
    "reached": "Second",
@@ -49,7 +51,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Monique Barry",
-     "score": "6-1 6-4"
+     "score": "6-1 6-4",
+     "st": ",,,5,12,35,53|,,,2,8,22,50"
     },
     {
      "id": "cd-itf_AuWf1jASoU",
@@ -58,7 +61,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": false,
      "opponent": "Aoi Ito",
-     "score": "2-6 7-5 6-0"
+     "score": "2-6 7-5 6-0",
+     "st": ",,,4,5,39,76|,,,6,12,43,76"
     }
    ],
    "reached": "Second",
@@ -107,7 +111,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Oleksandr Ovcharenko",
-     "score": "6-2 2-6 7-6(3)"
+     "score": "6-2 2-6 7-6(3)",
+     "st": ",,,7,13,43,88|,,,7,11,51,98"
     }
    ],
    "reached": "First",
@@ -129,7 +134,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Diogo Marques",
-     "score": "6-2 3-6 6-2"
+     "score": "6-2 3-6 6-2",
+     "st": ",,,2,6,50,93|,,,5,11,55,90"
     }
    ],
    "reached": "First",
@@ -202,7 +208,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Anna Zyryanova",
-     "score": "6-3 7-6(3)"
+     "score": "6-3 7-6(3)",
+     "st": ",,,4,7,49,80|,,,3,9,33,65"
     },
     {
      "id": "cd-itf_Fz0rWmlkD2",
@@ -262,7 +269,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Luciana Moyano",
-     "score": "6-4 6-3"
+     "score": "6-4 6-3",
+     "st": ",,,4,7,40,67|,,,2,4,31,61"
     },
     {
      "id": "cd-itf_V9u1EXj5Uy",
@@ -271,7 +279,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": true,
      "opponent": "Bianca Jolie Fernandez",
-     "score": "5-7 6-4 6-2"
+     "score": "5-7 6-4 6-2",
+     "st": ",,,7,16,63,117|,,,5,14,52,103"
     },
     {
      "id": "cd-itf_GIjHRrg9Rw",
@@ -280,7 +289,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "QF",
      "won": false,
      "opponent": "Lan Mi",
-     "score": "6-3 6-1"
+     "score": "6-3 6-1",
+     "st": ",,,1,5,26,54|,,,4,10,34,55"
     }
    ],
    "reached": "QF",
@@ -333,7 +343,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Stefano Chappuis",
-     "score": "6-3 6-1"
+     "score": "6-3 6-1",
+     "st": ",,,6,9,28,45|,,,2,6,16,46"
     },
     {
      "id": "cd-itf_cgwznmzdde",
@@ -373,7 +384,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Nicolas Tepmahc",
-     "score": "6-3 6-4"
+     "score": "6-3 6-4",
+     "st": ",,,3,6,30,62|,,,5,12,35,61"
     }
    ],
    "reached": "First",
@@ -404,7 +416,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": false,
      "opponent": "Gabriele Crivellaro",
-     "score": "6-2 6-4"
+     "score": "6-2 6-4",
+     "st": ",,,2,7,28,55|,,,5,8,37,60"
     }
    ],
    "reached": "Second",
@@ -457,7 +470,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Connor Doig",
-     "score": "6-7(6) 6-2 6-3"
+     "score": "6-7(6) 6-2 6-3",
+     "st": ",,,6,12,68,109|,,,2,11,55,99"
     },
     {
      "id": "cd-itf_j3kfMd0H3k",
@@ -466,7 +480,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": false,
      "opponent": "Kasra Rahmani",
-     "score": "7-6(3) 6-4"
+     "score": "7-6(3) 6-4",
+     "st": ",,,1,2,44,67|,,,2,3,49,67"
     }
    ],
    "reached": "Second",
@@ -577,7 +592,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Heorhii Shylov",
-     "score": "6-3 6-4"
+     "score": "6-3 6-4",
+     "st": ",,,4,11,20,49|,,,6,8,40,72"
     }
    ],
    "reached": "First",
@@ -621,7 +637,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Murkel Alejandro Dellien Velasco",
-     "score": "6-1 0-6 6-3"
+     "score": "6-1 0-6 6-3",
+     "st": "58.7,5,7,5,9,39,63|57.5,4,5,4,6,37,73"
     },
     {
      "id": "cd-m_2026_4923265",
@@ -630,7 +647,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": true,
      "opponent": "Lucas Andrade Da Silva",
-     "score": "6-3 3-6 6-3"
+     "score": "6-3 3-6 6-3",
+     "st": "55.6,15,4,4,5,48,72|65.5,3,9,3,3,49,84"
     },
     {
      "id": "cd-m_2026_4924084",
@@ -639,7 +657,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "QF",
      "won": false,
      "opponent": "Bruno Fernandez",
-     "score": "6-3 1-6 7-6(6)"
+     "score": "6-3 1-6 7-6(6)",
+     "st": "59.57,4,5,5,10,53,94|50.47,6,10,4,7,58,107"
     }
    ],
    "reached": "QF",
@@ -661,7 +680,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Kashish Bhatia",
-     "score": "6-2 6-2"
+     "score": "6-2 6-2",
+     "st": ",,,5,8,32,49|,,,1,3,27,57"
     }
    ],
    "reached": "First",
@@ -681,7 +701,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Sandeepti Singh Rao",
-     "score": "6-3 6-4"
+     "score": "6-3 6-4",
+     "st": ",,,7,16,35,69|,,,4,9,37,84"
     },
     {
      "id": "cd-itf_9DGmGd0Hsa",
@@ -690,7 +711,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": true,
      "opponent": "Elina Nepliy",
-     "score": "6-1 7-5"
+     "score": "6-1 7-5",
+     "st": ",,,7,10,36,60|,,,4,5,23,59"
     },
     {
      "id": "cd-itf_fiJnrQFCAV",
@@ -699,7 +721,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "QF",
      "won": false,
      "opponent": "Ella Seidel",
-     "score": "6-4 6-2"
+     "score": "6-4 6-2",
+     "st": ",,,4,5,19,55|,,,7,10,30,57"
     }
    ],
    "reached": "QF",
@@ -721,7 +744,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Hiroko Kuwata",
-     "score": "6-4 6-1"
+     "score": "6-4 6-1",
+     "st": ",,,7,7,26,49|,,,4,8,13,44"
     }
    ],
    "reached": "First",
@@ -743,7 +767,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Ksenia Krupenina",
-     "score": "6-3 6-0"
+     "score": "6-3 6-0",
+     "st": ",,,6,13,26,37|,,,1,3,26,63"
     },
     {
      "id": "cd-itf_aG3rWukLCs",
@@ -783,7 +808,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Ashley Lahey",
-     "score": "6-1 6-2"
+     "score": "6-1 6-2",
+     "st": ",,,0,2,24,51|,,,4,11,36,48"
     }
    ],
    "reached": "First",
@@ -827,7 +853,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Q1",
      "won": true,
      "opponent": "Arthur Bouquier",
-     "score": "4-6 7-5 6-3"
+     "score": "4-6 7-5 6-3",
+     "st": "55.2,6,1,3,9,64,87|56.7,8,8,2,6,59,90"
     },
     {
      "id": "cd-m_2026_4921564",
@@ -836,7 +863,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Q2",
      "won": false,
      "opponent": "Kai Wehnelt",
-     "score": "7-6(5) 7-5"
+     "score": "7-6(5) 7-5",
+     "st": "54.8,5,0,2,3,46,73|60.6,9,6,3,7,47,66"
     }
    ],
    "reached": "Q2",
@@ -867,7 +895,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": false,
      "opponent": "Fitriadi M Rifqi",
-     "score": "6-3 6-4"
+     "score": "6-3 6-4",
+     "st": ",,,2,3,40,74|,,,4,12,39,61"
     }
    ],
    "reached": "Second",
@@ -916,7 +945,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Mark Tsetlin",
-     "score": "6-0 6-3"
+     "score": "6-0 6-3",
+     "st": ",,,5,13,28,35|,,,0,0,29,58"
     },
     {
      "id": "cd-itf_jyEdp9XIfP",
@@ -945,7 +975,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Mohamed Amin Oueslati",
-     "score": "6-1 6-1"
+     "score": "6-1 6-1",
+     "st": ",,,6,9,29,40|,,,1,3,17,46"
     },
     {
      "id": "cd-itf_POYprH6sjh",
@@ -954,7 +985,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": true,
      "opponent": "Remy Dugardin",
-     "score": "6-4 6-2"
+     "score": "6-4 6-2",
+     "st": ",,,3,11,36,48|,,,0,0,35,61"
     },
     {
      "id": "cd-itf_uNmDac3oEZ",
@@ -963,7 +995,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "QF",
      "won": true,
      "opponent": "Roan Jones",
-     "score": "6-0 6-4"
+     "score": "6-0 6-4",
+     "st": ",,,4,11,37,56|,,,0,4,26,50"
     },
     {
      "id": "cd-itf_6zxc2cLL5b",
@@ -972,7 +1005,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "SF",
      "won": false,
      "opponent": "Ryan Peniston",
-     "score": "6-4 3-6 6-1"
+     "score": "6-4 3-6 6-1",
+     "st": ",,,2,7,47,80|,,,4,5,52,79"
     }
    ],
    "reached": "SF",
@@ -1012,7 +1046,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Ma Ruoxi",
-     "score": "7-6(12) 6-1"
+     "score": "7-6(12) 6-1",
+     "st": ",,,4,6,31,70|,,,7,10,40,72"
     }
    ],
    "reached": "First",
@@ -1034,7 +1069,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Oriol Roca Batalla",
-     "score": "6-2 6-2"
+     "score": "6-2 6-2",
+     "st": "58.2,0,2,0,1,27,55|69.6,3,1,4,9,34,46"
     }
    ],
    "reached": "First",
@@ -1056,7 +1092,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Kai Milburn",
-     "score": "6-3 6-2"
+     "score": "6-3 6-2",
+     "st": ",,,5,9,37,63|,,,2,6,22,51"
     },
     {
      "id": "cd-itf_rGbvW6kRSH",
@@ -1065,7 +1102,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": false,
      "opponent": "Hayden Jones",
-     "score": "6-3 2-6 6-2"
+     "score": "6-3 2-6 6-2",
+     "st": ",,,5,9,44,83|,,,6,13,46,80"
     }
    ],
    "reached": "Second",
@@ -1087,7 +1125,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Leyton Rivera",
-     "score": "6-4 6-4"
+     "score": "6-4 6-4",
+     "st": ",,,4,5,37,61|,,,2,9,35,66"
     },
     {
      "id": "cd-itf_XenhGyKkmu",
@@ -1105,7 +1144,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "QF",
      "won": false,
      "opponent": "Ivan Gakhov",
-     "score": "6-4 6-3"
+     "score": "6-4 6-3",
+     "st": ",,,2,6,27,53|,,,4,6,41,64"
     }
    ],
    "reached": "QF",
@@ -1127,7 +1167,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Q1",
      "won": true,
      "opponent": "Eva Lozitskaya",
-     "score": "6-0 6-0"
+     "score": "6-0 6-0",
+     "st": ",,,6,9,24,29|,,,0,0,10,36"
     },
     {
      "id": "cd-wta_2026_ecwkn5fpajfju5m7i3xe2t_801",
@@ -1145,7 +1186,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Yanan Hou",
-     "score": "6-0 6-4"
+     "score": "6-0 6-4",
+     "st": ",,,7,16,26,49|,,,3,5,19,53"
     },
     {
      "id": "cd-itf_ZUdOt57HqX",
@@ -1154,7 +1196,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "Second",
      "won": true,
      "opponent": "Kayo Nishimura",
-     "score": "7-5 6-2"
+     "score": "7-5 6-2",
+     "st": ",,,9,13,25,57|,,,6,8,13,52"
     },
     {
      "id": "cd-itf_geSZSVSMJy",
@@ -1163,7 +1206,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "QF",
      "won": false,
      "opponent": "Jia Jing Lu",
-     "score": "4-6 6-4 6-0"
+     "score": "4-6 6-4 6-0",
+     "st": ",,,6,12,42,97|,,,9,14,43,82"
     }
    ],
    "reached": "QF",
@@ -1267,7 +1311,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": false,
      "opponent": "Tadeo Meneo",
-     "score": "7-6(5) 6-2"
+     "score": "7-6(5) 6-2",
+     "st": ",,,2,7,40,77|,,,4,9,48,78"
     }
    ],
    "reached": "First",
@@ -1322,7 +1367,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": true,
      "opponent": "Beatris Spasova",
-     "score": "6-0 3-6 6-1"
+     "score": "6-0 3-6 6-1",
+     "st": ",,,7,10,42,74|,,,3,9,31,72"
     }
    ],
    "reached": "First",
@@ -1345,7 +1391,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": false,
      "opponent": "Valeriia Artemeva",
-     "score": "7-5 4-6 6-3"
+     "score": "7-5 4-6 6-3",
+     "st": ",,,8,14,47,105|,,,10,21,47,98"
     }
    ],
    "reached": "First",
@@ -1395,7 +1442,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "Second",
      "won": false,
      "opponent": "Miriana Tona",
-     "score": "6-0 6-4"
+     "score": "6-0 6-4",
+     "st": ",,,2,7,16,42|,,,6,7,33,55"
     }
    ],
    "reached": "Second",
@@ -1535,7 +1583,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": false,
      "opponent": "Carolina Bohrer Martins",
-     "score": "6-4 6-4"
+     "score": "6-4 6-4",
+     "st": ",,,4,6,30,69|,,,6,15,36,65"
     }
    ],
    "reached": "First",
@@ -1558,7 +1607,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "Q1",
      "won": true,
      "opponent": "Aidan McHugh",
-     "score": "6-3 6-4"
+     "score": "6-3 6-4",
+     "st": "59.6,7,0,2,11,41,52|63.5,2,4,0,1,43,74"
     },
     {
      "id": "cd-m_2026_4921594",
@@ -1567,7 +1617,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "Q2",
      "won": false,
      "opponent": "Andrea Colombo",
-     "score": "7-6(3) 7-6(4)"
+     "score": "7-6(3) 7-6(4)",
+     "st": "72.2,15,1,1,1,53,79|73.8,13,3,1,2,57,80"
     },
     {
      "id": "cd-m_2026_4922356",
@@ -1576,7 +1627,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": true,
      "opponent": "Kai Wehnelt",
-     "score": "6-2 4-6 6-4"
+     "score": "6-2 4-6 6-4",
+     "st": "61.6,12,1,3,12,59,86|60,13,5,1,3,55,85"
     },
     {
      "id": "cd-m_2026_4923812",
@@ -1585,7 +1637,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "Second",
      "won": false,
      "opponent": "Stefano Travaglia",
-     "score": "6-1 6-7(5) 6-3"
+     "score": "6-1 6-7(5) 6-3",
+     "st": "64.5,10,7,1,5,63,107|53.2,11,6,4,13,66,94"
     }
    ],
    "reached": "Second",
@@ -1608,7 +1661,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": true,
      "opponent": "Lachlan Vickery",
-     "score": "6-3 2-6 6-2"
+     "score": "6-3 2-6 6-2",
+     "st": ",,,5,10,49,86|,,,4,8,41,75"
     },
     {
      "id": "cd-itf_EYNuxWELTr",
@@ -1617,7 +1671,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "Second",
      "won": true,
      "opponent": "Reece Falck",
-     "score": "6-4 7-5"
+     "score": "6-4 7-5",
+     "st": ",,,7,14,37,67|,,,5,11,33,79"
     },
     {
      "id": "cd-itf_Jule6Itv6G",
@@ -1731,7 +1786,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": false,
      "opponent": "Seong Chan Hong",
-     "score": "6-3 7-6(3)"
+     "score": "6-3 7-6(3)",
+     "st": "70.9,6,1,0,2,48,79|55.9,4,1,2,6,47,59"
     }
    ],
    "reached": "First",
@@ -1754,7 +1810,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": false,
      "opponent": "Ivan Gakhov",
-     "score": "6-1 6-0"
+     "score": "6-1 6-0",
+     "st": ",,,0,1,14,39|,,,5,9,29,36"
     }
    ],
    "reached": "First",
@@ -1777,7 +1834,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": true,
      "opponent": "Francesca Maguina Bunikowska",
-     "score": "6-1 6-1"
+     "score": "6-1 6-1",
+     "st": ",,,6,12,27,43|,,,1,2,15,44"
     },
     {
      "id": "cd-itf_YLhavaY2gU",
@@ -1786,7 +1844,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "Second",
      "won": false,
      "opponent": "Victoria Rodriguez",
-     "score": "6-1 6-2"
+     "score": "6-1 6-2",
+     "st": ",,,0,7,26,58|,,,5,7,39,61"
     }
    ],
    "reached": "Second",
@@ -1809,7 +1868,8 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "round": "First",
      "won": false,
      "opponent": "Chen Dong",
-     "score": "6-2 4-6 6-3"
+     "score": "6-2 4-6 6-3",
+     "st": ",,,3,3,47,89|,,,6,12,53,86"
     }
    ],
    "reached": "First",
