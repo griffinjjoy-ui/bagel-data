@@ -2,4 +2,1819 @@
 // Events with a match inside 16 days; rides the §222 remote
 // feed and merges over the baked §355 shards at render.
 export const recentAsOf = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?.recentAsOf ?? "2026-12-30";
-export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?.recentProEvents ?? {};
+export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?.recentProEvents ?? {
+ "aub-p1": [
+  {
+   "key": "829686266",
+   "name": "W50 Punta Cana",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_9ONSGHL6nD",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Ana Avramovic",
+     "score": "6-3 6-1"
+    },
+    {
+     "id": "cd-itf_kM10WbzB5g",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Marie Mettraux",
+     "score": "7-5 3-6 6-0"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "aub-p3": [
+  {
+   "key": "857197857",
+   "name": "W50 Tauranga",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_i3RVGR1vmt",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Monique Barry",
+     "score": "6-1 6-4"
+    },
+    {
+     "id": "cd-itf_AuWf1jASoU",
+     "date": "2026-12-16",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Aoi Ito",
+     "score": "2-6 7-5 6-0"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "clem-m-p4": [
+  {
+   "key": "824171872",
+   "name": "M25 Monastir",
+   "date": "2026-12-15",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn9_701",
+     "date": "2026-12-15",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Jude Dixon",
+     "score": "6-0 6-1"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn9_801",
+     "date": "2026-12-15",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Mahmoud salim Gannouni",
+     "score": "6-0 6-0"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn9_901",
+     "date": "2026-12-15",
+     "roundId": 3,
+     "round": "Q3",
+     "won": true,
+     "opponent": "Liviu Popirlan",
+     "score": "6-1 6-1"
+    },
+    {
+     "id": "cd-itf_cfQZP4CkoA",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Oleksandr Ovcharenko",
+     "score": "6-2 2-6 7-6(3)"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "fla-m-n1": [
+  {
+   "key": "824171872",
+   "name": "M25 Monastir",
+   "date": "2026-12-15",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_KyvoqkYERl",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Diogo Marques",
+     "score": "6-2 3-6 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "fla-m-p9": [
+  {
+   "key": "806565511",
+   "name": "M15 Antalya",
+   "date": "2026-12-20",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_mkVdpymir9",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Matteo Caravelli",
+     "score": "6-3 6-2"
+    },
+    {
+     "id": "cd-itf_Xu92fuMHYF",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Ali Yazdani",
+     "score": "7-5 6-2"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  },
+  {
+   "key": "806565510",
+   "name": "M15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_6lmN05rAdl",
+     "date": "2026-12-17",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Gabriele Maria Noce",
+     "score": "6-2 6-1"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "fla-p8": [
+  {
+   "key": "844097946",
+   "name": "W15 Antalya",
+   "date": "2026-12-20",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_q61l5vlg3t",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Anna Zyryanova",
+     "score": "6-3 7-6(3)"
+    },
+    {
+     "id": "cd-itf_Fz0rWmlkD2",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Laura Boehner",
+     "score": "6-2 6-2"
+    },
+    {
+     "id": "cd-itf_CZ7rVITIHI",
+     "date": "2026-12-25",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Andreea Prisacariu",
+     "score": "6-2 6-4"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  },
+  {
+   "key": "844097947",
+   "name": "W15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_U2MBuGx05d",
+     "date": "2026-12-17",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Emily Victoria Eigelsbach",
+     "score": "6-7(6) 6-4 7-5"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "fla-w-n2": [
+  {
+   "key": "872602960",
+   "name": "W35 Lima",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_fPPOQxIvmR",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Luciana Moyano",
+     "score": "6-4 6-3"
+    },
+    {
+     "id": "cd-itf_V9u1EXj5Uy",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Bianca Jolie Fernandez",
+     "score": "5-7 6-4 6-2"
+    },
+    {
+     "id": "cd-itf_GIjHRrg9Rw",
+     "date": "2026-12-18",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Lan Mi",
+     "score": "6-3 6-1"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  }
+ ],
+ "hou-w-p4": [
+  {
+   "key": "845025987",
+   "name": "W15 Monastir",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fpd3nmcyn7ip0yvd_811",
+     "date": "2026-12-21",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Maja Michna",
+     "score": "6-7(5) 6-2 10-5"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fpd3nmcyn7ip0yvd_906",
+     "date": "2026-12-22",
+     "roundId": 3,
+     "round": "Q3",
+     "won": false,
+     "opponent": "Eva Zabolotnaia",
+     "score": "7-6(9) 6-0"
+    }
+   ],
+   "reached": "Q3",
+   "reachedTone": "neutral"
+  }
+ ],
+ "lsu-m-p4": [
+  {
+   "key": "854968652",
+   "name": "M25 Lima",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_ytXjh1koaW",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Stefano Chappuis",
+     "score": "6-3 6-1"
+    },
+    {
+     "id": "cd-itf_cgwznmzdde",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Vito Antonio Darderi",
+     "score": "7-6(8) 3-0 ret."
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "mem-m-p3": [
+  {
+   "key": "813109722",
+   "name": "M15 Monastir",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn8_801",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Kristijonas Milasauskas",
+     "score": "2-1 ret."
+    },
+    {
+     "id": "cd-itf_yhbBlcBWZU",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Nicolas Tepmahc",
+     "score": "6-3 6-4"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "miami-m-n3": [
+  {
+   "key": "854968652",
+   "name": "M25 Lima",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_kG3vBu05cS",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Volodymyr Gurenko",
+     "score": "6-1 1-0 ret."
+    },
+    {
+     "id": "cd-itf_Li1oJ4ba21",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Gabriele Crivellaro",
+     "score": "6-2 6-4"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "mich-w-n1": [
+  {
+   "key": "829686266",
+   "name": "W50 Punta Cana",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fp651cgzsvvh2av9_708",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Arianna Paradas",
+     "score": "6-1 6-1"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fp651cgzsvvh2av9_804",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": false,
+     "opponent": "Thaisa Grana Pedretti",
+     "score": "6-2 6-2"
+    }
+   ],
+   "reached": "Q2",
+   "reachedTone": "neutral"
+  }
+ ],
+ "miss-m-p2": [
+  {
+   "key": "824171872",
+   "name": "M25 Monastir",
+   "date": "2026-12-15",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_hHTEx0hexa",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Connor Doig",
+     "score": "6-7(6) 6-2 6-3"
+    },
+    {
+     "id": "cd-itf_j3kfMd0H3k",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Kasra Rahmani",
+     "score": "7-6(3) 6-4"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "miss-p7": [
+  {
+   "key": "844097947",
+   "name": "W15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fpd3o62gxh8b9ikl_809",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Yevheniia Zelenska",
+     "score": "6-1 6-2"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fpd3o62gxh8b9ikl_905",
+     "date": "2026-12-16",
+     "roundId": 3,
+     "round": "Q3",
+     "won": false,
+     "opponent": "Patricia Maria Tig",
+     "score": "6-4 6-2"
+    },
+    {
+     "id": "cd-itf_swwJFl9xGN",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Andreea Prisacariu",
+     "score": "6-1 7-6(5)"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "ncst-m-fp116": [
+  {
+   "key": "806565510",
+   "name": "M15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rpyyeqqfuxkccat_728",
+     "date": "2026-12-14",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Mustapha El Natour",
+     "score": "6-3 6-2"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyyeqqfuxkccat_814",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Kerem Tufekci",
+     "score": "6-2 6-2"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyyeqqfuxkccat_907",
+     "date": "2026-12-16",
+     "roundId": 3,
+     "round": "Q3",
+     "won": true,
+     "opponent": "Matteo Mura",
+     "score": "6-3 7-5"
+    },
+    {
+     "id": "cd-itf_0MT5DeZ4Tc",
+     "date": "2026-12-17",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Dinko Dinev",
+     "score": "6-1 3-6 6-1"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "okst-m-p3": [
+  {
+   "key": "806565511",
+   "name": "M15 Antalya",
+   "date": "2026-12-20",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_644NBTSoQq",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Heorhii Shylov",
+     "score": "6-3 6-4"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "ou-m-n1": [
+  {
+   "key": "806565510",
+   "name": "M15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_zjtWhbd9MN",
+     "date": "2026-12-17",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Ali Yazdani",
+     "score": "6-2 2-0 ret."
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "ou-m-n4": [
+  {
+   "key": "893279118",
+   "name": "La Paz Challenger",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "cd-m_2026_4921402",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Murkel Alejandro Dellien Velasco",
+     "score": "6-1 0-6 6-3"
+    },
+    {
+     "id": "cd-m_2026_4923265",
+     "date": "2026-12-16",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Lucas Andrade Da Silva",
+     "score": "6-3 3-6 6-3"
+    },
+    {
+     "id": "cd-m_2026_4924084",
+     "date": "2026-12-18",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Bruno Fernandez",
+     "score": "6-3 1-6 7-6(6)"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  }
+ ],
+ "ou-w-n3": [
+  {
+   "key": "859622088",
+   "name": "W35 Pune",
+   "date": "2026-12-29",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_zaPn3TWs6X",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Kashish Bhatia",
+     "score": "6-2 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  },
+  {
+   "key": "872184759",
+   "name": "W35 Pune",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_m26YB9bLBw",
+     "date": "2026-12-22",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Sandeepti Singh Rao",
+     "score": "6-3 6-4"
+    },
+    {
+     "id": "cd-itf_9DGmGd0Hsa",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Elina Nepliy",
+     "score": "6-1 7-5"
+    },
+    {
+     "id": "cd-itf_fiJnrQFCAV",
+     "date": "2026-12-25",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Ella Seidel",
+     "score": "6-4 6-2"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  }
+ ],
+ "pepp-w-p4": [
+  {
+   "key": "859622088",
+   "name": "W35 Pune",
+   "date": "2026-12-29",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_CTWO7qKKm5",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Hiroko Kuwata",
+     "score": "6-4 6-1"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "pepp-w-p5": [
+  {
+   "key": "844097946",
+   "name": "W15 Antalya",
+   "date": "2026-12-20",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_bxA5LeuItw",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Ksenia Krupenina",
+     "score": "6-3 6-0"
+    },
+    {
+     "id": "cd-itf_aG3rWukLCs",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Nehir Dogan",
+     "score": "6-2 6-1"
+    },
+    {
+     "id": "cd-itf_sTxWg8DWYg",
+     "date": "2026-12-25",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Adelina Lachinova",
+     "score": "2-6 6-4 6-3"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  }
+ ],
+ "sc-w-n2": [
+  {
+   "key": "857197857",
+   "name": "W50 Tauranga",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_SxMPV4SG3Z",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Ashley Lahey",
+     "score": "6-1 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "stan-m-p5": [
+  {
+   "key": "846507876",
+   "name": "M15 Singapore",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_4NGWk1NDSB",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Maximilian Marterer",
+     "score": "6-1 6-1"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "tamu-m-p4": [
+  {
+   "key": "895682089",
+   "name": "Guanzate Challenger",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "cd-m_2026_4921300",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Arthur Bouquier",
+     "score": "4-6 7-5 6-3"
+    },
+    {
+     "id": "cd-m_2026_4921564",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": false,
+     "opponent": "Kai Wehnelt",
+     "score": "7-6(5) 7-5"
+    }
+   ],
+   "reached": "Q2",
+   "reachedTone": "neutral"
+  }
+ ],
+ "tamu-m-p8": [
+  {
+   "key": "879192920",
+   "name": "M15 Bali",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_TXWK746kbG",
+     "date": "2026-12-22",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Yuto Oki",
+     "score": "6-3 7-6(4)"
+    },
+    {
+     "id": "cd-itf_wwrtFTp4N1",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Fitriadi M Rifqi",
+     "score": "6-3 6-4"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "tex-m-n2": [
+  {
+   "key": "813109723",
+   "name": "M15 Monastir",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sna_705",
+     "date": "2026-12-20",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Jude Dixon",
+     "score": "6-4 6-2"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sna_803",
+     "date": "2026-12-22",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Francisco Montana",
+     "score": "6-2 6-4"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sna_902",
+     "date": "2026-12-22",
+     "roundId": 3,
+     "round": "Q3",
+     "won": true,
+     "opponent": "Leon Peranovic",
+     "score": "6-2 6-4"
+    },
+    {
+     "id": "cd-itf_vsmXjJwTW9",
+     "date": "2026-12-24",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Mark Tsetlin",
+     "score": "6-0 6-3"
+    },
+    {
+     "id": "cd-itf_jyEdp9XIfP",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Kris Van Wyk",
+     "score": "4-6 6-2 6-3"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  },
+  {
+   "key": "813109722",
+   "name": "M15 Monastir",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_xsDffs4UKX",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Mohamed Amin Oueslati",
+     "score": "6-1 6-1"
+    },
+    {
+     "id": "cd-itf_POYprH6sjh",
+     "date": "2026-12-16",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Remy Dugardin",
+     "score": "6-4 6-2"
+    },
+    {
+     "id": "cd-itf_uNmDac3oEZ",
+     "date": "2026-12-17",
+     "roundId": 9,
+     "round": "QF",
+     "won": true,
+     "opponent": "Roan Jones",
+     "score": "6-0 6-4"
+    },
+    {
+     "id": "cd-itf_6zxc2cLL5b",
+     "date": "2026-12-18",
+     "roundId": 10,
+     "round": "SF",
+     "won": false,
+     "opponent": "Ryan Peniston",
+     "score": "6-4 3-6 6-1"
+    }
+   ],
+   "reached": "SF",
+   "reachedTone": "green"
+  }
+ ],
+ "tex-p10": [
+  {
+   "key": "845025987",
+   "name": "W15 Monastir",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fpd3nmcyn7ip0yvd_809",
+     "date": "2026-12-21",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Emna Mathlouthi",
+     "score": "6-4 6-0"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fpd3nmcyn7ip0yvd_905",
+     "date": "2026-12-22",
+     "roundId": 3,
+     "round": "Q3",
+     "won": true,
+     "opponent": "Sasha Natalie Chimedza",
+     "score": "2-6 6-4 10-7"
+    },
+    {
+     "id": "cd-itf_8dHmtxaGir",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Ma Ruoxi",
+     "score": "7-6(12) 6-1"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "ucf-m-p7": [
+  {
+   "key": "854620360",
+   "name": "Blumenau Challenger",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "cd-m_2026_4921431",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Oriol Roca Batalla",
+     "score": "6-2 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
+ "uk-m-p5": [
+  {
+   "key": "807971742",
+   "name": "M25 Tauranga",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_tbuGs3OZdL",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Kai Milburn",
+     "score": "6-3 6-2"
+    },
+    {
+     "id": "cd-itf_rGbvW6kRSH",
+     "date": "2026-12-16",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Hayden Jones",
+     "score": "6-3 2-6 6-2"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral"
+  }
+ ],
+ "usf-m-n1": [
+  {
+   "key": "892911429",
+   "name": "M25 Punta Cana",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_z1kSNxLJbb",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Leyton Rivera",
+     "score": "6-4 6-4"
+    },
+    {
+     "id": "cd-itf_XenhGyKkmu",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Enmanuel Munoz",
+     "score": "6-1 6-1"
+    },
+    {
+     "id": "cd-itf_90gOZ4K65N",
+     "date": "2026-12-18",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Ivan Gakhov",
+     "score": "6-4 6-3"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  }
+ ],
+ "uva-w-p8": [
+  {
+   "key": "857197857",
+   "name": "W50 Tauranga",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fpajfju5m7i3xe2t_702",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Eva Lozitskaya",
+     "score": "6-0 6-0"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fpajfju5m7i3xe2t_801",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Ava Beck",
+     "score": "6-1 6-3"
+    },
+    {
+     "id": "cd-itf_AjBW2ZznJ1",
+     "date": "2026-12-14",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Yanan Hou",
+     "score": "6-0 6-4"
+    },
+    {
+     "id": "cd-itf_ZUdOt57HqX",
+     "date": "2026-12-16",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Kayo Nishimura",
+     "score": "7-5 6-2"
+    },
+    {
+     "id": "cd-itf_geSZSVSMJy",
+     "date": "2026-12-17",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Jia Jing Lu",
+     "score": "4-6 6-4 6-0"
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral"
+  }
+ ]
+};
+export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?.recentBegunEvents ?? {
+ "byu-m-n1": [
+  {
+   "key": "813109723",
+   "name": "M15 Monastir",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sna_708",
+     "date": "2026-12-20",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Fedor Dorokhov",
+     "score": "6-4 6-1"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sna_804",
+     "date": "2026-12-22",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Cristian Campese",
+     "score": "7-6(0) 6-4"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sna_902",
+     "date": "2026-12-22",
+     "roundId": 3,
+     "round": "Q3",
+     "won": false,
+     "opponent": "Tomasz Berkieta",
+     "score": "6-2 6-4"
+    }
+   ],
+   "reached": "Q3",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  },
+  {
+   "key": "824171872",
+   "name": "M25 Monastir",
+   "date": "2026-12-15",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn9_728",
+     "date": "2026-12-15",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Luca Fasciani",
+     "score": "6-2 3-6 10-5"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn9_814",
+     "date": "2026-12-15",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Antariksh pratap Ajay Verma",
+     "score": "6-3 6-1"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rpyxv185l7y3sn9_907",
+     "date": "2026-12-15",
+     "roundId": 3,
+     "round": "Q3",
+     "won": false,
+     "opponent": "Josh Manuel",
+     "score": "6-1 6-4"
+    }
+   ],
+   "reached": "Q3",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "dart-m-n2": [
+  {
+   "key": "892454001",
+   "name": "M15 Santiago",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_erJBK6Paxy",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Tadeo Meneo",
+     "score": "7-6(5) 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "fla-m-n2": [
+  {
+   "key": "846507876",
+   "name": "M15 Singapore",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_atLhbmm1Gx",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Noritaka Koizumi",
+     "score": "7-6(3) 7-5"
+    },
+    {
+     "id": "cd-itf_TRpmQSkU6Z",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Karl Kazuma Lee",
+     "score": "4-6 6-4 1-0 ret."
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "mem-w-n1": [
+  {
+   "key": "844097947",
+   "name": "W15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_7jFFZeLnAa",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Beatris Spasova",
+     "score": "6-0 3-6 6-1"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "miami-w-fp320": [
+  {
+   "key": "845025987",
+   "name": "W15 Monastir",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_mthSqQmFvz",
+     "date": "2026-12-24",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Valeriia Artemeva",
+     "score": "7-5 4-6 6-3"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "miz-w-n1": [
+  {
+   "key": "853021462",
+   "name": "W15 Mogi das Cruzes",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fp5aks8mejj7f9hm_702",
+     "date": "2026-12-14",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Dominiquea Romanholi",
+     "score": "7-5 6-0"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fp5aks8mejj7f9hm_801",
+     "date": "2026-12-15",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Maia Manuela Citolino",
+     "score": "6-2 6-1"
+    },
+    {
+     "id": "cd-itf_m9pP8H6IO6",
+     "date": "2026-12-17",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Santos Julia Tolentino",
+     "score": "6-0 6-0"
+    },
+    {
+     "id": "cd-itf_TToK7Ej9UY",
+     "date": "2026-12-18",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Miriana Tona",
+     "score": "6-0 6-4"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "miz-w-n5": [
+  {
+   "key": "853021462",
+   "name": "W15 Mogi das Cruzes",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_iqHn8VzXhK",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Beatriz Nahmias Melo Rodrigues",
+     "score": "5-7 6-3 2-0 ret."
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "okst-m-p10": [
+  {
+   "key": "813109723",
+   "name": "M15 Monastir",
+   "date": "2026-12-20",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_2tyV6YJj2l",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Nicolas Tepmahc",
+     "score": "2-6 6-3 7-5"
+    },
+    {
+     "id": "cd-itf_ZKbdVXsJpX",
+     "date": "2026-12-24",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Roan Jones",
+     "score": "6-2 6-3"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "pur-m-p8": [
+  {
+   "key": "806565511",
+   "name": "M15 Antalya",
+   "date": "2026-12-20",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_X7Szpbo10M",
+     "date": "2026-12-23",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Ali Yazdani",
+     "score": "6-2 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  },
+  {
+   "key": "806565510",
+   "name": "M15 Antalya",
+   "date": "2026-12-14",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_Cw0HUKI2pp",
+     "date": "2026-12-17",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Manuel Mazza",
+     "score": "6-2 6-3"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "tamu-w-n6": [
+  {
+   "key": "829686266",
+   "name": "W50 Punta Cana",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-wta_2026_ecwkn5fp651cgzsvvh2av9_712",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Arantxa Sanchez Bahamon",
+     "score": "6-2 6-0"
+    },
+    {
+     "id": "cd-wta_2026_ecwkn5fp651cgzsvvh2av9_806",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Laetitia Pulchartova",
+     "score": "6-3 6-1"
+    },
+    {
+     "id": "cd-itf_VVMbLzKTbQ",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Carolina Bohrer Martins",
+     "score": "6-4 6-4"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "tcu-m-p1": [
+  {
+   "key": "895682089",
+   "name": "Guanzate Challenger",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "cd-m_2026_4921292",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Aidan McHugh",
+     "score": "6-3 6-4"
+    },
+    {
+     "id": "cd-m_2026_4921594",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": false,
+     "opponent": "Andrea Colombo",
+     "score": "7-6(3) 7-6(4)"
+    },
+    {
+     "id": "cd-m_2026_4922356",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Kai Wehnelt",
+     "score": "6-2 4-6 6-4"
+    },
+    {
+     "id": "cd-m_2026_4923812",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Stefano Travaglia",
+     "score": "6-1 6-7(5) 6-3"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "tenn-m-n4": [
+  {
+   "key": "807971742",
+   "name": "M25 Tauranga",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_F8nItEo0LA",
+     "date": "2026-12-14",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Lachlan Vickery",
+     "score": "6-3 2-6 6-2"
+    },
+    {
+     "id": "cd-itf_EYNuxWELTr",
+     "date": "2026-12-16",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Reece Falck",
+     "score": "6-4 7-5"
+    },
+    {
+     "id": "cd-itf_Jule6Itv6G",
+     "date": "2026-12-17",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Hayden Jones",
+     "score": "4-3 ret."
+    }
+   ],
+   "reached": "QF",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "uab-m-p6": [
+  {
+   "key": "892454001",
+   "name": "M15 Santiago",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rij14iqyjhe59ca_728",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Jose Luis Constantino Zenteno Puentes",
+     "score": "6-1 6-1"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rij14iqyjhe59ca_814",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Mateo Branc",
+     "score": "6-2 6-2"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rij14iqyjhe59ca_907",
+     "date": "2026-12-15",
+     "roundId": 3,
+     "round": "Q3",
+     "won": false,
+     "opponent": "Lautaro Correa Beguerie",
+     "score": "6-4 6-4"
+    }
+   ],
+   "reached": "Q3",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "ucla-m-n3": [
+  {
+   "key": "892454001",
+   "name": "M15 Santiago",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-atp_2026_e940m29rij14iqyjhe59ca_701",
+     "date": "2026-12-13",
+     "roundId": 1,
+     "round": "Q1",
+     "won": true,
+     "opponent": "Nicolas Rebolledo Renjifo",
+     "score": "6-1 6-0"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rij14iqyjhe59ca_801",
+     "date": "2026-12-14",
+     "roundId": 2,
+     "round": "Q2",
+     "won": true,
+     "opponent": "Bruno Renato Temi",
+     "score": "6-0 6-2"
+    },
+    {
+     "id": "cd-atp_2026_e940m29rij14iqyjhe59ca_901",
+     "date": "2026-12-15",
+     "roundId": 3,
+     "round": "Q3",
+     "won": false,
+     "opponent": "Jose Alan Barreiro",
+     "score": "0-6 6-3 10-6"
+    }
+   ],
+   "reached": "Q3",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "ucla-m-p10": [
+  {
+   "key": "845679040",
+   "name": "Nonthaburi Challenger",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "Challenger",
+   "matches": [
+    {
+     "id": "cd-m_2026_4922028",
+     "date": "2026-12-15",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Seong Chan Hong",
+     "score": "6-3 7-6(3)"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "uga-m-n7": [
+  {
+   "key": "892911429",
+   "name": "M25 Punta Cana",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_nLqUspbbrE",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Ivan Gakhov",
+     "score": "6-1 6-0"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "uga-w-n4": [
+  {
+   "key": "872602960",
+   "name": "W35 Lima",
+   "date": "2026-12-13",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_lQSkVfXVaw",
+     "date": "2026-12-16",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Francesca Maguina Bunikowska",
+     "score": "6-1 6-1"
+    },
+    {
+     "id": "cd-itf_YLhavaY2gU",
+     "date": "2026-12-17",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Victoria Rodriguez",
+     "score": "6-1 6-2"
+    }
+   ],
+   "reached": "Second",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ],
+ "usf-m-n3": [
+  {
+   "key": "807971742",
+   "name": "M25 Tauranga",
+   "date": "2026-12-13",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_p3p6Rq7bOU",
+     "date": "2026-12-14",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Chen Dong",
+     "score": "6-2 4-6 6-3"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  }
+ ]
+};

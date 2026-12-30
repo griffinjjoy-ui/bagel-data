@@ -4,16 +4,6 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "temple-m-n1",
-  "name": "Adrien Ducruet",
-  "teamId": "temple-m",
-  "gender": "men",
-  "opponent": "Azuma Visaya",
-  "event": "M25 Bali",
-  "date": "2026-12-30",
-  "day": "today"
- },
- {
   "playerId": "fla-m-n1",
   "name": "Alaa Trifi",
   "teamId": "fla-m",
