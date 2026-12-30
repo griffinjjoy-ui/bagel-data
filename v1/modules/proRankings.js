@@ -18,7 +18,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 4,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -32,7 +32,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 10,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -60,7 +60,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 19,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -74,7 +74,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 22,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -88,7 +88,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 26,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -116,7 +116,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 34,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -144,7 +144,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 52,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -158,7 +158,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 57,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -186,7 +186,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 66,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -200,7 +200,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 67,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -228,7 +228,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 89,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -242,7 +242,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 90,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -270,7 +270,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 96,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -284,7 +284,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 99,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -299,7 +299,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "change": 0,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -327,7 +327,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 109,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -341,7 +341,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 114,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -355,7 +355,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 124,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -383,7 +383,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 144,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -397,7 +397,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 152,
   "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -411,7 +411,7 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "position": 153,
   "change": 0,
   "weeks": 8,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -422,10 +422,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 166,
-  "change": -1,
+  "position": 165,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -450,10 +450,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 179,
-  "change": -1,
+  "position": 178,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -464,10 +464,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 180,
-  "change": -1,
+  "position": 179,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -492,10 +492,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 188,
-  "change": 0,
+  "position": 187,
+  "change": 1,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -506,10 +506,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 192,
-  "change": -1,
+  "position": 191,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -520,24 +520,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 193,
-  "change": -1,
+  "position": 192,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "ucla-m-h15",
-  "name": "Keegan Smith",
-  "teamId": "ucla-m",
-  "teamName": "UCLA",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 195,
-  "change": -1,
-  "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -548,10 +534,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 199,
-  "change": -1,
+  "position": 197,
+  "change": 2,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -562,10 +548,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 201,
-  "change": -1,
+  "position": 199,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -583,6 +569,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "ucla-m-h15",
+  "name": "Keegan Smith",
+  "teamId": "ucla-m",
+  "teamName": "UCLA",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 202,
+  "change": -7,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "osu-m-h11",
   "name": "Jeff Wolf",
   "teamId": "osu-m",
@@ -590,10 +590,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 205,
-  "change": -2,
+  "position": 203,
+  "change": 2,
   "weeks": 7,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -632,10 +632,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 215,
-  "change": -2,
+  "position": 214,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -646,10 +646,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 220,
-  "change": -3,
+  "position": 219,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -660,10 +660,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 221,
-  "change": -2,
+  "position": 220,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -674,10 +674,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 222,
-  "change": -2,
+  "position": 221,
+  "change": 1,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -702,10 +702,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 236,
+  "position": 235,
   "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -730,10 +730,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 249,
-  "change": -18,
+  "position": 248,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -744,10 +744,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 255,
-  "change": -1,
+  "position": 253,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -758,11 +758,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 258,
-  "change": -1,
+  "position": 256,
+  "change": 2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -773,10 +773,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 261,
-  "change": -1,
+  "position": 259,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -787,10 +787,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 266,
-  "change": 0,
+  "position": 264,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -801,10 +801,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 268,
-  "change": 0,
+  "position": 266,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -815,10 +815,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 269,
-  "change": 0,
+  "position": 267,
+  "change": 2,
   "weeks": 3,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -843,10 +843,24 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 274,
-  "change": 0,
+  "position": 272,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "ou-m-p1",
+  "name": "Luis Alvarez",
+  "teamId": "ou-m",
+  "teamName": "Oklahoma",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 279,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -864,17 +878,17 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "ou-m-p1",
-  "name": "Luis Alvarez",
-  "teamId": "ou-m",
-  "teamName": "Oklahoma",
+  "playerId": "stan-m-h6",
+  "name": "Max Basing",
+  "teamId": "stan-m",
+  "teamName": "Stanford",
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 281,
-  "change": 7,
+  "position": 283,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -906,17 +920,17 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "stan-m-h6",
-  "name": "Max Basing",
-  "teamId": "stan-m",
-  "teamName": "Stanford",
+  "playerId": "harv-m-h3",
+  "name": "Daniel Milavsky",
+  "teamId": "harv-m",
+  "teamName": "Harvard",
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 285,
-  "change": -5,
-  "weeks": 10,
-  "asOf": "2026-12-21",
+  "position": 287,
+  "change": 2,
+  "weeks": 11,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -932,20 +946,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
- },
- {
-  "playerId": "harv-m-h3",
-  "name": "Daniel Milavsky",
-  "teamId": "harv-m",
-  "teamName": "Harvard",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 289,
-  "change": -3,
-  "weeks": 11,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "pepp-w-h7",
@@ -969,10 +969,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 296,
-  "change": -2,
+  "position": 294,
+  "change": 2,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -983,10 +983,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 301,
-  "change": -1,
+  "position": 300,
+  "change": 1,
   "weeks": 7,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -997,10 +997,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 304,
-  "change": -3,
+  "position": 303,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1011,11 +1011,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 307,
-  "change": -1,
+  "position": 306,
+  "change": 1,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -1075,6 +1075,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "ou-m-n4",
+  "name": "Luciano Ambrogi",
+  "teamId": "ou-m",
+  "teamName": "Oklahoma",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 319,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "lsu-p1",
   "name": "Ella McDonald",
   "teamId": "lsu-w",
@@ -1087,20 +1101,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
- },
- {
-  "playerId": "ou-m-n4",
-  "name": "Luciano Ambrogi",
-  "teamId": "ou-m",
-  "teamName": "Oklahoma",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 321,
-  "change": 8,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "aub-w-h6",
@@ -1124,10 +1124,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 328,
-  "change": -26,
+  "position": 331,
+  "change": -3,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1152,10 +1152,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 346,
-  "change": -4,
+  "position": 344,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1166,10 +1166,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 348,
-  "change": -4,
+  "position": 346,
+  "change": 2,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1180,10 +1180,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 351,
-  "change": -3,
+  "position": 349,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1208,10 +1208,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 367,
-  "change": -5,
+  "position": 366,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1222,10 +1222,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 369,
-  "change": -5,
+  "position": 368,
+  "change": 1,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1320,11 +1320,26 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 395,
-  "change": -5,
+  "position": 393,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "uva-m-p4",
+  "name": "Jack Kennedy",
+  "teamId": "uva-m",
+  "teamName": "Virginia",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 398,
+  "change": 2,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "ou-w-h7",
@@ -1341,21 +1356,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "uva-m-p4",
-  "name": "Jack Kennedy",
-  "teamId": "uva-m",
-  "teamName": "Virginia",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 400,
-  "change": -4,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
   "playerId": "tamu-m-n4",
   "name": "Bor Artnak",
   "teamId": "tamu-m",
@@ -1363,10 +1363,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 401,
-  "change": -4,
+  "position": 399,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1391,11 +1391,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 405,
-  "change": -3,
+  "position": 403,
+  "change": 2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -1406,24 +1406,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 407,
-  "change": -2,
+  "position": 405,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "msu-m-fp274",
-  "name": "Ozan Baris",
-  "teamId": "msu-m",
-  "teamName": "Michigan State",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 408,
-  "change": -14,
-  "weeks": 8,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1434,10 +1420,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 410,
-  "change": -3,
+  "position": 407,
+  "change": 3,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1448,11 +1434,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 411,
-  "change": -3,
+  "position": 408,
+  "change": 3,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -1463,10 +1449,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 412,
-  "change": -2,
+  "position": 409,
+  "change": 3,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1484,6 +1470,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "msu-m-fp274",
+  "name": "Ozan Baris",
+  "teamId": "msu-m",
+  "teamName": "Michigan State",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 415,
+  "change": -7,
+  "weeks": 8,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "okst-m-h4",
   "name": "Tyler Zink",
   "teamId": "okst-m",
@@ -1491,11 +1491,26 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 419,
-  "change": -3,
+  "position": 417,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "ucla-m-p10",
+  "name": "Spencer Johnson",
+  "teamId": "ucla-m",
+  "teamName": "UCLA",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 418,
+  "change": 2,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "duke-w-n1",
@@ -1512,19 +1527,18 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "ucla-m-p10",
-  "name": "Spencer Johnson",
-  "teamId": "ucla-m",
-  "teamName": "UCLA",
-  "former": false,
+  "playerId": "okst-m-h5",
+  "name": "Isaac Becroft",
+  "teamId": "okst-m",
+  "teamName": "Oklahoma State",
+  "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 420,
-  "change": -6,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
+  "position": 426,
+  "change": 73,
+  "weeks": 4,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "tcu-w-h2",
@@ -1576,10 +1590,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 435,
-  "change": 37,
+  "position": 434,
+  "change": 1,
   "weeks": 2,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1597,6 +1611,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "duke-m-h2",
+  "name": "Garrett Johns",
+  "teamId": "duke-m",
+  "teamName": "Duke",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 440,
+  "change": 15,
+  "weeks": 11,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "ttu-m-h1",
   "name": "Olle Wallin",
   "teamId": "ttu-m",
@@ -1604,10 +1632,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 443,
-  "change": -5,
+  "position": 444,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1618,10 +1646,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 445,
-  "change": 10,
+  "position": 446,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1633,23 +1661,23 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 448,
-  "change": -5,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
-  "playerId": "wake-m-fp302",
-  "name": "Dhakshineswar Suresh",
-  "teamId": "wake-m",
-  "teamName": "Wake Forest",
-  "former": false,
+  "playerId": "wash-m-h7",
+  "name": "Cesar Bouchelaghem",
+  "teamId": "wash-m",
+  "teamName": "Washington",
+  "former": true,
   "gender": "men",
   "tour": "ATP",
   "position": 449,
-  "change": -5,
+  "change": 38,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1667,6 +1695,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "wake-m-fp302",
+  "name": "Dhakshineswar Suresh",
+  "teamId": "wake-m",
+  "teamName": "Wake Forest",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 450,
+  "change": -1,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "ill-m-fp217",
   "name": "Kenta Miyoshi",
   "teamId": "ill-m",
@@ -1674,10 +1716,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 450,
-  "change": -5,
+  "position": 451,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1695,20 +1737,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "duke-m-h2",
-  "name": "Garrett Johns",
-  "teamId": "duke-m",
-  "teamName": "Duke",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 455,
-  "change": 2,
-  "weeks": 11,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "nd-m-fp153",
   "name": "Sebastian Dominko",
   "teamId": "nd-m",
@@ -1717,10 +1745,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 456,
-  "change": -4,
+  "change": 0,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -1732,10 +1760,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 459,
-  "change": -3,
+  "change": 0,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -1753,20 +1781,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
-  "playerId": "usc-m-h3",
-  "name": "Peter Makk",
-  "teamId": "usc-m",
-  "teamName": "USC",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 466,
-  "change": 4,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "uva-w-h3",
   "name": "Hibah Shaikh",
   "teamId": "uva-w",
@@ -1779,6 +1793,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "usc-m-h3",
+  "name": "Peter Makk",
+  "teamId": "usc-m",
+  "teamName": "USC",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 468,
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "ala-w-h1",
@@ -1837,20 +1865,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "usc-m-p3",
-  "name": "Branko Djuric",
-  "teamId": "usc-m",
-  "teamName": "USC",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 472,
-  "change": -4,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "tamu-p3",
   "name": "Ilinca Amariei",
   "teamId": "tamu-w",
@@ -1863,6 +1877,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "usc-m-p3",
+  "name": "Branko Djuric",
+  "teamId": "usc-m",
+  "teamName": "USC",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 474,
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "isu-w-h3",
@@ -1900,10 +1928,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 479,
-  "change": -1,
+  "position": 481,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1914,10 +1942,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 482,
-  "change": -1,
+  "position": 484,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1928,24 +1956,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 483,
-  "change": -1,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "ala-m-h4",
-  "name": "Filip Planinsek",
-  "teamId": "ala-m",
-  "teamName": "Alabama",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
   "position": 485,
-  "change": -1,
-  "weeks": 11,
-  "asOf": "2026-12-21",
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1963,17 +1977,17 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "wash-m-h7",
-  "name": "Cesar Bouchelaghem",
-  "teamId": "wash-m",
-  "teamName": "Washington",
+  "playerId": "ala-m-h4",
+  "name": "Filip Planinsek",
+  "teamId": "ala-m",
+  "teamName": "Alabama",
   "former": true,
   "gender": "men",
   "tour": "ATP",
   "position": 487,
-  "change": 59,
-  "weeks": 10,
-  "asOf": "2026-12-21",
+  "change": -2,
+  "weeks": 11,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -1984,26 +1998,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 488,
-  "change": -2,
+  "position": 489,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
- },
- {
-  "playerId": "smu-m-fp12",
-  "name": "Trevor Svajda",
-  "teamId": "smu-m",
-  "teamName": "SMU",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 492,
-  "change": -3,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "ncst-w-h1",
@@ -2020,6 +2019,21 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "smu-m-fp12",
+  "name": "Trevor Svajda",
+  "teamId": "smu-m",
+  "teamName": "SMU",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 493,
+  "change": -1,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
   "playerId": "wich-m-fp92",
   "name": "Felix Bockelmann Evans",
   "teamId": "wich-m",
@@ -2027,10 +2041,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 494,
-  "change": -3,
+  "position": 495,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2041,24 +2055,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 497,
-  "change": -2,
+  "position": 498,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "okst-m-h5",
-  "name": "Isaac Becroft",
-  "teamId": "okst-m",
-  "teamName": "Oklahoma State",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 499,
-  "change": -6,
-  "weeks": 4,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2083,10 +2083,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 502,
-  "change": -4,
+  "position": 503,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2111,10 +2111,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 505,
+  "position": 507,
   "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2140,9 +2140,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 513,
-  "change": -51,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2154,9 +2154,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 514,
-  "change": -4,
+  "change": 0,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2182,9 +2182,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 517,
-  "change": -2,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2209,11 +2209,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 522,
-  "change": -5,
+  "position": 523,
+  "change": -1,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -2225,9 +2225,37 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 524,
-  "change": -6,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "ucla-m-h8",
+  "name": "Kaylan Bigun",
+  "teamId": "ucla-m",
+  "teamName": "UCLA",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 527,
+  "change": 1,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "wake-m-h17",
+  "name": "Ioannis Xilas",
+  "teamId": "wake-m",
+  "teamName": "Wake Forest",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 528,
+  "change": 1,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2245,34 +2273,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "ucla-m-h8",
-  "name": "Kaylan Bigun",
-  "teamId": "ucla-m",
-  "teamName": "UCLA",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 528,
-  "change": -6,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "wake-m-h17",
-  "name": "Ioannis Xilas",
-  "teamId": "wake-m",
-  "teamName": "Wake Forest",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 529,
-  "change": -4,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "uk-m-h10",
   "name": "Millen Hurrion",
   "teamId": "uk-m",
@@ -2280,10 +2280,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 532,
-  "change": -5,
+  "position": 530,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2294,10 +2294,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 534,
-  "change": -5,
+  "position": 532,
+  "change": 2,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2308,10 +2308,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 535,
-  "change": -5,
+  "position": 533,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2322,10 +2322,24 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 536,
-  "change": -5,
+  "position": 534,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "tamu-m-p4",
+  "name": "Theo Papamalamis",
+  "teamId": "tamu-m",
+  "teamName": "Texas A&M",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 538,
+  "change": 4,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2336,26 +2350,12 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 541,
-  "change": -2,
+  "position": 544,
+  "change": -3,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
-  "playerId": "tamu-m-p4",
-  "name": "Theo Papamalamis",
-  "teamId": "tamu-m",
-  "teamName": "Texas A&M",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 542,
-  "change": -2,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "lmu-w-h8",
@@ -2372,6 +2372,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "ou-m-h10",
+  "name": "Alex Martinez",
+  "teamId": "ou-m",
+  "teamName": "Oklahoma",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 548,
+  "change": 1,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "temple-w-p6",
   "name": "Maria Martinez",
   "teamId": "temple-w",
@@ -2386,20 +2400,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
-  "playerId": "ou-m-h10",
-  "name": "Alex Martinez",
-  "teamId": "ou-m",
-  "teamName": "Oklahoma",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 549,
-  "change": -2,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "tenn-m-h6",
   "name": "Shunsuke Mitsui",
   "teamId": "tenn-m",
@@ -2407,11 +2407,26 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 550,
-  "change": -2,
+  "position": 549,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "clem-m-fp327",
+  "name": "Edoardo Cherie Ligniere",
+  "teamId": "clem-m",
+  "teamName": "Clemson",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 550,
+  "change": 2,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "uga-p2",
@@ -2428,19 +2443,18 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "clem-m-fp327",
-  "name": "Edoardo Cherie Ligniere",
-  "teamId": "clem-m",
-  "teamName": "Clemson",
+  "playerId": "ucf-m-fp42",
+  "name": "Yassine Dlimi",
+  "teamId": "ucf-m",
+  "teamName": "UCF",
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 552,
-  "change": 112,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
+  "position": 560,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-name"
  },
  {
   "playerId": "aub-p1",
@@ -2455,20 +2469,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
- },
- {
-  "playerId": "ucf-m-fp42",
-  "name": "Yassine Dlimi",
-  "teamId": "ucf-m",
-  "teamName": "UCF",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 562,
-  "change": 4,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-name"
  },
  {
   "playerId": "ou-w-n3",
@@ -2499,6 +2499,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
+  "playerId": "ncst-m-h3",
+  "name": "Robin Catry",
+  "teamId": "ncst-m",
+  "teamName": "NC State",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 564,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "utah-w-h8",
   "name": "Yasmin Ezzat",
   "teamId": "utah-w",
@@ -2513,17 +2527,31 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "ncst-m-h3",
-  "name": "Robin Catry",
-  "teamId": "ncst-m",
-  "teamName": "NC State",
+  "playerId": "wake-m-h1",
+  "name": "Melios Efstathiou",
+  "teamId": "wake-m",
+  "teamName": "Wake Forest",
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 566,
-  "change": -2,
+  "position": 567,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "unc-m-h9",
+  "name": "Ryan Seggerman",
+  "teamId": "unc-m",
+  "teamName": "North Carolina",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 568,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2541,34 +2569,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "wake-m-h1",
-  "name": "Melios Efstathiou",
-  "teamId": "wake-m",
-  "teamName": "Wake Forest",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 569,
-  "change": -6,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "unc-m-h9",
-  "name": "Ryan Seggerman",
-  "teamId": "unc-m",
-  "teamName": "North Carolina",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 570,
-  "change": 24,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "tcu-m-p5",
   "name": "Jamie Mackenzie",
   "teamId": "tcu-m",
@@ -2576,11 +2576,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 571,
-  "change": -4,
+  "position": 569,
+  "change": 2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -2591,10 +2591,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 574,
-  "change": -4,
+  "position": 573,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2605,10 +2605,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 576,
-  "change": -4,
+  "position": 575,
+  "change": 1,
   "weeks": 9,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-name"
  },
  {
@@ -2619,12 +2619,26 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 577,
-  "change": -4,
+  "position": 576,
+  "change": 1,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
+  "playerId": "osu-m-h4",
+  "name": "Cannon Kingsley",
+  "teamId": "osu-m",
+  "teamName": "Ohio State",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 584,
+  "change": 1,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "tenn-w-h4",
@@ -2639,20 +2653,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 1,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
- },
- {
-  "playerId": "osu-m-h4",
-  "name": "Cannon Kingsley",
-  "teamId": "osu-m",
-  "teamName": "Ohio State",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 585,
-  "change": -3,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "fla-w-n1",
@@ -2690,10 +2690,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 590,
-  "change": -2,
+  "position": 588,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2718,10 +2718,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 593,
-  "change": -2,
+  "position": 591,
+  "change": 2,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2760,10 +2760,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 601,
+  "position": 600,
   "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2774,11 +2774,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 602,
+  "position": 601,
   "change": 1,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -2817,11 +2817,26 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 608,
-  "change": 0,
+  "position": 607,
+  "change": 1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "prin-m-p3",
+  "name": "Paul Inchauspe",
+  "teamId": "prin-m",
+  "teamName": "Princeton",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 608,
+  "change": 1,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "tenn-w-h9",
@@ -2838,19 +2853,18 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "prin-m-p3",
-  "name": "Paul Inchauspe",
-  "teamId": "prin-m",
-  "teamName": "Princeton",
-  "former": false,
+  "playerId": "osu-m-fp278",
+  "name": "Jack Anthrop",
+  "teamId": "osu-m",
+  "teamName": "Ohio State",
+  "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 609,
-  "change": 0,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
+  "position": 610,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "uga-w-n1",
@@ -2865,20 +2879,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 1,
   "asOf": "2026-12-28",
   "source": "wta-official"
- },
- {
-  "playerId": "osu-m-fp278",
-  "name": "Jack Anthrop",
-  "teamId": "osu-m",
-  "teamName": "Ohio State",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 612,
-  "change": -2,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "tenn-p3",
@@ -2930,10 +2930,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 617,
-  "change": 14,
+  "position": 616,
+  "change": 1,
   "weeks": 5,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -2944,11 +2944,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 622,
-  "change": -6,
+  "position": 620,
+  "change": 2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -2980,6 +2980,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "uva-m-p8",
+  "name": "Keegan Rice",
+  "teamId": "uva-m",
+  "teamName": "Virginia",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 630,
+  "change": 3,
+  "weeks": 4,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "tenn-w-h7",
   "name": "Elza Tomase",
   "teamId": "tenn-w",
@@ -2994,20 +3008,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "uva-m-p8",
-  "name": "Keegan Rice",
-  "teamId": "uva-m",
-  "teamName": "Virginia",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 633,
-  "change": -8,
-  "weeks": 4,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "ore-w-h7",
   "name": "Marjorie Souza",
   "teamId": "ore-w",
@@ -3020,6 +3020,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 5,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "usf-m-n1",
+  "name": "Walid Ahouda",
+  "teamId": "usf-m",
+  "teamName": "South Florida",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 636,
+  "change": 13,
+  "weeks": 1,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "ark-w-h5",
@@ -3044,9 +3058,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 646,
-  "change": -5,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3062,20 +3076,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 1,
   "asOf": "2026-12-28",
   "source": "wta-official"
- },
- {
-  "playerId": "usf-m-n1",
-  "name": "Walid Ahouda",
-  "teamId": "usf-m",
-  "teamName": "South Florida",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 649,
-  "change": 12,
-  "weeks": 1,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "tex-w-n2",
@@ -3114,9 +3114,23 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 655,
-  "change": -6,
+  "change": 0,
   "weeks": 6,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "tex-m-n2",
+  "name": "Tomasz Berkieta",
+  "teamId": "tex-m",
+  "teamName": "Texas",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 657,
+  "change": 17,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3141,25 +3155,25 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 664,
-  "change": -4,
+  "position": 665,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
-  "playerId": "ariz-m-h1",
-  "name": "Herman Hoeyeraal",
-  "teamId": "ariz-m",
-  "teamName": "Arizona",
+  "playerId": "yale-m-fp149",
+  "name": "Vignesh Gogineni",
+  "teamId": "yale-m",
+  "teamName": "Yale",
   "former": true,
   "gender": "men",
   "tour": "ATP",
   "position": 667,
-  "change": -2,
-  "weeks": 7,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
+  "change": 52,
+  "weeks": 3,
+  "asOf": "2026-12-28",
+  "source": "atp-official-name"
  },
  {
   "playerId": "fla-w-n3",
@@ -3174,6 +3188,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "ariz-m-h1",
+  "name": "Herman Hoeyeraal",
+  "teamId": "ariz-m",
+  "teamName": "Arizona",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 669,
+  "change": -2,
+  "weeks": 7,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "fla-w-h7",
@@ -3204,20 +3232,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "tex-m-n2",
-  "name": "Tomasz Berkieta",
-  "teamId": "tex-m",
-  "teamName": "Texas",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 674,
-  "change": -3,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "tamu-m-h6",
   "name": "Giulio Perego",
   "teamId": "tamu-m",
@@ -3226,9 +3240,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 675,
-  "change": 12,
+  "change": 0,
   "weeks": 4,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3282,9 +3296,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 678,
-  "change": -5,
+  "change": 0,
   "weeks": 3,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3296,9 +3310,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 681,
-  "change": 25,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3338,9 +3352,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 682,
-  "change": -5,
+  "change": 0,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3400,21 +3414,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "ncst-m-fp370",
-  "name": "Martin Borisiouk",
-  "teamId": "ncst-m",
-  "teamName": "NC State",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 690,
-  "change": 1,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
   "playerId": "miss-m-p2",
   "name": "Stefano D'Agostino",
   "teamId": "miss-m",
@@ -3422,11 +3421,26 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 693,
-  "change": -5,
+  "position": 690,
+  "change": 3,
   "weeks": 7,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "ncst-m-fp370",
+  "name": "Martin Borisiouk",
+  "teamId": "ncst-m",
+  "teamName": "NC State",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 693,
+  "change": -3,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "aub-p3",
@@ -3450,24 +3464,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 694,
-  "change": -5,
+  "position": 697,
+  "change": -3,
   "weeks": 5,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "tcu-m-p6",
-  "name": "Roger Pascual",
-  "teamId": "tcu-m",
-  "teamName": "TCU",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 696,
-  "change": -4,
-  "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3506,10 +3506,24 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 703,
-  "change": -5,
+  "position": 706,
+  "change": -3,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "tcu-m-p6",
+  "name": "Roger Pascual",
+  "teamId": "tcu-m",
+  "teamName": "TCU",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 708,
+  "change": -12,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3520,24 +3534,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 709,
-  "change": -7,
+  "position": 711,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "mem-m-h2",
-  "name": "Conor Gannon",
-  "teamId": "mem-m",
-  "teamName": "Memphis",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 710,
-  "change": -6,
-  "weeks": 2,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3555,6 +3555,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
+  "playerId": "mem-m-h2",
+  "name": "Conor Gannon",
+  "teamId": "mem-m",
+  "teamName": "Memphis",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 713,
+  "change": -3,
+  "weeks": 2,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "clem-m-p9",
   "name": "Bruno Kuzuhara",
   "teamId": "clem-m",
@@ -3562,40 +3576,12 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 713,
-  "change": -6,
+  "position": 716,
+  "change": -3,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
-  "playerId": "yale-m-fp149",
-  "name": "Vignesh Gogineni",
-  "teamId": "yale-m",
-  "teamName": "Yale",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 719,
-  "change": 4,
-  "weeks": 3,
-  "asOf": "2026-12-21",
-  "source": "atp-official-name"
- },
- {
-  "playerId": "duke-m-fp157",
-  "name": "Pedro Rodenas",
-  "teamId": "duke-m",
-  "teamName": "Duke",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 720,
-  "change": -7,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "penn-w-h1",
@@ -3610,6 +3596,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 10,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "duke-m-fp157",
+  "name": "Pedro Rodenas",
+  "teamId": "duke-m",
+  "teamName": "Duke",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 722,
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "pepp-w-p5",
@@ -3633,11 +3633,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 725,
-  "change": -6,
+  "position": 727,
+  "change": -2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -3648,10 +3648,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 726,
-  "change": -6,
+  "position": 728,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3662,24 +3662,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 728,
-  "change": -6,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "uga-m-h1",
-  "name": "Ryan Colby",
-  "teamId": "uga-m",
-  "teamName": "Georgia",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
   "position": 730,
-  "change": -6,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3697,6 +3683,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
+  "playerId": "uga-m-h1",
+  "name": "Ryan Colby",
+  "teamId": "uga-m",
+  "teamName": "Georgia",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 732,
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "okst-m-h6",
   "name": "Chase Ferguson",
   "teamId": "okst-m",
@@ -3704,10 +3704,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 731,
-  "change": -6,
+  "position": 734,
+  "change": -3,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3725,20 +3725,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "bay-m-h7",
-  "name": "Oskar Brostrom Poulsen",
-  "teamId": "bay-m",
-  "teamName": "Baylor",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 736,
-  "change": -7,
-  "weeks": 11,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "wsu-w-h7",
   "name": "Michaela Bayerlova",
   "teamId": "wsu-w",
@@ -3753,17 +3739,17 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "fla-m-h1",
-  "name": "Axel Nefve",
-  "teamId": "fla-m",
-  "teamName": "Florida",
+  "playerId": "bay-m-h7",
+  "name": "Oskar Brostrom Poulsen",
+  "teamId": "bay-m",
+  "teamName": "Baylor",
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 744,
-  "change": -8,
-  "weeks": 3,
-  "asOf": "2026-12-21",
+  "position": 739,
+  "change": -3,
+  "weeks": 11,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3781,6 +3767,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "fla-m-h1",
+  "name": "Axel Nefve",
+  "teamId": "fla-m",
+  "teamName": "Florida",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 747,
+  "change": -3,
+  "weeks": 3,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "corn-m-h11",
   "name": "Evan Bynoe",
   "teamId": "corn-m",
@@ -3788,10 +3788,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 748,
-  "change": -9,
+  "position": 750,
+  "change": -2,
   "weeks": 3,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3802,11 +3802,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 749,
-  "change": -9,
+  "position": 751,
+  "change": -2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -3817,10 +3817,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 751,
-  "change": -9,
+  "position": 753,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3831,11 +3831,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 752,
-  "change": -9,
+  "position": 754,
+  "change": -2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -3860,24 +3860,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 755,
-  "change": 26,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "duke-m-h1",
-  "name": "Andreja Petrovic",
-  "teamId": "duke-m",
-  "teamName": "Duke",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
   "position": 757,
-  "change": -9,
-  "weeks": 11,
-  "asOf": "2026-12-21",
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3895,6 +3881,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "duke-m-h1",
+  "name": "Andreja Petrovic",
+  "teamId": "duke-m",
+  "teamName": "Duke",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 760,
+  "change": -3,
+  "weeks": 11,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "fau-m-h11",
   "name": "Nicolas Jadoun",
   "teamId": "fau-m",
@@ -3902,10 +3902,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 758,
-  "change": -9,
+  "position": 761,
+  "change": -3,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3923,21 +3923,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "fla-m-p8",
-  "name": "Pablo Perez Ramos",
-  "teamId": "fla-m",
-  "teamName": "Florida",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 762,
-  "change": -9,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
   "playerId": "sc-w-n2",
   "name": "Mika Buchnik",
   "teamId": "sc-w",
@@ -3952,6 +3937,21 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "fla-m-p8",
+  "name": "Pablo Perez Ramos",
+  "teamId": "fla-m",
+  "teamName": "Florida",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 765,
+  "change": -3,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
   "playerId": "usc-m-h10",
   "name": "Oscar Weightman",
   "teamId": "usc-m",
@@ -3959,10 +3959,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 763,
-  "change": -9,
+  "position": 766,
+  "change": -3,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -3987,11 +3987,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 770,
-  "change": -10,
+  "position": 772,
+  "change": -2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4002,10 +4002,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 771,
-  "change": -10,
+  "position": 773,
+  "change": -2,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4016,10 +4016,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 772,
-  "change": -10,
+  "position": 774,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4030,10 +4030,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 774,
-  "change": -23,
+  "position": 776,
+  "change": -2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4086,10 +4086,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 785,
-  "change": 24,
+  "position": 786,
+  "change": -1,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4107,18 +4107,18 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "fsu-m-n2",
-  "name": "Seydina Andre",
-  "teamId": "fsu-m",
-  "teamName": "Florida State",
-  "former": false,
+  "playerId": "neb-m-h6",
+  "name": "Calvin Mueller",
+  "teamId": "neb-m",
+  "teamName": "Nebraska",
+  "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 790,
-  "change": -8,
+  "position": 788,
+  "change": 6,
   "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-name"
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "van-w-h3",
@@ -4135,6 +4135,21 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
+  "playerId": "ill-m-fp369",
+  "name": "Hayden Jones",
+  "teamId": "ill-m",
+  "teamName": "Illinois",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 792,
+  "change": 68,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
   "playerId": "lsu-w-h3",
   "name": "Anita Sahdiieva",
   "teamId": "lsu-w",
@@ -4149,48 +4164,18 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "neb-m-h6",
-  "name": "Calvin Mueller",
-  "teamId": "neb-m",
-  "teamName": "Nebraska",
-  "former": true,
+  "playerId": "fsu-m-n2",
+  "name": "Seydina Andre",
+  "teamId": "fsu-m",
+  "teamName": "Florida State",
+  "former": false,
   "gender": "men",
   "tour": "ATP",
   "position": 794,
-  "change": -9,
+  "change": -4,
   "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "mich-m-p6",
-  "name": "Max Dahlin",
-  "teamId": "mich-m",
-  "teamName": "Michigan",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 799,
-  "change": -8,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
-  "playerId": "wake-m-p8",
-  "name": "Kacper Szymkowiak",
-  "teamId": "wake-m",
-  "teamName": "Wake Forest",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 800,
-  "change": -8,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
+  "asOf": "2026-12-28",
+  "source": "atp-official-name"
  },
  {
   "playerId": "tamu-p8",
@@ -4207,6 +4192,36 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
+  "playerId": "mich-m-p6",
+  "name": "Max Dahlin",
+  "teamId": "mich-m",
+  "teamName": "Michigan",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 801,
+  "change": -2,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
+  "playerId": "wake-m-p8",
+  "name": "Kacper Szymkowiak",
+  "teamId": "wake-m",
+  "teamName": "Wake Forest",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 802,
+  "change": -2,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
   "playerId": "mich-m-h7",
   "name": "Patrick Maloney",
   "teamId": "mich-m",
@@ -4214,24 +4229,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 801,
-  "change": -8,
+  "position": 803,
+  "change": -2,
   "weeks": 5,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "van-m-p8",
-  "name": "Hoyoung Roh",
-  "teamId": "van-m",
-  "teamName": "Vanderbilt",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 808,
-  "change": -6,
-  "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4249,19 +4250,32 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "uk-m-n4",
-  "name": "Johan Oscar Lien",
-  "teamId": "uk-m",
-  "teamName": "Kentucky",
+  "playerId": "van-m-p8",
+  "name": "Hoyoung Roh",
+  "teamId": "van-m",
+  "teamName": "Vanderbilt",
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 814,
-  "change": -4,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
+  "position": 810,
+  "change": -2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "clem-m-fp162",
+  "name": "Manuel Plunger",
+  "teamId": "clem-m",
+  "teamName": "Clemson",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 812,
+  "change": 29,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
  },
  {
   "playerId": "duke-m-p1",
@@ -4279,18 +4293,18 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "atp-deep(api-tennis)"
  },
  {
-  "playerId": "ark-m-h14",
-  "name": "Alexandre Reco",
-  "teamId": "ark-m",
-  "teamName": "Arkansas",
-  "former": true,
+  "playerId": "uk-m-n4",
+  "name": "Johan Oscar Lien",
+  "teamId": "uk-m",
+  "teamName": "Kentucky",
+  "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 817,
-  "change": -4,
+  "position": 816,
+  "change": -2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4306,6 +4320,21 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 8,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "ark-m-h14",
+  "name": "Alexandre Reco",
+  "teamId": "ark-m",
+  "teamName": "Arkansas",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 819,
+  "change": -2,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "uva-w-p5",
@@ -4329,41 +4358,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 823,
-  "change": -4,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
-  "playerId": "pepp-m-p5",
-  "name": "Gustavo Ribeiro de Almeida",
-  "teamId": "pepp-m",
-  "teamName": "Pepperdine",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 824,
+  "position": 826,
   "change": -3,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
- },
- {
-  "playerId": "ucf-m-p7",
-  "name": "Nicolas Oliveira",
-  "teamId": "ucf-m",
-  "teamName": "UCF",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 825,
-  "change": -5,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4379,6 +4378,36 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 3,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
+ },
+ {
+  "playerId": "pepp-m-p5",
+  "name": "Gustavo Ribeiro de Almeida",
+  "teamId": "pepp-m",
+  "teamName": "Pepperdine",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 827,
+  "change": -3,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
+ },
+ {
+  "playerId": "ucf-m-p7",
+  "name": "Nicolas Oliveira",
+  "teamId": "ucf-m",
+  "teamName": "UCF",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 828,
+  "change": -3,
+  "weeks": null,
+  "high": null,
+  "asOf": "2026-12-28",
+  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "colo-w-h1",
@@ -4402,11 +4431,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 829,
-  "change": -4,
+  "position": 831,
+  "change": -2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4433,10 +4462,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 835,
-  "change": -6,
+  "change": 0,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4468,20 +4497,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
-  "playerId": "clem-m-fp162",
-  "name": "Manuel Plunger",
-  "teamId": "clem-m",
-  "teamName": "Clemson",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 841,
-  "change": 14,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "aub-m-h3",
   "name": "Finlay Murgett",
   "teamId": "aub-m",
@@ -4489,10 +4504,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 844,
-  "change": -7,
+  "position": 843,
+  "change": 1,
   "weeks": 5,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4559,11 +4574,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 857,
-  "change": -8,
+  "position": 858,
+  "change": -1,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4574,10 +4589,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 858,
-  "change": -8,
+  "position": 859,
+  "change": -1,
   "weeks": 2,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4593,21 +4608,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 1,
   "asOf": "2026-12-28",
   "source": "wta-official-refresh"
- },
- {
-  "playerId": "ill-m-fp369",
-  "name": "Hayden Jones",
-  "teamId": "ill-m",
-  "teamName": "Illinois",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 860,
-  "change": 3,
-  "weeks": null,
-  "high": null,
-  "asOf": "2026-12-21",
-  "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
   "playerId": "ucf-w-h5",
@@ -4646,9 +4646,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 866,
-  "change": -6,
+  "change": 0,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4674,9 +4674,9 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 867,
-  "change": -6,
+  "change": 0,
   "weeks": 11,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4702,10 +4702,10 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "gender": "men",
   "tour": "ATP",
   "position": 868,
-  "change": -6,
+  "change": 0,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4723,6 +4723,20 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
+  "playerId": "ore-m-h2",
+  "name": "Joshua Charlton",
+  "teamId": "ore-m",
+  "teamName": "Oregon",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 874,
+  "change": 2,
+  "weeks": 10,
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
   "playerId": "msst-w-n2",
   "name": "Sarah Rokusek",
   "teamId": "msst-w",
@@ -4737,17 +4751,31 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official-refresh"
  },
  {
-  "playerId": "ore-m-h2",
-  "name": "Joshua Charlton",
-  "teamId": "ore-m",
-  "teamName": "Oregon",
+  "playerId": "bay-m-h4",
+  "name": "Tadeas Paroulek",
+  "teamId": "bay-m",
+  "teamName": "Baylor",
   "former": true,
   "gender": "men",
   "tour": "ATP",
-  "position": 876,
-  "change": -4,
+  "position": 875,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "tamu-m-p9",
+  "name": "Markus Molder",
+  "teamId": "tamu-m",
+  "teamName": "Texas A&M",
+  "former": false,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 877,
+  "change": 2,
+  "weeks": 7,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4765,34 +4793,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "source": "wta-official"
  },
  {
-  "playerId": "bay-m-h4",
-  "name": "Tadeas Paroulek",
-  "teamId": "bay-m",
-  "teamName": "Baylor",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 877,
-  "change": -4,
-  "weeks": 10,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
-  "playerId": "tamu-m-p9",
-  "name": "Markus Molder",
-  "teamId": "tamu-m",
-  "teamName": "Texas A&M",
-  "former": false,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 879,
-  "change": -4,
-  "weeks": 7,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
- },
- {
   "playerId": "corn-m-p3",
   "name": "Rodrigo Fernandes",
   "teamId": "corn-m",
@@ -4800,11 +4800,11 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 880,
-  "change": -4,
+  "position": 878,
+  "change": 2,
   "weeks": null,
   "high": null,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "source": "atp-deep(api-tennis)+atp-official-name"
  },
  {
@@ -4815,10 +4815,24 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "former": false,
   "gender": "men",
   "tour": "ATP",
-  "position": 881,
-  "change": null,
+  "position": 879,
+  "change": 2,
   "weeks": 10,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
+  "source": "atp-official-refresh"
+ },
+ {
+  "playerId": "usf-m-h2",
+  "name": "Davide Tortora",
+  "teamId": "usf-m",
+  "teamName": "South Florida",
+  "former": true,
+  "gender": "men",
+  "tour": "ATP",
+  "position": 881,
+  "change": 2,
+  "weeks": 3,
+  "asOf": "2026-12-28",
   "source": "atp-official-refresh"
  },
  {
@@ -4834,20 +4848,6 @@ export const proRankings = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRank
   "weeks": 1,
   "asOf": "2026-12-28",
   "source": "wta-official"
- },
- {
-  "playerId": "usf-m-h2",
-  "name": "Davide Tortora",
-  "teamId": "usf-m",
-  "teamName": "South Florida",
-  "former": true,
-  "gender": "men",
-  "tour": "ATP",
-  "position": 883,
-  "change": -5,
-  "weeks": 3,
-  "asOf": "2026-12-21",
-  "source": "atp-official-refresh"
  },
  {
   "playerId": "osu-m-p3",
@@ -11486,7 +11486,7 @@ export function getProRankings(gender) {
   return proRankings.filter((r) => r.gender === gender);
 }
 
-export const proRankingsAsOf = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRankingsAsOf ?? "2026-12-21";
+export const proRankingsAsOf = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proRankingsAsOf ?? "2026-12-28";
 
 // Last-known positions for players the tour NO LONGER ranks. Never render
 // these as a current rank -- that is the §82 bug this map exists to fix.
@@ -13222,7 +13222,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   510,
   515,
   521,
-  485
+  487
  ],
  "ala-w-h1": [
   742,
@@ -13261,7 +13261,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   314,
   315,
   314,
-  236
+  235
  ],
  "ariz-m-h1": [
   900,
@@ -13271,7 +13271,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   745,
   736,
   716,
-  667
+  669
  ],
  "ariz-m-h3": [
   185,
@@ -13284,8 +13284,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   184,
   197,
   200,
-  221,
-  222
+  221
  ],
  "ariz-w-h5": [
   866,
@@ -13335,7 +13334,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   288,
   291,
   304,
-  369
+  368
  ],
  "asu-w-h8": [
   762,
@@ -13357,7 +13356,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   817,
   810,
   812,
-  844
+  843
  ],
  "aub-p1": [
   504,
@@ -13478,7 +13477,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   256,
   262,
   261,
-  255
+  253
  ],
  "bay-m-h12": [
   404,
@@ -13491,7 +13490,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   435,
   441,
   494,
-  536
+  534
  ],
  "bay-m-h4": [
   694,
@@ -13504,7 +13503,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   863,
   856,
   871,
-  877
+  875
  ],
  "bay-m-h5": [
   806,
@@ -13532,7 +13531,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   746,
   747,
   726,
-  736
+  739
  ],
  "bay-w-h13": [
   388,
@@ -13573,7 +13572,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   344,
   323,
   293,
-  348
+  346
  ],
  "cal-m-h7": [
   867,
@@ -13618,13 +13617,13 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   867,
   868,
   862,
-  841
+  812
  ],
  "corn-m-h11": [
   708,
   713,
   744,
-  748
+  750
  ],
  "corn-m-h6": [
   491,
@@ -13638,7 +13637,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   352,
   300,
   308,
-  296
+  294
  ],
  "corn-w-h13": [
   506,
@@ -13677,7 +13676,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   675,
   671,
   677,
-  720
+  722
  ],
  "duke-m-h1": [
   696,
@@ -13691,7 +13690,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   706,
   687,
   681,
-  757
+  760
  ],
  "duke-m-h2": [
   375,
@@ -13705,7 +13704,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   381,
   390,
   406,
-  455
+  440
  ],
  "duke-w-h5": [
   900,
@@ -13750,13 +13749,13 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   815,
   827,
   868,
-  758
+  761
  ],
  "fla-m-h1": [
   862,
   856,
   866,
-  744
+  747
  ],
  "fla-m-h11": [
   240,
@@ -13769,7 +13768,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   251,
   256,
   243,
-  220
+  219
  ],
  "fla-m-h2": [
   810,
@@ -13809,7 +13808,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   267,
   253,
   256,
-  268
+  266
  ],
  "fla-m-n1": [
   876,
@@ -13830,7 +13829,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   868,
   862,
   877,
-  617
+  616
  ],
  "fla-m-p4": [
   568,
@@ -13843,7 +13842,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   755,
   754,
   761,
-  785
+  786
  ],
  "fla-p1": [
   851,
@@ -13938,7 +13937,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   741,
   729,
   739,
-  790
+  794
  ],
  "fsu-w-h2": [
   619,
@@ -13988,7 +13987,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   340,
   320,
   323,
-  346
+  344
  ],
  "harv-m-h3": [
   348,
@@ -14002,7 +14001,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   306,
   310,
   316,
-  289
+  287
  ],
  "haw-m-h2": [
   335,
@@ -14016,7 +14015,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   243,
   210,
   184,
-  199
+  197
  ],
  "ill-m-fp217": [
   758,
@@ -14029,7 +14028,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   525,
   495,
   462,
-  450
+  451
  ],
  "ill-m-h3": [
   767,
@@ -14043,7 +14042,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   731,
   730,
   710,
-  593
+  591
  ],
  "ill-m-h7": [
   616,
@@ -14057,7 +14056,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   676,
   684,
   665,
-  771
+  773
  ],
  "isu-w-h3": [
   596,
@@ -14134,7 +14133,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   536,
   533,
   525,
-  535
+  533
  ],
  "lsu-m-n2": [
   530,
@@ -14147,7 +14146,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   535,
   540,
   542,
-  709
+  711
  ],
  "lsu-m-p1": [
   552,
@@ -14160,7 +14159,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   643,
   674,
   683,
-  881
+  879
  ],
  "lsu-m-p2": [
   623,
@@ -14173,7 +14172,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   619,
   621,
   628,
-  772
+  774
  ],
  "lsu-p1": [
   527,
@@ -14271,7 +14270,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  "mem-m-h2": [
   824,
   818,
-  710
+  713
  ],
  "miami-m-n3": [
   891,
@@ -14293,7 +14292,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   599,
   608,
   585,
-  608
+  607
  ],
  "mich-m-h5": [
   382,
@@ -14306,7 +14305,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   394,
   401,
   414,
-  497
+  498
  ],
  "mich-m-h7": [
   703,
@@ -14314,7 +14313,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   709,
   781,
   864,
-  801
+  803
  ],
  "mich-w-h1": [
   900,
@@ -14331,7 +14330,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   758,
   742,
   654,
-  601
+  600
  ],
  "miss-m-n3": [
   647,
@@ -14354,7 +14353,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   836,
   846,
   854,
-  693
+  690
  ],
  "miss-w-h1": [
   814,
@@ -14385,7 +14384,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   786,
   766,
   745,
-  590
+  588
  ],
  "msst-m-h9": [
   375,
@@ -14398,7 +14397,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   290,
   293,
   296,
-  351
+  349
  ],
  "msst-w-n2": [
   593,
@@ -14422,7 +14421,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   486,
   433,
   422,
-  408
+  415
  ],
  "msu-m-fp445": [
   503,
@@ -14461,7 +14460,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   175,
   185,
   183,
-  192
+  191
  ],
  "ncst-m-h2": [
   810,
@@ -14487,7 +14486,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   609,
   595,
   578,
-  566
+  564
  ],
  "ncst-m-h5": [
   604,
@@ -14513,7 +14512,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   216,
   219,
   215,
-  221
+  220
  ],
  "ncst-m-n1": [
   750,
@@ -14597,7 +14596,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   831,
   844,
   846,
-  794
+  788
  ],
  "neb-m-h9": [
   521,
@@ -14636,14 +14635,14 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   320,
   325,
   326,
-  419
+  417
  ],
  "okst-m-h5": [
   898,
   872,
   750,
   689,
-  499
+  426
  ],
  "okst-m-h6": [
   678,
@@ -14656,7 +14655,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   641,
   650,
   640,
-  731
+  734
  ],
  "okst-w-h10": [
   166,
@@ -14721,7 +14720,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   759,
   767,
   746,
-  876
+  874
  ],
  "ore-m-h7": [
   468,
@@ -14734,7 +14733,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   471,
   483,
   456,
-  479
+  481
  ],
  "ore-w-h7": [
   860,
@@ -14755,7 +14754,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   865,
   847,
   807,
-  612
+  610
  ],
  "osu-m-h11": [
   685,
@@ -14765,7 +14764,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   282,
   285,
   248,
-  205
+  203
  ],
  "osu-m-h2": [
   363,
@@ -14778,7 +14777,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   391,
   398,
   395,
-  410
+  407
  ],
  "osu-m-h4": [
   432,
@@ -14791,7 +14790,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   426,
   430,
   464,
-  585
+  584
  ],
  "ou-m-h10": [
   313,
@@ -14804,7 +14803,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   361,
   367,
   367,
-  549
+  548
  ],
  "ou-m-n1": [
   849,
@@ -14829,8 +14828,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   313,
   311,
   313,
-  319,
-  321
+  319
  ],
  "ou-m-p1": [
   612,
@@ -14843,7 +14841,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   806,
   825,
   838,
-  281
+  279
  ],
  "ou-m-p5": [
   692,
@@ -14856,7 +14854,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   659,
   662,
   660,
-  751
+  753
  ],
  "ou-p4": [
   796,
@@ -15008,7 +15006,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   480,
   468,
   472,
-  488
+  489
  ],
  "pepp-w-h4": [
   40,
@@ -15073,7 +15071,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   421,
   426,
   420,
-  412
+  409
  ],
  "pur-w-h6": [
   803,
@@ -15125,7 +15123,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   666,
   810,
   820,
-  445
+  446
  ],
  "sc-w-h2": [
   299,
@@ -15159,7 +15157,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   597,
   606,
   589,
-  664
+  665
  ],
  "smc-m-h1": [
   688,
@@ -15198,7 +15196,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   168,
   170,
   182,
-  193
+  192
  ],
  "stan-m-h4": [
   141,
@@ -15224,7 +15222,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   250,
   248,
   266,
-  285
+  283
  ],
  "stan-m-h8": [
   136,
@@ -15283,7 +15281,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   345,
   353,
   337,
-  367
+  366
  ],
  "tamu-m-n4": [
   445,
@@ -15296,7 +15294,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   469,
   460,
   448,
-  401
+  399
  ],
  "tamu-m-p4": [
   771,
@@ -15309,7 +15307,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   707,
   714,
   654,
-  542
+  538
  ],
  "tamu-m-p9": [
   898,
@@ -15319,7 +15317,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   892,
   892,
   855,
-  879
+  877
  ],
  "tamu-p3": [
   515,
@@ -15414,7 +15412,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   806,
   797,
   802,
-  576
+  575
  ],
  "tcu-m-h1": [
   145,
@@ -15453,7 +15451,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   396,
   403,
   362,
-  261
+  259
  ],
  "tcu-m-h8": [
   132,
@@ -15467,7 +15465,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   172,
   177,
   165,
-  188
+  187
  ],
  "tcu-m-p6": [
   801,
@@ -15480,7 +15478,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   673,
   682,
   655,
-  696
+  708
  ],
  "tcu-m-p7": [
   823,
@@ -15526,7 +15524,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   548,
   547,
   555,
-  574
+  573
  ],
  "tenn-m-h10": [
   317,
@@ -15539,7 +15537,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   373,
   379,
   383,
-  395
+  393
  ],
  "tenn-m-h11": [
   882,
@@ -15586,7 +15584,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   652,
   648,
   556,
-  550
+  549
  ],
  "tenn-m-h7": [
   274,
@@ -15599,7 +15597,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   315,
   312,
   311,
-  407
+  405
  ],
  "tenn-m-n5": [
   696,
@@ -15690,7 +15688,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   530,
   535,
   441,
-  301
+  300
  ],
  "tex-m-h6": [
   95,
@@ -15703,12 +15701,12 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   115,
   117,
   112,
-  266
+  264
  ],
  "tex-m-n1": [
   684,
   690,
-  435
+  434
  ],
  "tex-m-n2": [
   504,
@@ -15721,7 +15719,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   570,
   558,
   541,
-  674
+  657
  ],
  "tex-m-n3": [
   201,
@@ -15753,7 +15751,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   883,
   876,
   782,
-  269
+  267
  ],
  "tex-m-p9": [
   710,
@@ -15761,7 +15759,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   752,
   743,
   753,
-  694
+  697
  ],
  "tex-p1": [
   463,
@@ -15888,7 +15886,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   407,
   415,
   409,
-  443
+  444
  ],
  "ttu-m-h2": [
   744,
@@ -15914,7 +15912,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   485,
   483,
   487,
-  562
+  560
  ],
  "ucf-m-h5": [
   591,
@@ -15953,7 +15951,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   783,
   789,
   762,
-  755
+  757
  ],
  "ucla-m-h13": [
   88,
@@ -15979,7 +15977,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   144,
   144,
   146,
-  274
+  272
  ],
  "ucla-m-h15": [
   252,
@@ -15992,7 +15990,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   195,
   198,
   193,
-  195
+  202
  ],
  "ucla-m-h5": [
   395,
@@ -16006,7 +16004,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   408,
   413,
   411,
-  534
+  532
  ],
  "ucla-m-h8": [
   564,
@@ -16019,7 +16017,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   542,
   548,
   600,
-  528
+  527
  ],
  "ucla-w-h3": [
   624,
@@ -16084,7 +16082,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   664,
   655,
   647,
-  730
+  732
  ],
  "uga-m-h10": [
   67,
@@ -16110,7 +16108,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   334,
   345,
   347,
-  482
+  484
  ],
  "uga-m-h16": [
   593,
@@ -16123,7 +16121,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   646,
   658,
   718,
-  703
+  706
  ],
  "uga-m-h5": [
   250,
@@ -16136,7 +16134,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   298,
   299,
   272,
-  249
+  248
  ],
  "uga-m-p1": [
   595,
@@ -16149,7 +16147,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   808,
   829,
   842,
-  774
+  776
  ],
  "uga-p2": [
   885,
@@ -16270,7 +16268,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   670,
   618,
   608,
-  532
+  530
  ],
  "uk-m-h12": [
   54,
@@ -16283,7 +16281,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   108,
   105,
   114,
-  166
+  165
  ],
  "uk-m-h14": [
   444,
@@ -16296,7 +16294,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   451,
   460,
   450,
-  502
+  503
  ],
  "uk-m-h15": [
   507,
@@ -16322,7 +16320,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   349,
   351,
   341,
-  505
+  507
  ],
  "uk-m-p2": [
   573,
@@ -16352,7 +16350,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   489,
   497,
   492,
-  328
+  331
  ],
  "unc-m-h8": [
   505,
@@ -16365,7 +16363,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   482,
   491,
   452,
-  483
+  485
  ],
  "unc-m-h9": [
   748,
@@ -16378,7 +16376,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   650,
   659,
   673,
-  570
+  568
  ],
  "unc-w-h2": [
   204,
@@ -16430,7 +16428,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   701,
   692,
   810,
-  763
+  766
  ],
  "usc-m-h13": [
   59,
@@ -16456,7 +16454,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   546,
   553,
   505,
-  466
+  468
  ],
  "usc-m-h8": [
   19,
@@ -16482,7 +16480,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   586,
   597,
   611,
-  472
+  474
  ],
  "usc-w-h12": [
   423,
@@ -16521,7 +16519,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   224,
   226,
   244,
-  201
+  199
  ],
  "usd-m-p8": [
   342,
@@ -16534,7 +16532,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   436,
   380,
   329,
-  215
+  214
  ],
  "usd-w-h6": [
   730,
@@ -16553,16 +16551,16 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   900,
   892,
   887,
-  883
+  881
  ],
  "usf-m-h4": [
   859,
   849,
-  858
+  859
  ],
  "usf-m-n1": [
   804,
-  649
+  636
  ],
  "utah-w-h2": [
   839,
@@ -16627,7 +16625,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   269,
   275,
   280,
-  180
+  179
  ],
  "uva-m-h5": [
   177,
@@ -16640,7 +16638,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   150,
   153,
   151,
-  179
+  178
  ],
  "uva-m-h6": [
   854,
@@ -16676,7 +16674,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   831,
   582,
   591,
-  633
+  630
  ],
  "uva-m-p9": [
   712,
@@ -16689,7 +16687,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   754,
   752,
   758,
-  726
+  728
  ],
  "uva-w-h3": [
   308,
@@ -16740,7 +16738,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   559,
   620,
   627,
-  728
+  730
  ],
  "van-m-p8": [
   799,
@@ -16753,7 +16751,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   841,
   837,
   851,
-  808
+  810
  ],
  "van-w-h3": [
   845,
@@ -16791,7 +16789,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   393,
   400,
   394,
-  449
+  450
  ],
  "wake-m-h1": [
   675,
@@ -16804,7 +16802,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   657,
   666,
   649,
-  569
+  567
  ],
  "wake-m-h15": [
   265,
@@ -16817,7 +16815,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   275,
   279,
   305,
-  304
+  303
  ],
  "wake-m-h17": [
   356,
@@ -16830,7 +16828,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   382,
   391,
   418,
-  529
+  528
  ],
  "wake-m-h24": [
   178,
@@ -16886,7 +16884,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   505,
   510,
   506,
-  487
+  449
  ],
  "wash-w-h7": [
   517,
@@ -16912,7 +16910,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   349,
   356,
   354,
-  494
+  495
  ],
  "wisc-w-h9": [
   607,
@@ -16949,7 +16947,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
   770,
   749,
   759,
-  719
+  667
  ],
  "uga-p7": [
   939
@@ -17382,7 +17380,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "fla-m-p8": [
   764,
-  762
+  765
  ],
  "fla-m-p9": [
   1536
@@ -17462,14 +17460,14 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "ou-m-p6": [
   793,
-  622
+  620
  ],
  "uva-m-p1": [
   1815
  ],
  "uva-m-p4": [
   395,
-  400
+  398
  ],
  "uva-m-p6": [
   1925
@@ -17518,21 +17516,21 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "clem-m-p7": [
   743,
-  770
+  772
  ],
  "clem-m-p8": [
   2011
  ],
  "clem-m-p9": [
   717,
-  713
+  716
  ],
  "ncst-m-p3": [
   1695
  ],
  "ncst-m-p4": [
   846,
-  857
+  858
  ],
  "ncst-m-p7": [
   1774
@@ -17551,18 +17549,18 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "wake-m-p3": [
   807,
-  823
+  826
  ],
  "wake-m-p5": [
   299,
-  258
+  256
  ],
  "wake-m-p6": [
   992
  ],
  "wake-m-p8": [
   777,
-  800
+  802
  ],
  "lou-m-p5": [
   1925
@@ -17587,7 +17585,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "cal-m-p9": [
   854,
-  829
+  831
  ],
  "cal-m-p10": [
   1925
@@ -17616,7 +17614,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "smu-m-fp12": [
   477,
-  492
+  493
  ],
  "smu-m-fp13": [
   2155
@@ -17738,7 +17736,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "clem-m-fp327": [
   679,
-  552
+  550
  ],
  "vt-m-fp354": [
   1068
@@ -17748,11 +17746,11 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "ill-m-fp369": [
   849,
-  860
+  792
  ],
  "ncst-m-fp370": [
   723,
-  690
+  693
  ],
  "ucla-m-fp371": [
   1771
@@ -17807,7 +17805,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "fla-m-n4": [
   534,
-  522
+  523
  ],
  "fsu-m-n3": [
   2287
@@ -17823,7 +17821,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "lsu-m-n4": [
   300,
-  307
+  306
  ],
  "miami-m-n5": [
   913
@@ -17878,7 +17876,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "tamu-m-n8": [
   703,
-  725
+  727
  ],
  "tamu-m-n6": [
   1244
@@ -17921,7 +17919,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "uk-m-n4": [
   842,
-  814
+  816
  ],
  "uk-m-n6": [
   1401
@@ -17997,7 +17995,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "corn-m-p3": [
   863,
-  880
+  878
  ],
  "corn-m-p7": [
   998
@@ -18055,7 +18053,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "mich-m-p6": [
   776,
-  799
+  801
  ],
  "mich-m-p10": [
   1522
@@ -18107,14 +18105,14 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "osu-m-p5": [
   730,
-  752
+  754
  ],
  "osu-m-p6": [
   1640
  ],
  "osu-m-p7": [
   561,
-  577
+  576
  ],
  "osu-m-p8": [
   1525
@@ -18142,18 +18140,18 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "pepp-m-p5": [
   808,
-  824
+  827
  ],
  "pepp-m-p6": [
   398,
-  405
+  403
  ],
  "prin-m-p1": [
   1247
  ],
  "prin-m-p3": [
   589,
-  609
+  608
  ],
  "prin-m-p6": [
   1672
@@ -18175,21 +18173,21 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "tcu-m-p1": [
   521,
-  541
+  544
  ],
  "tcu-m-p2": [
   1459
  ],
  "tcu-m-p3": [
   600,
-  602
+  601
  ],
  "tcu-m-p4": [
   1069
  ],
  "tcu-m-p5": [
   624,
-  571
+  569
  ],
  "tcu-m-p9": [
   1821
@@ -18238,7 +18236,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "ucf-m-p7": [
   797,
-  825
+  828
  ],
  "ucf-m-p8": [
   1759
@@ -18257,7 +18255,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "ucla-m-p10": [
   411,
-  420
+  418
  ],
  "ucla-m-p11": [
   2177
@@ -18336,14 +18334,14 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "ala-m-h1": [
   405,
-  411
+  408
  ],
  "ariz-m-h4": [
   1133
  ],
  "ark-m-h14": [
   801,
-  817
+  819
  ],
  "aub-m-h1": [
   1868
@@ -18399,7 +18397,7 @@ export const proRankHistory = globalThis.__BAGEL_REMOTE__?.["proRankings"]?.proR
  ],
  "tamu-m-h16": [
   876,
-  749
+  751
  ],
  "tamu-m-h2": [
   1734

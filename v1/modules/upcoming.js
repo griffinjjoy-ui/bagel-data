@@ -4,54 +4,124 @@
 // included). Opponent + event, no result yet. Re-run the script to refresh.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "neb-m-h6",
-  "name": "Calvin Mueller",
-  "teamId": "neb-m",
+  "playerId": "temple-m-n1",
+  "name": "Adrien Ducruet",
+  "teamId": "temple-m",
   "gender": "men",
-  "opponent": "Hao Sheng Koay",
+  "opponent": "Azuma Visaya",
   "event": "M25 Bali",
-  "date": "2026-12-29",
-  "day": "tomorrow"
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "fla-m-n1",
+  "name": "Alaa Trifi",
+  "teamId": "fla-m",
+  "gender": "men",
+  "opponent": "Amir Omarkhanov",
+  "event": "M15 Monastir",
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "usc-m-p3",
+  "name": "Branko Djuric",
+  "teamId": "usc-m",
+  "gender": "men",
+  "opponent": "Reda El Aouni",
+  "event": "M25 Marrakech",
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "miami-w-fp324",
+  "name": "Ela Plosnik",
+  "teamId": "miami-w",
+  "gender": "women",
+  "opponent": "Jiangxue Han",
+  "event": "W15 Monastir",
+  "date": "2026-12-30",
+  "day": "today"
  },
  {
   "playerId": "colum-w-n2",
   "name": "Margot Phanthala",
   "teamId": "colum-w",
   "gender": "women",
-  "opponent": "Sana Garakani",
+  "opponent": "Yoana Moneva",
   "event": "W15 Monastir",
-  "date": "2026-12-29",
-  "day": "tomorrow"
+  "date": "2026-12-30",
+  "day": "today"
  },
  {
-  "playerId": "tex-p10",
-  "name": "Mathilde Ngijol-Carré",
-  "teamId": "tex-w",
+  "playerId": "wisc-w-p7",
+  "name": "Maria Sholokhova",
+  "teamId": "wisc-w",
   "gender": "women",
-  "opponent": "Eva Zabolotnaia",
+  "opponent": "Nehir Dogan",
   "event": "W15 Monastir",
-  "date": "2026-12-29",
-  "day": "tomorrow"
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "stan-m-p5",
+  "name": "Nathan Barki",
+  "teamId": "stan-m",
+  "gender": "men",
+  "opponent": "Gunawan Trismuwantara",
+  "event": "M25 Bali",
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "ou-w-n3",
+  "name": "Reina Goto",
+  "teamId": "ou-w",
+  "gender": "women",
+  "opponent": "Kashish Bhatia",
+  "event": "W35 Pune",
+  "date": "2026-12-30",
+  "day": "today"
  },
  {
   "playerId": "pepp-w-p4",
   "name": "Shihomi Leong",
   "teamId": "pepp-w",
   "gender": "women",
-  "opponent": "Soha Sadiq",
+  "opponent": "Hiroko Kuwata",
   "event": "W35 Pune",
-  "date": "2026-12-29",
-  "day": "tomorrow"
+  "date": "2026-12-30",
+  "day": "today"
  },
  {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
-  "gender": "women",
-  "opponent": "Zuzanna Bednarz",
-  "event": "W35 Pune",
-  "date": "2026-12-29",
-  "day": "tomorrow"
+  "playerId": "uk-m-h15",
+  "name": "Taha Baadi",
+  "teamId": "uk-m",
+  "gender": "men",
+  "opponent": "Alex Marti Pujolras",
+  "event": "M25 Marrakech",
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "usf-m-n1",
+  "name": "Walid Ahouda",
+  "teamId": "usf-m",
+  "gender": "men",
+  "opponent": "Yassine Dlimi",
+  "event": "M25 Marrakech",
+  "date": "2026-12-30",
+  "day": "today"
+ },
+ {
+  "playerId": "tenn-m-h11",
+  "name": "Younes Lalami",
+  "teamId": "tenn-m",
+  "gender": "men",
+  "opponent": "Ivan Gakhov",
+  "event": "M25 Marrakech",
+  "date": "2026-12-30",
+  "day": "today"
  }
 ];
 
@@ -61,7 +131,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 // RapidAPI carries no doubles, so the list is honestly empty.
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-28","2026-12-29"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-30","2026-12-31"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
