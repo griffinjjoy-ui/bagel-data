@@ -119,6 +119,28 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
    "reachedTone": "neutral"
   }
  ],
+ "colum-w-n2": [
+  {
+   "key": "845025996",
+   "name": "W15 Monastir",
+   "date": "2026-12-29",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_gapi9NxYAZ",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Yoana Moneva",
+     "score": "7-6(5) 6-0"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
  "fla-m-n1": [
   {
    "key": "813109720",
@@ -134,7 +156,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": false,
      "opponent": "Amir Omarkhanov",
-     "score": "6-2 6-3"
+     "score": "6-2 6-3",
+     "st": ",,,2,4,25,56|,,,6,10,32,51"
     }
    ],
    "reached": "First",
@@ -1154,6 +1177,26 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
   }
  ],
  "usf-m-n1": [
+  {
+   "key": "805915122",
+   "name": "M25 Marrakech",
+   "date": "2026-12-30",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_SklAe5NSIF",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Yassine Dlimi",
+     "score": "4-6 6-4 7-5"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  },
   {
    "key": "892911429",
    "name": "M25 Punta Cana",

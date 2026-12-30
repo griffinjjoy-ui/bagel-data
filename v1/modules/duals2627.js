@@ -324,7 +324,7 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-01-23","g":"women","a":{"t":"aub-w","n":"Auburn"},"b":{"t":null,"n":"Western Carolina"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"aub-w","n":"Auburn"},"b":{"t":"hou-w","n":"Houston"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"ucla-w","n":"UCLA"},"b":{"t":"cal-w","n":"California"},"s":null,"h":1,"tm":"1:00 PM PT","src":"site"},
-{"d":"2027-01-23","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":"fla-w","n":"Florida"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-01-23","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":"fla-w","n":"Florida"},"s":null,"h":0,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"corn-w","n":"Cornell"},"b":{"t":null,"n":"Fordham University"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"corn-w","n":"Cornell"},"b":{"t":null,"n":"St. Bonaventure University"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"cpoly-w","n":"Cal Poly"},"b":{"t":null,"n":"Colorado State"},"s":null,"h":1,"tm":null,"src":"site"},
@@ -2521,4 +2521,7 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-04-30","g":"women","a":{"t":"ucsd-w","n":"UC San Diego"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-05-01","g":"men","a":{"t":"colum-m","n":"Columbia"},"b":{"t":"corn-m","n":"Cornell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-21","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Quarterfinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"}];
+{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-01-24","g":"men","a":{"t":"osu-m","n":"Ohio State"},"b":{"t":null,"n":"Youngstown State"},"s":null,"h":1,"tm":"4:00 PM ET","src":"site","lv":"ss:ohiostatedev/mten"},
+{"d":"2027-01-08","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":null,"n":"College of Charleston"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-01-23","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":"asu-w","n":"Arizona State"},"s":null,"h":0,"tm":null,"src":"site"}];

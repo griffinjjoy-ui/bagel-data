@@ -57,6 +57,19 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-12-30"
  },
  {
+  "playerId": "colum-w-n2",
+  "name": "Margot Phanthala",
+  "teamId": "colum-w",
+  "teamName": "Columbia",
+  "gender": "women",
+  "event": "W15 Monastir",
+  "round": "First",
+  "won": true,
+  "opponent": "Yoana Moneva",
+  "result": "7-6(5) 6-0",
+  "date": "2026-12-30"
+ },
+ {
   "playerId": "wisc-w-p7",
   "name": "Maria Sholokhova",
   "teamId": "wisc-w",
@@ -106,6 +119,32 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": true,
   "opponent": "Malek El-Qurneh",
   "result": "6-0 6-2",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "usf-m-n1",
+  "name": "Walid Ahouda",
+  "teamId": "usf-m",
+  "teamName": "South Florida",
+  "gender": "men",
+  "event": "M25 Marrakech",
+  "round": "First",
+  "won": false,
+  "opponent": "Yassine Dlimi",
+  "result": "4-6 6-4 7-5",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "ucf-m-fp42",
+  "name": "Yassine Dlimi",
+  "teamId": "ucf-m",
+  "teamName": "UCF",
+  "gender": "men",
+  "event": "M25 Marrakech",
+  "round": "First",
+  "won": true,
+  "opponent": "Walid Ahouda",
+  "result": "4-6 6-4 7-5",
   "date": "2026-12-30"
  },
  {
@@ -3095,6 +3134,32 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "result": "6-3 6-1",
   "date": "2025-05-11"
  },
+ "colum-m-n4": {
+  "playerId": "colum-m-n4",
+  "name": "Damir Zhalgasbay",
+  "teamId": "colum-m",
+  "teamName": "Columbia",
+  "gender": "men",
+  "event": "M15 Ann Arbor, MI",
+  "round": "1/4",
+  "won": false,
+  "opponent": "Max Dahlin",
+  "result": "6-1 ret.",
+  "date": "2026-10-02"
+ },
+ "colum-m-p1": {
+  "playerId": "colum-m-p1",
+  "name": "Thanaphat Boosarawongse",
+  "teamId": "colum-m",
+  "teamName": "Columbia",
+  "gender": "men",
+  "event": "M15 Ann Arbor, MI",
+  "round": "Second",
+  "won": false,
+  "opponent": "Nikola Djosic",
+  "result": "7-6(6) 6-3",
+  "date": "2026-10-01"
+ },
  "colum-m-p5": {
   "playerId": "colum-m-p5",
   "name": "Jakub Katuch",
@@ -3114,12 +3179,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "colum-w",
   "teamName": "Columbia",
   "gender": "women",
-  "event": "W15 Tianjin",
-  "round": "Q3",
-  "won": false,
-  "opponent": "Sunam Jeong",
-  "result": "6-1 6-4",
-  "date": "2026-08-18"
+  "event": "W15 Monastir",
+  "round": "First",
+  "won": true,
+  "opponent": "Yoana Moneva",
+  "result": "7-6(5) 6-0",
+  "date": "2026-12-30"
  },
  "colum-w-n3": {
   "playerId": "colum-w-n3",
@@ -7059,6 +7124,19 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "opponent": "Max Dahlin",
   "result": "6-2 6-3",
   "date": "2026-10-03"
+ },
+ "mich-m-p2": {
+  "playerId": "mich-m-p2",
+  "name": "Benjamin Azar",
+  "teamId": "mich-m",
+  "teamName": "Michigan",
+  "gender": "men",
+  "event": "M15 Ann Arbor, MI",
+  "round": "Second",
+  "won": false,
+  "opponent": "John Hallquist Lithen",
+  "result": "6-4 6-0",
+  "date": "2026-10-01"
  },
  "mich-m-p4": {
   "playerId": "mich-m-p4",
@@ -14762,12 +14840,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "ucf-m",
   "teamName": "UCF",
   "gender": "men",
-  "event": "M25 Punta Cana",
+  "event": "M25 Marrakech",
   "round": "First",
-  "won": false,
-  "opponent": "Nathan Cox",
-  "result": "6-3 6-4",
-  "date": "2026-12-16"
+  "won": true,
+  "opponent": "Walid Ahouda",
+  "result": "4-6 6-4 7-5",
+  "date": "2026-12-30"
  },
  "ucf-m-fp43": {
   "playerId": "ucf-m-fp43",
@@ -17427,12 +17505,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "usf-m",
   "teamName": "South Florida",
   "gender": "men",
-  "event": "M25 Punta Cana",
-  "round": "1/4",
+  "event": "M25 Marrakech",
+  "round": "First",
   "won": false,
-  "opponent": "Ivan Gakhov",
-  "result": "6-4 6-3",
-  "date": "2026-12-18"
+  "opponent": "Yassine Dlimi",
+  "result": "4-6 6-4 7-5",
+  "date": "2026-12-30"
  },
  "usf-m-n3": {
   "playerId": "usf-m-n3",
@@ -19395,14 +19473,16 @@ function withLive() {
   withLive.for = snap;
   const hub = (snap?.results ?? []).filter((x) => !x.dbl && x.pid && x.sc);
   if (!hub.length) { withLive.rows = onTourWeek; return withLive.rows; }
-  const have = new Set(onTourWeek.map((r) => `${r.playerId}|${surOf(r.opponent)}`));
+  // §530: a player idle for 10 days has no row here, so the name comes from their last
+  // match on file; and only a row from the same days is the same match (rematches happen)
+  const have = new Map(onTourWeek.map((r) => [`${r.playerId}|${surOf(r.opponent)}`, r.date]).reverse());
   const who = new Map(onTourWeek.map((r) => [r.playerId, r]));
   const add = [];
   for (const x of hub) {
-    const base = who.get(x.pid);
+    const base = who.get(x.pid) ?? proLatestByPlayer[x.pid];
     const key = `${x.pid}|${surOf(x.opp)}`;
-    if (!base || have.has(key)) continue;
-    have.add(key);
+    if (!base || (have.has(key) && Math.abs(Date.parse(x.date) - Date.parse(have.get(key))) < 3 * 864e5)) continue;
+    have.set(key, x.date);
     add.push({ playerId: x.pid, name: base.name, teamId: base.teamId, teamName: base.teamName, gender: base.gender, event: x.ev, round: x.q ? "Q" : HUB_RD[x.rd] ?? x.rd ?? "", won: !!x.won, opponent: x.opp, result: x.scW ?? x.sc, date: x.date, live: true });
   }
   withLive.rows = add.length ? [...onTourWeek, ...add] : onTourWeek;
