@@ -121,6 +121,26 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
  ],
  "fla-m-n1": [
   {
+   "key": "813109720",
+   "name": "M15 Monastir",
+   "date": "2026-12-29",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_WZzQksHrz7",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": false,
+     "opponent": "Amir Omarkhanov",
+     "score": "6-2 6-3"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  },
+  {
    "key": "824171872",
    "name": "M25 Monastir",
    "date": "2026-12-15",
@@ -1110,6 +1130,29 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
    "reachedTone": "neutral"
   }
  ],
+ "usc-m-p3": [
+  {
+   "key": "805915122",
+   "name": "M25 Marrakech",
+   "date": "2026-12-30",
+   "surface": "Clay",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_7Y4mxXNvVW",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Reda El Aouni",
+     "score": "6-4 6-4",
+     "st": ",,,3,11,39,53|,,,1,2,48,87"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral"
+  }
+ ],
  "usf-m-n1": [
   {
    "key": "892911429",
@@ -1475,6 +1518,27 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
   }
  ],
  "okst-m-p10": [
+  {
+   "key": "813109720",
+   "name": "M15 Monastir",
+   "date": "2026-12-29",
+   "surface": "Hard",
+   "tier": "ITF",
+   "matches": [
+    {
+     "id": "cd-itf_o7NuAHj9fG",
+     "date": "2026-12-30",
+     "roundId": 4,
+     "round": "First",
+     "won": true,
+     "opponent": "Malek El-Qurneh",
+     "score": "6-0 6-2"
+    }
+   ],
+   "reached": "First",
+   "reachedTone": "neutral",
+   "since": "2026-10-03"
+  },
   {
    "key": "813109723",
    "name": "M15 Monastir",

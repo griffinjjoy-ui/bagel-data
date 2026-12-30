@@ -5,6 +5,19 @@
 // on the ITF/Challenger/WTA-ATP circuit right now, ranked or not.
 export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWeek ?? [
  {
+  "playerId": "fla-m-n1",
+  "name": "Alaa Trifi",
+  "teamId": "fla-m",
+  "teamName": "Florida",
+  "gender": "men",
+  "event": "M15 Monastir",
+  "round": "First",
+  "won": false,
+  "opponent": "Amir Omarkhanov",
+  "result": "6-2 6-3",
+  "date": "2026-12-30"
+ },
+ {
   "playerId": "haw-m-p9",
   "name": "Azuma Visaya",
   "teamId": "haw-m",
@@ -15,6 +28,45 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": true,
   "opponent": "Filip Peliwo",
   "result": "0-6 4-2 ret.",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "usc-m-p3",
+  "name": "Branko Djuric",
+  "teamId": "usc-m",
+  "teamName": "USC",
+  "gender": "men",
+  "event": "M25 Marrakech",
+  "round": "First",
+  "won": true,
+  "opponent": "Reda El Aouni",
+  "result": "6-4 6-4",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "wvu-w-n2",
+  "name": "Ela Plosnik",
+  "teamId": "wvu-w",
+  "teamName": "West Virginia",
+  "gender": "women",
+  "event": "W15 Monastir",
+  "round": "First",
+  "won": false,
+  "opponent": "Jiangxue Han",
+  "result": "7-5 6-1",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "wisc-w-p7",
+  "name": "Maria Sholokhova",
+  "teamId": "wisc-w",
+  "teamName": "Wisconsin",
+  "gender": "women",
+  "event": "W15 Monastir",
+  "round": "First",
+  "won": true,
+  "opponent": "Nehir Dogan",
+  "result": "6-0 6-0",
   "date": "2026-12-30"
  },
  {
@@ -41,6 +93,32 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": true,
   "opponent": "Hiroko Kuwata",
   "result": "6-4 6-1",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "okst-m-p10",
+  "name": "Sydney Zick",
+  "teamId": "okst-m",
+  "teamName": "Oklahoma State",
+  "gender": "men",
+  "event": "M15 Monastir",
+  "round": "First",
+  "won": true,
+  "opponent": "Malek El-Qurneh",
+  "result": "6-0 6-2",
+  "date": "2026-12-30"
+ },
+ {
+  "playerId": "tenn-m-h11",
+  "name": "Younes Lalami",
+  "teamId": "tenn-m",
+  "teamName": "Tennessee",
+  "gender": "men",
+  "event": "M25 Marrakech",
+  "round": "First",
+  "won": false,
+  "opponent": "Ivan Gakhov",
+  "result": "6-2 6-2",
   "date": "2026-12-30"
  },
  {
@@ -197,19 +275,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Ali Yazdani",
   "result": "7-5 6-2",
-  "date": "2026-12-24"
- },
- {
-  "playerId": "okst-m-p10",
-  "name": "Sydney Zick",
-  "teamId": "okst-m",
-  "teamName": "Oklahoma State",
-  "gender": "men",
-  "event": "M15 Monastir",
-  "round": "Second",
-  "won": false,
-  "opponent": "Roan Jones",
-  "result": "6-2 6-3",
   "date": "2026-12-24"
  },
  {
@@ -4258,12 +4323,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "fla-m",
   "teamName": "Florida",
   "gender": "men",
-  "event": "M25 Monastir",
+  "event": "M15 Monastir",
   "round": "First",
   "won": false,
-  "opponent": "Diogo Marques",
-  "result": "6-2 3-6 6-2",
-  "date": "2026-12-16"
+  "opponent": "Amir Omarkhanov",
+  "result": "6-2 6-3",
+  "date": "2026-12-30"
  },
  "fla-m-n2": {
   "playerId": "fla-m-n2",
@@ -9069,11 +9134,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Oklahoma State",
   "gender": "men",
   "event": "M15 Monastir",
-  "round": "Second",
-  "won": false,
-  "opponent": "Roan Jones",
-  "result": "6-2 6-3",
-  "date": "2026-12-24"
+  "round": "First",
+  "won": true,
+  "opponent": "Malek El-Qurneh",
+  "result": "6-0 6-2",
+  "date": "2026-12-30"
  },
  "okst-m-p2": {
   "playerId": "okst-m-p2",
@@ -13189,12 +13254,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "tenn-m",
   "teamName": "Tennessee",
   "gender": "men",
-  "event": "Monastir 3 Challenger",
-  "round": "Q1",
+  "event": "M25 Marrakech",
+  "round": "First",
   "won": false,
-  "opponent": "Grigory Shebekin",
-  "result": "6-4 6-2",
-  "date": "2026-12-06"
+  "opponent": "Ivan Gakhov",
+  "result": "6-2 6-2",
+  "date": "2026-12-30"
  },
  "tenn-m-h15": {
   "playerId": "tenn-m-h15",
@@ -16920,12 +16985,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "usc-m",
   "teamName": "USC",
   "gender": "men",
-  "event": "Monastir 2 Challenger",
-  "round": "Second",
-  "won": false,
-  "opponent": "Kimmer Coppejans",
-  "result": "7-5 4-6 7-5",
-  "date": "2026-11-25"
+  "event": "M25 Marrakech",
+  "round": "First",
+  "won": true,
+  "opponent": "Reda El Aouni",
+  "result": "6-4 6-4",
+  "date": "2026-12-30"
  },
  "usc-m-p6": {
   "playerId": "usc-m-p6",
@@ -19143,12 +19208,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "wisc-w",
   "teamName": "Wisconsin",
   "gender": "women",
-  "event": "W50 Huamantla",
-  "round": "Second",
-  "won": false,
-  "opponent": "Victoria Rodriguez",
-  "result": "7-6 2-6 4-2 ret.",
-  "date": "2026-11-05"
+  "event": "W15 Monastir",
+  "round": "First",
+  "won": true,
+  "opponent": "Nehir Dogan",
+  "result": "6-0 6-0",
+  "date": "2026-12-30"
  },
  "wisc-w-p8": {
   "playerId": "wisc-w-p8",
@@ -19234,12 +19299,12 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamId": "wvu-w",
   "teamName": "West Virginia",
   "gender": "women",
-  "event": "W15 Lousada",
+  "event": "W15 Monastir",
   "round": "First",
   "won": false,
-  "opponent": "Elza Tomase",
-  "result": "6-1 6-1",
-  "date": "2026-12-02"
+  "opponent": "Jiangxue Han",
+  "result": "7-5 6-1",
+  "date": "2026-12-30"
  },
  "wvu-w-p3": {
   "playerId": "wvu-w-p3",

@@ -1,5 +1,5 @@
 {
- "version": "744f266b4d",
+ "version": "6112dca3ca",
  "asOf": "2026-12-30",
  "files": {
   "proRankings.js": {
@@ -7,12 +7,12 @@
    "bytes": 318012
   },
   "onTourWeek.js": {
-   "hash": "ee60ac87a3",
-   "bytes": 429006
+   "hash": "fdde2b1880",
+   "bytes": 430301
   },
   "upcoming.js": {
-   "hash": "dd95e26489",
-   "bytes": 3455
+   "hash": "c78021eb5f",
+   "bytes": 5946
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -43,8 +43,8 @@
    "bytes": 3238
   },
   "proDraws.js": {
-   "hash": "352dc554bd",
-   "bytes": 50008
+   "hash": "d946f76e99",
+   "bytes": 50751
   },
   "doublesRecords.js": {
    "hash": "47e70f8b9d",
@@ -71,12 +71,12 @@
    "bytes": 13315
   },
   "bagelRankings.js": {
-   "hash": "0373e4b68c",
+   "hash": "9849d61827",
    "bytes": 367
   },
   "recentProEvents.js": {
-   "hash": "143c6fa979",
-   "bytes": 39489
+   "hash": "2c95755808",
+   "bytes": 40738
   }
  }
 }
