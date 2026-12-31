@@ -4,8 +4,9 @@
 // compact record per dual; src/data/mockData.js expands them. The remote hook
 // is written here, not left to apply-remote-overrides: a build made between the
 // two steps shipped a module that ignored every published score.
-export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-30";
+export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2026-12-31";
 export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?? [{"d":"2027-01-08","g":"men","a":{"t":"tex-m","n":"Texas"},"b":{"t":null,"n":"Lamar"},"s":null,"h":1,"tm":"3:00 PM CT","src":"site"},
+{"d":"2027-01-08","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":null,"n":"College of Charleston"},"s":null,"h":2,"tm":null,"src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ark-m","n":"Arkansas"},"b":{"t":null,"n":"San Diego State"},"s":null,"h":0,"tm":"11:00 AM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ucsd-m","n":"UC San Diego"},"b":{"t":"ark-m","n":"Arkansas"},"s":null,"h":1,"tm":"6:00 PM CT","src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"fsu-m","n":"Florida State"},"b":{"t":null,"n":"University of Southern Mississippi"},"s":null,"h":1,"tm":null,"src":"site"},
@@ -320,6 +321,7 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-01-23","g":"men","a":{"t":"yale-m","n":"Yale"},"b":{"t":null,"n":"Bryant"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"men","a":{"t":"yale-m","n":"Yale"},"b":{"t":null,"n":"University at Buffalo"},"s":null,"h":2,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"ariz-w","n":"Arizona"},"b":{"t":"van-w","n":"Vanderbilt"},"s":null,"h":2,"tm":"1:00 PM MT","src":"site"},
+{"d":"2027-01-23","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":"asu-w","n":"Arizona State"},"s":null,"h":0,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"asu-w","n":"Arizona State"},"b":{"t":"fla-w","n":"Florida"},"s":null,"h":0,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"aub-w","n":"Auburn"},"b":{"t":null,"n":"Western Carolina"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-01-23","g":"women","a":{"t":"aub-w","n":"Auburn"},"b":{"t":"hou-w","n":"Houston"},"s":null,"h":1,"tm":null,"src":"site"},
@@ -2521,7 +2523,4 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-04-30","g":"women","a":{"t":"ucsd-w","n":"UC San Diego"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-05-01","g":"men","a":{"t":"colum-m","n":"Columbia"},"b":{"t":"corn-m","n":"Cornell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-21","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Quarterfinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-01-24","g":"men","a":{"t":"osu-m","n":"Ohio State"},"b":{"t":null,"n":"Youngstown State"},"s":null,"h":1,"tm":"4:00 PM ET","src":"site","lv":"ss:ohiostatedev/mten"},
-{"d":"2027-01-08","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":null,"n":"College of Charleston"},"s":null,"h":2,"tm":null,"src":"site"},
-{"d":"2027-01-23","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":"asu-w","n":"Arizona State"},"s":null,"h":0,"tm":null,"src":"site"}];
+{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"}];

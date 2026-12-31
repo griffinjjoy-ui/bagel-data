@@ -3,126 +3,6 @@
 // `at` is the UTC start time. Consumers go through upcomingFeed.js.
 export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
  {
-  "playerId": "neb-m-h6",
-  "name": "Calvin Mueller",
-  "teamId": "neb-m",
-  "gender": "men",
-  "opponent": "Robert Strombachs",
-  "opponentKey": "atp_207669",
-  "opponentPid": null,
-  "opponentCountry": "LAT",
-  "event": "M25 Bali",
-  "eventRaw": "M25 Bali",
-  "level": "M25",
-  "tour": "atp",
-  "qualifying": false,
-  "round": "R16",
-  "date": "2026-12-31",
-  "at": "2026-12-31T03:00:00.000Z",
-  "court": "Court F",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": "itf_UAg3Sq3iw7",
-  "tournamentKey": "itf_atp_2026_m25-bali",
-  "day": "tomorrow"
- },
- {
-  "playerId": "haw-m-p9",
-  "name": "Azuma Visaya",
-  "teamId": "haw-m",
-  "gender": "men",
-  "opponent": "M. Echargui",
-  "opponentKey": null,
-  "opponentPid": null,
-  "opponentCountry": null,
-  "event": "M25 Bali",
-  "eventRaw": "M25 Bali",
-  "level": "M25",
-  "tour": "atp",
-  "qualifying": false,
-  "round": "R16",
-  "date": "2026-12-31",
-  "at": "2026-12-31T03:00:00.000Z",
-  "court": "Court C",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": "itf_5Y93INJoQl",
-  "tournamentKey": "itf_atp_2026_m25-bali",
-  "day": "tomorrow"
- },
- {
-  "playerId": "isu-w-h3",
-  "name": "Thasaporn Naklo",
-  "teamId": "isu-w",
-  "gender": "women",
-  "opponent": "Maria Golovina",
-  "opponentKey": "wta_261015",
-  "opponentPid": null,
-  "opponentCountry": "RUS",
-  "event": "W35 Pune",
-  "eventRaw": "W35 Pune 2",
-  "level": "W35",
-  "tour": "wta",
-  "qualifying": false,
-  "round": "R16",
-  "date": "2026-12-31",
-  "at": "2026-12-31T04:00:00.000Z",
-  "court": "Court 3",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": "itf_ogSVeuoopa",
-  "tournamentKey": "itf_wta_2026_w35-pune-2",
-  "day": "tomorrow"
- },
- {
-  "playerId": "pepp-w-p4",
-  "name": "Shihomi Leong",
-  "teamId": "pepp-w",
-  "gender": "women",
-  "opponent": "Elina Nepliy",
-  "opponentKey": "wta_213896",
-  "opponentPid": null,
-  "opponentCountry": "RUS",
-  "event": "W35 Pune",
-  "eventRaw": "W35 Pune 2",
-  "level": "W35",
-  "tour": "wta",
-  "qualifying": false,
-  "round": "R16",
-  "date": "2026-12-31",
-  "at": "2026-12-31T04:00:00.000Z",
-  "court": "Court 1",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": "itf_x6IjqTSj75",
-  "tournamentKey": "itf_wta_2026_w35-pune-2",
-  "day": "tomorrow"
- },
- {
-  "playerId": "ou-w-n3",
-  "name": "Reina Goto",
-  "teamId": "ou-w",
-  "gender": "women",
-  "opponent": "Sahaja Yamalapalli",
-  "opponentKey": "wta_246481",
-  "opponentPid": null,
-  "opponentCountry": "IND",
-  "event": "W35 Pune",
-  "eventRaw": "W35 Pune 2",
-  "level": "W35",
-  "tour": "wta",
-  "qualifying": false,
-  "round": "R16",
-  "date": "2026-12-31",
-  "at": "2026-12-31T05:00:00.000Z",
-  "court": "Court 1",
-  "status": "scheduled",
-  "score": null,
-  "matchKey": "itf_7gi4ffIs8C",
-  "tournamentKey": "itf_wta_2026_w35-pune-2",
-  "day": "tomorrow"
- },
- {
   "playerId": "okst-m-p10",
   "name": "Sydney Zick",
   "teamId": "okst-m",
@@ -144,7 +24,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": "itf_8I7uPAPXDN",
   "tournamentKey": "itf_atp_2026_m15-monastir-46",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "colum-w-n2",
@@ -168,7 +48,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": "itf_tdNkNbRKDv",
   "tournamentKey": "itf_wta_2026_w15-monastir-38",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "colo-w-h1",
@@ -192,7 +72,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": "itf_QhHIaU2VaD",
   "tournamentKey": "itf_wta_2026_w15-monastir-38",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "wisc-w-p7",
@@ -216,7 +96,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": "itf_WHTYYeh9QW",
   "tournamentKey": "itf_wta_2026_w15-monastir-38",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "usc-m-p3",
@@ -240,7 +120,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
   "score": null,
   "matchKey": "itf_LA59UmXBjO",
   "tournamentKey": "itf_atp_2026_m25-marrakech-2",
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "ucf-m-fp42",
@@ -268,7 +148,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
    1,
    0
   ],
-  "day": "tomorrow"
+  "day": "today"
  },
  {
   "playerId": "stan-m-h4",
@@ -354,7 +234,7 @@ export const upcoming = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcoming ?? [
 
 export const upcomingDoubles = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDoubles ?? [];
 
-export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-30","2026-12-31","2027-01-01"];
+export const upcomingDates = globalThis.__BAGEL_REMOTE__?.["upcoming"]?.upcomingDates ?? ["2026-12-31","2027-01-01","2027-01-02"];
 
 // Scheduled matches for a gender, soonest first (today before tomorrow).
 export function getUpcoming(gender) {
