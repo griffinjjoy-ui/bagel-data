@@ -5,6 +5,19 @@
 // on the ITF/Challenger/WTA-ATP circuit right now, ranked or not.
 export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWeek ?? [
  {
+  "playerId": "colo-w-h1",
+  "name": "Aya El Sayed",
+  "teamId": "colo-w",
+  "teamName": "Colorado",
+  "gender": "women",
+  "event": "W15 Monastir",
+  "round": "Second",
+  "won": true,
+  "opponent": "Mia Wainwright",
+  "result": "6-1 6-2",
+  "date": "2026-12-31"
+ },
+ {
   "playerId": "haw-m-p9",
   "name": "Azuma Visaya",
   "teamId": "haw-m",
@@ -15,6 +28,19 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Moez Echargui",
   "result": "3-6 6-4 6-2",
+  "date": "2026-12-31"
+ },
+ {
+  "playerId": "usc-m-p3",
+  "name": "Branko Djuric",
+  "teamId": "usc-m",
+  "teamName": "USC",
+  "gender": "men",
+  "event": "M25 Marrakech",
+  "round": "Second",
+  "won": true,
+  "opponent": "Jay Clarke",
+  "result": "6-3 6-4",
   "date": "2026-12-31"
  },
  {
@@ -31,6 +57,45 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-12-31"
  },
  {
+  "playerId": "colum-w-n2",
+  "name": "Margot Phanthala",
+  "teamId": "colum-w",
+  "teamName": "Columbia",
+  "gender": "women",
+  "event": "W15 Monastir",
+  "round": "Second",
+  "won": false,
+  "opponent": "Astrid Cirotte",
+  "result": "7-6(2) 6-1",
+  "date": "2026-12-31"
+ },
+ {
+  "playerId": "wisc-w-p7",
+  "name": "Maria Sholokhova",
+  "teamId": "wisc-w",
+  "teamName": "Wisconsin",
+  "gender": "women",
+  "event": "W15 Monastir",
+  "round": "Second",
+  "won": true,
+  "opponent": "Katerina Mandelikova",
+  "result": "6-2 6-3",
+  "date": "2026-12-31"
+ },
+ {
+  "playerId": "ou-w-n3",
+  "name": "Reina Goto",
+  "teamId": "ou-w",
+  "teamName": "Oklahoma",
+  "gender": "women",
+  "event": "W35 Pune",
+  "round": "Second",
+  "won": false,
+  "opponent": "Sahaja Yamalapalli",
+  "result": "6-3 6-4",
+  "date": "2026-12-31"
+ },
+ {
   "playerId": "pepp-w-p4",
   "name": "Shihomi Leong",
   "teamId": "pepp-w",
@@ -41,6 +106,19 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Elina Nepliy",
   "result": "7-6(5) 7-5",
+  "date": "2026-12-31"
+ },
+ {
+  "playerId": "okst-m-p10",
+  "name": "Sydney Zick",
+  "teamId": "okst-m",
+  "teamName": "Oklahoma State",
+  "gender": "men",
+  "event": "M15 Monastir",
+  "round": "Second",
+  "won": true,
+  "opponent": "Timofei Derepasko",
+  "result": "7-5 6-3",
   "date": "2026-12-31"
  },
  {
@@ -57,6 +135,19 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-12-31"
  },
  {
+  "playerId": "ucf-m-fp42",
+  "name": "Yassine Dlimi",
+  "teamId": "ucf-m",
+  "teamName": "UCF",
+  "gender": "men",
+  "event": "M25 Marrakech",
+  "round": "Second",
+  "won": false,
+  "opponent": "Tiago Pereira",
+  "result": "7-6(1) 5-7 6-2",
+  "date": "2026-12-31"
+ },
+ {
   "playerId": "fla-m-n1",
   "name": "Alaa Trifi",
   "teamId": "fla-m",
@@ -67,19 +158,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "won": false,
   "opponent": "Amir Omarkhanov",
   "result": "6-2 6-3",
-  "date": "2026-12-30"
- },
- {
-  "playerId": "usc-m-p3",
-  "name": "Branko Djuric",
-  "teamId": "usc-m",
-  "teamName": "USC",
-  "gender": "men",
-  "event": "M25 Marrakech",
-  "round": "First",
-  "won": true,
-  "opponent": "Reda El Aouni",
-  "result": "6-4 6-4",
   "date": "2026-12-30"
  },
  {
@@ -96,58 +174,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "date": "2026-12-30"
  },
  {
-  "playerId": "colum-w-n2",
-  "name": "Margot Phanthala",
-  "teamId": "colum-w",
-  "teamName": "Columbia",
-  "gender": "women",
-  "event": "W15 Monastir",
-  "round": "First",
-  "won": true,
-  "opponent": "Yoana Moneva",
-  "result": "7-6(5) 6-0",
-  "date": "2026-12-30"
- },
- {
-  "playerId": "wisc-w-p7",
-  "name": "Maria Sholokhova",
-  "teamId": "wisc-w",
-  "teamName": "Wisconsin",
-  "gender": "women",
-  "event": "W15 Monastir",
-  "round": "First",
-  "won": true,
-  "opponent": "Nehir Dogan",
-  "result": "6-0 6-0",
-  "date": "2026-12-30"
- },
- {
-  "playerId": "ou-w-n3",
-  "name": "Reina Goto",
-  "teamId": "ou-w",
-  "teamName": "Oklahoma",
-  "gender": "women",
-  "event": "W35 Pune",
-  "round": "First",
-  "won": true,
-  "opponent": "Kashish Bhatia",
-  "result": "6-2 6-2",
-  "date": "2026-12-30"
- },
- {
-  "playerId": "okst-m-p10",
-  "name": "Sydney Zick",
-  "teamId": "okst-m",
-  "teamName": "Oklahoma State",
-  "gender": "men",
-  "event": "M15 Monastir",
-  "round": "First",
-  "won": true,
-  "opponent": "Malek El-Qurneh",
-  "result": "6-0 6-2",
-  "date": "2026-12-30"
- },
- {
   "playerId": "usf-m-n1",
   "name": "Walid Ahouda",
   "teamId": "usf-m",
@@ -157,19 +183,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "round": "First",
   "won": false,
   "opponent": "Yassine Dlimi",
-  "result": "4-6 6-4 7-5",
-  "date": "2026-12-30"
- },
- {
-  "playerId": "ucf-m-fp42",
-  "name": "Yassine Dlimi",
-  "teamId": "ucf-m",
-  "teamName": "UCF",
-  "gender": "men",
-  "event": "M25 Marrakech",
-  "round": "First",
-  "won": true,
-  "opponent": "Walid Ahouda",
   "result": "4-6 6-4 7-5",
   "date": "2026-12-30"
  },
@@ -185,19 +198,6 @@ export const onTourWeek = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.onTourWee
   "opponent": "Ivan Gakhov",
   "result": "6-2 6-2",
   "date": "2026-12-30"
- },
- {
-  "playerId": "colo-w-h1",
-  "name": "Aya El Sayed",
-  "teamId": "colo-w",
-  "teamName": "Colorado",
-  "gender": "women",
-  "event": "W15 Monastir",
-  "round": "First",
-  "won": true,
-  "opponent": "Maja Pawelska",
-  "result": "7-6(5) 6-1",
-  "date": "2026-12-29"
  },
  {
   "playerId": "tamu-m-p8",
@@ -3011,11 +3011,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Colorado",
   "gender": "women",
   "event": "W15 Monastir",
-  "round": "First",
+  "round": "Second",
   "won": true,
-  "opponent": "Maja Pawelska",
-  "result": "7-6(5) 6-1",
-  "date": "2026-12-29"
+  "opponent": "Mia Wainwright",
+  "result": "6-1 6-2",
+  "date": "2026-12-31"
  },
  "colo-w-h5": {
   "playerId": "colo-w-h5",
@@ -3141,11 +3141,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Columbia",
   "gender": "women",
   "event": "W15 Monastir",
-  "round": "First",
-  "won": true,
-  "opponent": "Yoana Moneva",
-  "result": "7-6(5) 6-0",
-  "date": "2026-12-30"
+  "round": "Second",
+  "won": false,
+  "opponent": "Astrid Cirotte",
+  "result": "7-6(2) 6-1",
+  "date": "2026-12-31"
  },
  "colum-w-n3": {
   "playerId": "colum-w-n3",
@@ -9173,11 +9173,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Oklahoma State",
   "gender": "men",
   "event": "M15 Monastir",
-  "round": "First",
+  "round": "Second",
   "won": true,
-  "opponent": "Malek El-Qurneh",
-  "result": "6-0 6-2",
-  "date": "2026-12-30"
+  "opponent": "Timofei Derepasko",
+  "result": "7-5 6-3",
+  "date": "2026-12-31"
  },
  "okst-m-p2": {
   "playerId": "okst-m-p2",
@@ -10343,11 +10343,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Oklahoma",
   "gender": "women",
   "event": "W35 Pune",
-  "round": "First",
-  "won": true,
-  "opponent": "Kashish Bhatia",
-  "result": "6-2 6-2",
-  "date": "2026-12-30"
+  "round": "Second",
+  "won": false,
+  "opponent": "Sahaja Yamalapalli",
+  "result": "6-3 6-4",
+  "date": "2026-12-31"
  },
  "pac-m-p3": {
   "playerId": "pac-m-p3",
@@ -14802,11 +14802,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "UCF",
   "gender": "men",
   "event": "M25 Marrakech",
-  "round": "First",
-  "won": true,
-  "opponent": "Walid Ahouda",
-  "result": "4-6 6-4 7-5",
-  "date": "2026-12-30"
+  "round": "Second",
+  "won": false,
+  "opponent": "Tiago Pereira",
+  "result": "7-6(1) 5-7 6-2",
+  "date": "2026-12-31"
  },
  "ucf-m-fp43": {
   "playerId": "ucf-m-fp43",
@@ -17025,11 +17025,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "USC",
   "gender": "men",
   "event": "M25 Marrakech",
-  "round": "First",
+  "round": "Second",
   "won": true,
-  "opponent": "Reda El Aouni",
-  "result": "6-4 6-4",
-  "date": "2026-12-30"
+  "opponent": "Jay Clarke",
+  "result": "6-3 6-4",
+  "date": "2026-12-31"
  },
  "usc-m-p6": {
   "playerId": "usc-m-p6",
@@ -19248,11 +19248,11 @@ export const proLatestByPlayer = globalThis.__BAGEL_REMOTE__?.["onTourWeek"]?.pr
   "teamName": "Wisconsin",
   "gender": "women",
   "event": "W15 Monastir",
-  "round": "First",
+  "round": "Second",
   "won": true,
-  "opponent": "Nehir Dogan",
-  "result": "6-0 6-0",
-  "date": "2026-12-30"
+  "opponent": "Katerina Mandelikova",
+  "result": "6-2 6-3",
+  "date": "2026-12-31"
  },
  "wisc-w-p8": {
   "playerId": "wisc-w-p8",

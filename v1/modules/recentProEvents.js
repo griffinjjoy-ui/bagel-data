@@ -153,9 +153,18 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "won": true,
      "opponent": "Yoana Moneva",
      "score": "7-6(5) 6-0"
+    },
+    {
+     "id": "cd-itf_tdNkNbRKDv",
+     "date": "2026-12-31",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Astrid Cirotte",
+     "score": "7-6(2) 6-1"
     }
    ],
-   "reached": "First",
+   "reached": "Second",
    "reachedTone": "neutral"
   }
  ],
@@ -712,9 +721,19 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "opponent": "Kashish Bhatia",
      "score": "6-2 6-2",
      "st": ",,,5,8,32,49|,,,1,3,27,57"
+    },
+    {
+     "id": "cd-itf_7gi4ffIs8C",
+     "date": "2026-12-31",
+     "roundId": 5,
+     "round": "Second",
+     "won": false,
+     "opponent": "Sahaja Yamalapalli",
+     "score": "6-3 6-4",
+     "st": ",,,3,12,28,61|,,,5,9,43,74"
     }
    ],
-   "reached": "First",
+   "reached": "Second",
    "reachedTone": "neutral"
   },
   {
@@ -1210,9 +1229,18 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "opponent": "Reda El Aouni",
      "score": "6-4 6-4",
      "st": ",,,3,11,39,53|,,,1,2,48,87"
+    },
+    {
+     "id": "cd-itf_LA59UmXBjO",
+     "date": "2026-12-31",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Jay Clarke",
+     "score": "6-3 6-4"
     }
    ],
-   "reached": "First",
+   "reached": "Second",
    "reachedTone": "neutral"
   }
  ],
@@ -1616,9 +1644,19 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "won": true,
      "opponent": "Malek El-Qurneh",
      "score": "6-0 6-2"
+    },
+    {
+     "id": "cd-itf_8I7uPAPXDN",
+     "date": "2026-12-31",
+     "roundId": 5,
+     "round": "Second",
+     "won": true,
+     "opponent": "Timofei Derepasko",
+     "score": "7-5 6-3",
+     "st": ",,,7,12,35,68|,,,5,7,30,68"
     }
    ],
-   "reached": "First",
+   "reached": "Second",
    "reachedTone": "neutral",
    "since": "2026-10-03"
   },
