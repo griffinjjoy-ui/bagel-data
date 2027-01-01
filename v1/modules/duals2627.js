@@ -2066,7 +2066,6 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-04-03","g":"women","a":{"t":"smu-w","n":"SMU"},"b":{"t":"clem-w","n":"Clemson"},"s":null,"h":1,"tm":"5:30 PM CT","src":"site"},
 {"d":"2027-04-03","g":"women","a":{"t":"corn-w","n":"Cornell"},"b":{"t":"colum-w","n":"Columbia"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-04-03","g":"women","a":{"t":"cpoly-w","n":"Cal Poly"},"b":{"t":"uci-w","n":"UC Irvine"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-04-03","g":"women","a":{"t":"csun-w","n":"CSUN"},"b":{"t":"uci-w","n":"UC Irvine"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-04-03","g":"women","a":{"t":"dart-w","n":"Dartmouth"},"b":{"t":"harv-w","n":"Harvard"},"s":null,"h":2,"tm":null,"src":"site"},
 {"d":"2027-04-03","g":"women","a":{"t":"fau-w","n":"FAU"},"b":{"t":"wich-w","n":"Wichita State"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-04-03","g":"women","a":{"t":"wvu-w","n":"West Virginia"},"b":{"t":"hou-w","n":"Houston"},"s":null,"h":1,"tm":null,"src":"site"},

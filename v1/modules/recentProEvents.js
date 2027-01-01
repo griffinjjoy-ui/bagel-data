@@ -152,7 +152,8 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "round": "First",
      "won": true,
      "opponent": "Yoana Moneva",
-     "score": "7-6(5) 6-0"
+     "score": "7-6(5) 6-0",
+     "st": ",,,6,14,38,68|,,,3,7,29,66"
     },
     {
      "id": "cd-itf_tdNkNbRKDv",
@@ -1206,9 +1207,19 @@ export const recentProEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"]?
      "won": true,
      "opponent": "Jay Clarke",
      "score": "6-3 6-4"
+    },
+    {
+     "id": "cd-itf_wOIoT7X9U5",
+     "date": "2027-01-01",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Kirill Kivattsev",
+     "score": "6-3 6-7(4) 6-4",
+     "st": ",,,2,8,63,110|,,,5,13,63,92"
     }
    ],
-   "reached": "Second",
+   "reached": "QF",
    "reachedTone": "neutral"
   }
  ],
@@ -1536,9 +1547,19 @@ export const recentBegunEvents = globalThis.__BAGEL_REMOTE__?.["recentProEvents"
      "opponent": "Timofei Derepasko",
      "score": "7-5 6-3",
      "st": ",,,7,12,35,68|,,,5,7,30,68"
+    },
+    {
+     "id": "cd-itf_OXReZXZQH4",
+     "date": "2027-01-01",
+     "roundId": 9,
+     "round": "QF",
+     "won": false,
+     "opponent": "Hazem Naw",
+     "score": "6-0 6-1",
+     "st": ",,,0,1,16,47|,,,6,7,25,33"
     }
    ],
-   "reached": "Second",
+   "reached": "QF",
    "reachedTone": "neutral",
    "since": "2026-10-03"
   },

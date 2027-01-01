@@ -1,5 +1,5 @@
 {
- "version": "a6e0490715",
+ "version": "f207f71cfa",
  "asOf": "2027-01-01",
  "files": {
   "proRankings.js": {
@@ -7,12 +7,12 @@
    "bytes": 318012
   },
   "onTourWeek.js": {
-   "hash": "a4ec377906",
-   "bytes": 431591
+   "hash": "af5c0115ff",
+   "bytes": 431587
   },
   "upcoming.js": {
-   "hash": "f1a20ca938",
-   "bytes": 5994
+   "hash": "9527770a11",
+   "bytes": 7018
   },
   "itaNational.js": {
    "hash": "1053914dc4",
@@ -39,12 +39,12 @@
    "bytes": 597
   },
   "drawFixtures.js": {
-   "hash": "7a2985fb4d",
+   "hash": "355109fafc",
    "bytes": 4096
   },
   "proDraws.js": {
-   "hash": "a4cf331091",
-   "bytes": 63828
+   "hash": "d25654163e",
+   "bytes": 65049
   },
   "doublesRecords.js": {
    "hash": "47e70f8b9d",
@@ -63,20 +63,20 @@
    "bytes": 319323
   },
   "duals2627.js": {
-   "hash": "9be18588db",
-   "bytes": 355519
+   "hash": "89649f61b9",
+   "bytes": 355385
   },
   "springRanks.js": {
    "hash": "ceeb854275",
    "bytes": 13315
   },
   "bagelRankings.js": {
-   "hash": "4aa8fdd520",
+   "hash": "35e8b34094",
    "bytes": 367
   },
   "recentProEvents.js": {
-   "hash": "b86264fb45",
-   "bytes": 38188
+   "hash": "a193657ce6",
+   "bytes": 38685
   }
  }
 }
