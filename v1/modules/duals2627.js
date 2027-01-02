@@ -4,7 +4,7 @@
 // compact record per dual; src/data/mockData.js expands them. The remote hook
 // is written here, not left to apply-remote-overrides: a build made between the
 // two steps shipped a module that ignored every published score.
-export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2027-01-01";
+export const duals2627AsOf = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627AsOf ?? "2027-01-02";
 export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?? [{"d":"2027-01-08","g":"men","a":{"t":"tex-m","n":"Texas"},"b":{"t":null,"n":"Lamar"},"s":null,"h":1,"tm":"3:00 PM CT","src":"site"},
 {"d":"2027-01-08","g":"women","a":{"t":"clem-w","n":"Clemson"},"b":{"t":null,"n":"College of Charleston"},"s":null,"h":2,"tm":null,"src":"site"},
 {"d":"2027-01-09","g":"men","a":{"t":"ark-m","n":"Arkansas"},"b":{"t":null,"n":"San Diego State"},"s":null,"h":0,"tm":"11:00 AM CT","src":"site"},
@@ -2537,4 +2537,18 @@ export const duals2627 = globalThis.__BAGEL_REMOTE__?.["duals2627"]?.duals2627 ?
 {"d":"2027-04-30","g":"women","a":{"t":"ucsd-w","n":"UC San Diego"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":null,"tm":null,"src":"site"},
 {"d":"2027-05-01","g":"men","a":{"t":"colum-m","n":"Columbia"},"b":{"t":"corn-m","n":"Cornell"},"s":null,"h":1,"tm":null,"src":"site"},
 {"d":"2027-05-21","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Quarterfinals"},"s":null,"h":1,"tm":null,"src":"site"},
-{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"}];
+{"d":"2027-05-22","g":"women","a":{"t":"colo-w","n":"Colorado"},"b":{"t":null,"n":"Semifinals"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-01-30","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Troy"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-02-06","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Longwood"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-02-07","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Hampton"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-02-12","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Elon"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-02-19","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"VCU"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-02-21","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"William & Mary"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-02-27","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Campbell"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-02-28","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Davidson"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-03-10","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Morgan State"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-03-21","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"NC Central"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-03-26","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Presbyterian"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-03-27","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"App State"},"s":null,"h":2,"tm":null,"src":"site"},
+{"d":"2027-04-01","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"UNC Wilmington"},"s":null,"h":1,"tm":null,"src":"site"},
+{"d":"2027-04-07","g":"women","a":{"t":"ecu-w","n":"East Carolina"},"b":{"t":null,"n":"Marshall"},"s":null,"h":1,"tm":null,"src":"site"}];
